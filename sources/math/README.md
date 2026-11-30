@@ -7,8 +7,10 @@ Open the matching designspace to interpolate along the weight axis.
 The layers contain the text and mathematical alphabets, unencoded size
 variants, and extender parts for the upright or italic companion. The matching
 TTX file stores the OpenType MATH constants, glyph attachments, variants and
-assemblies, along with the GDEF variation store, GSUB shaping rules, naming,
-metrics and axis metadata. Keep glyph names consistent with the TTX references.
+assemblies, along with the GDEF variation store, naming, metrics and axis
+metadata. The build replaces the legacy GSUB in the TTX with the shared
+Maple Mono features for the corresponding face and adds the Math-specific
+shaping rules. Keep glyph names consistent with the TTX and feature references.
 
 To compile both companions from the repository root:
 

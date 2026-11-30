@@ -6,13 +6,34 @@ import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+from fontTools.feaLib.builder import addOpenTypeFeaturesFromString
 from fontTools.ttLib import TTFont
 
+from scripts.feature.compiler import generate_fea_string
 from scripts.math_attribution import LICENSE, apply_math_attribution
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "sources" / "math"
 OUTPUT = ROOT / "fonts" / "Math"
+
+MATH_FEATURES = """
+lookup MathTextRadical {
+    sub radical by radical.text;
+} MathTextRadical;
+
+feature ccmp {
+    lookup MathTextRadical;
+    script cyrl;
+    lookup MathTextRadical;
+} ccmp;
+
+feature locl {
+    script latn;
+    language CAT;
+    sub l math2219' l by periodcentered.loclCAT;
+    sub L math2219' L by periodcentered.loclCAT.case;
+} locl;
+"""
 
 
 def main() -> None:
@@ -43,6 +64,12 @@ def main() -> None:
             output = work / f"{face}[wght].ttf"
             with TTFont(outlines, recalcTimestamp=False) as font:
                 font.importXML(SOURCE / f"{face}.ttx")
+                text_features = generate_fea_string(
+                    is_italic=face.endswith("-Italic"), is_cn=False
+                )
+                addOpenTypeFeaturesFromString(
+                    font, text_features + MATH_FEATURES, tables=["GSUB", "name"]
+                )
                 apply_math_attribution(font)
                 font.save(output)
             outputs.append(output)
