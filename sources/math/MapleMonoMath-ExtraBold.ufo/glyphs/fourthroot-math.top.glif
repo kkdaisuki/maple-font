@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fourthroot-math.top" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="392" y="0" type="line"/>
+      <point x="392" y="160" type="line"/>
+      <point x="392" y="360" type="line"/>
+      <point x="392" y="459"/>
+      <point x="462" y="530" type="qcurve"/>
+      <point x="533" y="600"/>
+      <point x="632" y="600" type="qcurve"/>
+      <point x="632" y="538" type="line"/>
+      <point x="566" y="538"/>
+      <point x="519" y="486" type="qcurve"/>
+      <point x="472" y="434"/>
+      <point x="472" y="360" type="qcurve"/>
+      <point x="472" y="160" type="line"/>
+      <point x="472" y="0" type="line"/>
+      <point x="472" y="0"/>
+      <point x="460" y="0" type="qcurve"/>
+      <point x="449" y="0"/>
+      <point x="432" y="0" type="qcurve"/>
+      <point x="415" y="0"/>
+      <point x="404" y="0" type="qcurve"/>
+      <point x="392" y="0"/>
+      <point x="392" y="0" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

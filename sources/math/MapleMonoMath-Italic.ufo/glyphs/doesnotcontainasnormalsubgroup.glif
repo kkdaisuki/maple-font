@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="doesnotcontainasnormalsubgroup" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="86" y="490" type="line"/>
+      <point x="101" y="571"/>
+      <point x="169" y="539" type="qcurve"/>
+      <point x="474" y="395" type="line"/>
+      <point x="516" y="376"/>
+      <point x="507" y="325" type="qcurve"/>
+      <point x="498" y="274"/>
+      <point x="449" y="255" type="qcurve"/>
+      <point x="94" y="111" type="line"/>
+      <point x="14" y="79"/>
+      <point x="28" y="160" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="388" y="319" type="line"/>
+      <point x="398" y="323"/>
+      <point x="399" y="331"/>
+      <point x="391" y="335" type="qcurve"/>
+      <point x="171" y="436" type="line"/>
+      <point x="154" y="443"/>
+      <point x="151" y="424" type="qcurve"/>
+      <point x="116" y="229" type="line"/>
+      <point x="113" y="210"/>
+      <point x="132" y="217" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="29" y="-70" type="qcurve"/>
+      <point x="-2" y="-70"/>
+      <point x="15" y="-41" type="qcurve"/>
+      <point x="433" y="671" type="line"/>
+      <point x="450" y="700"/>
+      <point x="481" y="700" type="qcurve"/>
+      <point x="513" y="700"/>
+      <point x="496" y="671" type="qcurve"/>
+      <point x="78" y="-41" type="line"/>
+      <point x="61" y="-70"/>
+    </contour>
+  </outline>
+</glyph>

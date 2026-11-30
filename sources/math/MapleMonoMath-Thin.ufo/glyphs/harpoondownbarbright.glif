@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="harpoondownbarbright" format="2">
+  <advance width="600"/>
+  <unicode hex="21C2"/>
+  <outline>
+    <contour>
+      <point x="315" y="560" type="line"/>
+      <point x="315" y="100" type="line"/>
+      <point x="315" y="94"/>
+      <point x="311" y="89" type="qcurve"/>
+      <point x="306" y="85"/>
+      <point x="300" y="85" type="qcurve"/>
+      <point x="294" y="85"/>
+      <point x="289" y="89" type="qcurve"/>
+      <point x="285" y="94"/>
+      <point x="285" y="100" type="qcurve"/>
+      <point x="285" y="560" type="line"/>
+      <point x="285" y="566"/>
+      <point x="289" y="571" type="qcurve"/>
+      <point x="294" y="575"/>
+      <point x="300" y="575" type="qcurve"/>
+      <point x="306" y="575"/>
+      <point x="311" y="571" type="qcurve"/>
+      <point x="315" y="566"/>
+      <point x="315" y="560" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="456" y="250" type="line"/>
+      <point x="311" y="90" type="line"/>
+      <point x="307" y="85"/>
+      <point x="301" y="85" type="qcurve"/>
+      <point x="295" y="85"/>
+      <point x="290" y="89" type="qcurve"/>
+      <point x="285" y="93"/>
+      <point x="285" y="99" type="qcurve"/>
+      <point x="285" y="105"/>
+      <point x="289" y="110" type="qcurve"/>
+      <point x="434" y="270" type="line"/>
+      <point x="438" y="275"/>
+      <point x="444" y="275" type="qcurve"/>
+      <point x="450" y="275"/>
+      <point x="455" y="271" type="qcurve"/>
+      <point x="460" y="267"/>
+      <point x="460" y="261" type="qcurve"/>
+      <point x="460" y="255"/>
+      <point x="456" y="250" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

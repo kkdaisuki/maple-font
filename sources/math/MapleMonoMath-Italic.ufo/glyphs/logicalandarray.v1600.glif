@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="logicalandarray.v1600" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="205" y="-273" type="line"/>
+      <point x="573" y="949" type="line"/>
+      <point x="575" y="959"/>
+      <point x="583" y="964" type="qcurve"/>
+      <point x="590" y="970"/>
+      <point x="600" y="970" type="qcurve"/>
+      <point x="610" y="970"/>
+      <point x="617" y="964" type="qcurve"/>
+      <point x="625" y="959"/>
+      <point x="627" y="949" type="qcurve"/>
+      <point x="995" y="-273" type="line"/>
+      <point x="999" y="-284"/>
+      <point x="994" y="-295" type="qcurve"/>
+      <point x="988" y="-305"/>
+      <point x="976" y="-308" type="qcurve"/>
+      <point x="965" y="-312"/>
+      <point x="954" y="-307" type="qcurve"/>
+      <point x="944" y="-301"/>
+      <point x="941" y="-289" type="qcurve"/>
+      <point x="573" y="933" type="line"/>
+      <point x="627" y="933" type="line"/>
+      <point x="259" y="-289" type="line"/>
+      <point x="256" y="-301"/>
+      <point x="246" y="-307" type="qcurve"/>
+      <point x="235" y="-312"/>
+      <point x="224" y="-308" type="qcurve"/>
+      <point x="212" y="-305"/>
+      <point x="206" y="-295" type="qcurve"/>
+      <point x="201" y="-284"/>
+      <point x="205" y="-273" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="600" y="-470" type="line"/>
+      <point x="601" y="-470" type="line"/>
+    </contour>
+    <contour>
+      <point x="600" y="1130" type="line"/>
+      <point x="601" y="1130" type="line"/>
+    </contour>
+  </outline>
+</glyph>

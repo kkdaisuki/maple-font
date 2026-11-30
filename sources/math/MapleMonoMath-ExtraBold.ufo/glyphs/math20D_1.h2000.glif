@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="math20D1.h2000" format="2">
+  <advance width="2000"/>
+  <outline>
+    <contour>
+      <point x="35" y="783" type="line"/>
+      <point x="1965" y="783" type="line"/>
+      <point x="1980" y="783"/>
+      <point x="1990" y="773" type="qcurve"/>
+      <point x="2000" y="762"/>
+      <point x="2000" y="748" type="qcurve"/>
+      <point x="2000" y="734"/>
+      <point x="1990" y="723" type="qcurve"/>
+      <point x="1980" y="713"/>
+      <point x="1965" y="713" type="qcurve"/>
+      <point x="35" y="713" type="line"/>
+      <point x="20" y="713"/>
+      <point x="10" y="723" type="qcurve"/>
+      <point x="0" y="734"/>
+      <point x="0" y="748" type="qcurve"/>
+      <point x="0" y="762"/>
+      <point x="10" y="773" type="qcurve"/>
+      <point x="20" y="783"/>
+      <point x="35" y="783" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="1944" y="721" type="line"/>
+      <point x="1818" y="819" type="line"/>
+      <point x="1806" y="827"/>
+      <point x="1805" y="842" type="qcurve"/>
+      <point x="1803" y="856"/>
+      <point x="1812" y="867" type="qcurve"/>
+      <point x="1821" y="879"/>
+      <point x="1835" y="881" type="qcurve"/>
+      <point x="1849" y="882"/>
+      <point x="1861" y="873" type="qcurve"/>
+      <point x="1987" y="775" type="line"/>
+      <point x="1998" y="767"/>
+      <point x="2000" y="752" type="qcurve"/>
+      <point x="2002" y="738"/>
+      <point x="1993" y="727" type="qcurve"/>
+      <point x="1984" y="715"/>
+      <point x="1970" y="713" type="qcurve"/>
+      <point x="1955" y="712"/>
+      <point x="1944" y="721" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="equal_slash_equal.liga" format="2">
+  <advance width="600"/>
+  <outline>
+    <component base="slash.decorator" xOffset="-600"/>
+    <component base="equal_equal.liga"/>
+    <component base="equal_equal.liga" xOffset="-600"/>
+  </outline>
+</glyph>

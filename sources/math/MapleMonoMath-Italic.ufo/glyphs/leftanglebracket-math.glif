@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="leftanglebracket-math" format="2">
+  <advance width="600"/>
+  <unicode hex="27E8"/>
+  <outline>
+    <contour>
+      <point x="196" y="314" type="line"/>
+      <point x="181" y="349"/>
+      <point x="208" y="382" type="qcurve"/>
+      <point x="499" y="757" type="line"/>
+      <point x="542" y="815"/>
+      <point x="476" y="815" type="qcurve"/>
+      <point x="442" y="815"/>
+      <point x="419" y="786" type="qcurve"/>
+      <point x="160" y="464" type="line"/>
+      <point x="117" y="412"/>
+      <point x="108" y="351" type="qcurve"/>
+      <point x="102" y="320"/>
+      <point x="107" y="264"/>
+      <point x="120" y="238" type="qcurve"/>
+      <point x="263" y="-84" type="line"/>
+      <point x="279" y="-115"/>
+      <point x="313" y="-115" type="qcurve"/>
+      <point x="383" y="-115"/>
+      <point x="358" y="-54" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

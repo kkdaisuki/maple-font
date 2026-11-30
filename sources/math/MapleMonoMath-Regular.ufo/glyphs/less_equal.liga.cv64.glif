@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less_equal.liga.cv64" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="-180" y="410" type="line"/>
+      <point x="-192" y="414"/>
+      <point x="-192" y="438"/>
+      <point x="-180" y="442" type="qcurve"/>
+      <point x="272" y="590" type="line"/>
+      <point x="286" y="595"/>
+      <point x="300" y="625"/>
+      <point x="300" y="640" type="qcurve"/>
+      <point x="300" y="670"/>
+      <point x="273" y="690"/>
+      <point x="244" y="679" type="qcurve"/>
+      <point x="-273" y="492" type="line"/>
+      <point x="-296" y="484"/>
+      <point x="-320" y="451"/>
+      <point x="-320" y="425" type="qcurve"/>
+      <point x="-320" y="375"/>
+      <point x="-273" y="358" type="qcurve"/>
+      <point x="244" y="171" type="line"/>
+      <point x="272" y="161"/>
+      <point x="300" y="179"/>
+      <point x="300" y="209" type="qcurve"/>
+      <point x="300" y="224"/>
+      <point x="286" y="255"/>
+      <point x="272" y="259" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="260" y="10" type="line"/>
+      <point x="300" y="10"/>
+      <point x="300" y="50" type="qcurve"/>
+      <point x="300" y="90"/>
+      <point x="260" y="90" type="qcurve"/>
+      <point x="-280" y="90" type="line"/>
+      <point x="-320" y="90"/>
+      <point x="-320" y="50" type="qcurve"/>
+      <point x="-320" y="10"/>
+      <point x="-280" y="10" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

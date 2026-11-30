@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="arrow_header.decorator" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="136" y="387" type="line"/>
+      <point x="70" y="330"/>
+      <point x="116" y="273" type="qcurve"/>
+      <point x="313" y="34" type="line"/>
+      <point x="339" y="2"/>
+      <point x="377" y="34" type="qcurve"/>
+      <point x="415" y="66"/>
+      <point x="388" y="98" type="qcurve"/>
+      <point x="220" y="302" type="line"/>
+      <point x="198" y="330"/>
+      <point x="230" y="358" type="qcurve"/>
+      <point x="470" y="562" type="line"/>
+      <point x="508" y="594"/>
+      <point x="481" y="626" type="qcurve"/>
+      <point x="455" y="658"/>
+      <point x="417" y="626" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

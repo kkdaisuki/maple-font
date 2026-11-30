@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Kaverticalstrokecyr" format="2">
+  <advance width="600"/>
+  <unicode hex="049C"/>
+  <outline>
+    <contour>
+      <point x="43" y="-10" type="qcurve"/>
+      <point x="119" y="-10"/>
+      <point x="131" y="65" type="qcurve"/>
+      <point x="175" y="313" type="line"/>
+      <point x="271" y="313" type="line"/>
+      <point x="297" y="313"/>
+      <point x="301" y="290" type="qcurve"/>
+      <point x="353" y="41" type="line"/>
+      <point x="364" y="-10"/>
+      <point x="419" y="-10" type="qcurve"/>
+      <point x="526" y="-10"/>
+      <point x="504" y="91" type="qcurve"/>
+      <point x="445" y="362" type="line"/>
+      <point x="442" y="373"/>
+      <point x="447" y="397"/>
+      <point x="454" y="408" type="qcurve"/>
+      <point x="593" y="641" type="line"/>
+      <point x="653" y="740"/>
+      <point x="546" y="740" type="qcurve"/>
+      <point x="490" y="740"/>
+      <point x="463" y="690" type="qcurve"/>
+      <point x="332" y="467" type="line"/>
+      <point x="320" y="444"/>
+      <point x="293" y="444" type="qcurve"/>
+      <point x="198" y="444" type="line"/>
+      <point x="237" y="665" type="line"/>
+      <point x="251" y="740"/>
+      <point x="175" y="740" type="qcurve"/>
+      <point x="101" y="740"/>
+      <point x="87" y="665" type="qcurve"/>
+      <point x="-19" y="65" type="line"/>
+      <point x="-31" y="-10"/>
+    </contour>
+    <contour>
+      <point x="176" y="138" type="line"/>
+      <point x="170" y="100"/>
+      <point x="208" y="100" type="qcurve"/>
+      <point x="246" y="100"/>
+      <point x="252" y="138" type="qcurve"/>
+      <point x="332" y="592" type="line"/>
+      <point x="340" y="630"/>
+      <point x="301" y="630" type="qcurve"/>
+      <point x="264" y="630"/>
+      <point x="256" y="592" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

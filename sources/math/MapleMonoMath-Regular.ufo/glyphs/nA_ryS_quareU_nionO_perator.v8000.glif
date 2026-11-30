@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nArySquareUnionOperator.v8000" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="258" y="3501" type="line"/>
+      <point x="258" y="-2841" type="line"/>
+      <point x="229" y="-2812" type="line"/>
+      <point x="971" y="-2812" type="line"/>
+      <point x="942" y="-2841" type="line"/>
+      <point x="942" y="3501" type="line"/>
+      <point x="942" y="3513"/>
+      <point x="951" y="3521" type="qcurve"/>
+      <point x="959" y="3530"/>
+      <point x="971" y="3530" type="qcurve"/>
+      <point x="983" y="3530"/>
+      <point x="991" y="3521" type="qcurve"/>
+      <point x="1000" y="3513"/>
+      <point x="1000" y="3501" type="qcurve"/>
+      <point x="1000" y="-2841" type="line"/>
+      <point x="1000" y="-2853"/>
+      <point x="991" y="-2861" type="qcurve"/>
+      <point x="983" y="-2870"/>
+      <point x="971" y="-2870" type="qcurve"/>
+      <point x="229" y="-2870" type="line"/>
+      <point x="217" y="-2870"/>
+      <point x="209" y="-2861" type="qcurve"/>
+      <point x="200" y="-2853"/>
+      <point x="200" y="-2841" type="qcurve"/>
+      <point x="200" y="3501" type="line"/>
+      <point x="200" y="3513"/>
+      <point x="209" y="3521" type="qcurve"/>
+      <point x="217" y="3530"/>
+      <point x="229" y="3530" type="qcurve"/>
+      <point x="241" y="3530"/>
+      <point x="249" y="3521" type="qcurve"/>
+      <point x="258" y="3513"/>
+      <point x="258" y="3501" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="600" y="-3670" type="line"/>
+      <point x="601" y="-3670" type="line"/>
+    </contour>
+    <contour>
+      <point x="600" y="4330" type="line"/>
+      <point x="601" y="4330" type="line"/>
+    </contour>
+  </outline>
+</glyph>

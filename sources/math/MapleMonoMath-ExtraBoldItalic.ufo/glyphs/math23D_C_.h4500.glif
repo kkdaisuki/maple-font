@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="math23DC.h4500" format="2">
+  <advance width="4500"/>
+  <outline>
+    <contour>
+      <point x="24" y="660" type="line"/>
+      <point x="2250" y="901"/>
+      <point x="4476" y="660" type="qcurve"/>
+      <point x="4493" y="659"/>
+      <point x="4504" y="645" type="qcurve"/>
+      <point x="4514" y="632"/>
+      <point x="4512" y="616" type="qcurve"/>
+      <point x="4511" y="599"/>
+      <point x="4497" y="588" type="qcurve"/>
+      <point x="4484" y="578"/>
+      <point x="4468" y="580" type="qcurve"/>
+      <point x="2250" y="819"/>
+      <point x="32" y="580" type="qcurve"/>
+      <point x="16" y="578"/>
+      <point x="3" y="588" type="qcurve"/>
+      <point x="-11" y="599"/>
+      <point x="-12" y="616" type="qcurve"/>
+      <point x="-14" y="632"/>
+      <point x="-4" y="645" type="qcurve"/>
+      <point x="7" y="659"/>
+      <point x="24" y="660" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ampersand_ampersand_ampersand.liga.cv01" format="2">
+  <advance width="600"/>
+  <outline>
+    <component base="ampersand.cv01" xOffset="-40"/>
+    <component base="ampersand.cv01" xOffset="-600"/>
+    <component base="ampersand.cv01" xOffset="-1160"/>
+  </outline>
+</glyph>

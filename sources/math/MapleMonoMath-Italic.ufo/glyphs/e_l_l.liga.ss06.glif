@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="e_l_l.liga.ss06" format="2">
+  <advance width="600"/>
+  <outline>
+    <component base="l"/>
+    <component base="l" xOffset="-600"/>
+    <component base="e" xOffset="-1200"/>
+  </outline>
+</glyph>

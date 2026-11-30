@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="boxLightArcUpAndLeft" format="2">
+  <advance width="600"/>
+  <unicode hex="256F"/>
+  <outline>
+    <contour>
+      <point x="15" y="320" type="line"/>
+      <point x="117" y="320"/>
+      <point x="267" y="404"/>
+      <point x="350" y="557"/>
+      <point x="350" y="660" type="qcurve"/>
+      <point x="350" y="1120" type="line"/>
+      <point x="250" y="1120" type="line"/>
+      <point x="250" y="660" type="line"/>
+      <point x="250" y="587"/>
+      <point x="192" y="479"/>
+      <point x="87" y="420"/>
+      <point x="15" y="420" type="qcurve"/>
+      <point x="-20" y="420" type="line"/>
+      <point x="-20" y="320" type="line"/>
+    </contour>
+  </outline>
+</glyph>

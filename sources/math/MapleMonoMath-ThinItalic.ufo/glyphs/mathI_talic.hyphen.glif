@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mathItalic.hyphen" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="459" y="305" type="line"/>
+      <point x="483.88524590163934" y="305"/>
+      <point x="487.672131147541" y="330" type="qcurve"/>
+      <point x="492" y="355"/>
+      <point x="468" y="355" type="qcurve"/>
+      <point x="98" y="355" type="line"/>
+      <point x="72.5" y="355"/>
+      <point x="67.96666666666667" y="330" type="qcurve"/>
+      <point x="64" y="305"/>
+      <point x="89" y="305" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

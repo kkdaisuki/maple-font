@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lambda" format="2">
+  <advance width="600"/>
+  <unicode hex="039B"/>
+  <outline>
+    <contour>
+      <point x="64" y="42" type="line"/>
+      <point x="59" y="23"/>
+      <point x="73" y="-10"/>
+      <point x="102" y="-10" type="qcurve"/>
+      <point x="122" y="-10"/>
+      <point x="150" y="8"/>
+      <point x="154" y="25" type="qcurve"/>
+      <point x="285" y="545" type="line"/>
+      <point x="291" y="568"/>
+      <point x="309" y="568"/>
+      <point x="315" y="545" type="qcurve"/>
+      <point x="446" y="25" type="line"/>
+      <point x="451" y="8"/>
+      <point x="479" y="-10"/>
+      <point x="498" y="-10" type="qcurve"/>
+      <point x="527" y="-10"/>
+      <point x="541" y="23"/>
+      <point x="536" y="42" type="qcurve"/>
+      <point x="363" y="692" type="line"/>
+      <point x="350" y="740"/>
+      <point x="300" y="740" type="qcurve"/>
+      <point x="251" y="740"/>
+      <point x="237" y="692" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

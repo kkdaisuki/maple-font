@@ -1,0 +1,112 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="math2A6E" format="2">
+  <advance width="600"/>
+  <unicode hex="2A6E"/>
+  <outline>
+    <contour>
+      <point x="269" y="375" type="line"/>
+      <point x="269" y="535" type="line"/>
+      <point x="269" y="548"/>
+      <point x="278" y="557" type="qcurve"/>
+      <point x="287" y="566"/>
+      <point x="300" y="566" type="qcurve"/>
+      <point x="313" y="566"/>
+      <point x="322" y="557" type="qcurve"/>
+      <point x="331" y="548"/>
+      <point x="331" y="535" type="qcurve"/>
+      <point x="331" y="375" type="line"/>
+      <point x="331" y="362"/>
+      <point x="322" y="353" type="qcurve"/>
+      <point x="313" y="344"/>
+      <point x="300" y="344" type="qcurve"/>
+      <point x="287" y="344"/>
+      <point x="278" y="353" type="qcurve"/>
+      <point x="269" y="362"/>
+      <point x="269" y="375" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="215" y="442" type="line"/>
+      <point x="355" y="522" type="line"/>
+      <point x="366" y="528"/>
+      <point x="378" y="525" type="qcurve"/>
+      <point x="391" y="522"/>
+      <point x="397" y="510" type="qcurve"/>
+      <point x="403" y="499"/>
+      <point x="400" y="487" type="qcurve"/>
+      <point x="397" y="474"/>
+      <point x="385" y="468" type="qcurve"/>
+      <point x="245" y="388" type="line"/>
+      <point x="234" y="382"/>
+      <point x="222" y="385" type="qcurve"/>
+      <point x="209" y="388"/>
+      <point x="203" y="400" type="qcurve"/>
+      <point x="197" y="411"/>
+      <point x="200" y="423" type="qcurve"/>
+      <point x="203" y="436"/>
+      <point x="215" y="442" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="245" y="522" type="line"/>
+      <point x="385" y="442" type="line"/>
+      <point x="397" y="436"/>
+      <point x="400" y="423" type="qcurve"/>
+      <point x="403" y="411"/>
+      <point x="397" y="400" type="qcurve"/>
+      <point x="391" y="388"/>
+      <point x="378" y="385" type="qcurve"/>
+      <point x="366" y="382"/>
+      <point x="355" y="388" type="qcurve"/>
+      <point x="215" y="468" type="line"/>
+      <point x="203" y="474"/>
+      <point x="200" y="487" type="qcurve"/>
+      <point x="197" y="499"/>
+      <point x="203" y="510" type="qcurve"/>
+      <point x="209" y="522"/>
+      <point x="222" y="525" type="qcurve"/>
+      <point x="234" y="528"/>
+      <point x="245" y="522" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="100" y="276" type="line"/>
+      <point x="500" y="276" type="line"/>
+      <point x="513" y="276"/>
+      <point x="522" y="267" type="qcurve"/>
+      <point x="531" y="258"/>
+      <point x="531" y="245" type="qcurve"/>
+      <point x="531" y="232"/>
+      <point x="522" y="223" type="qcurve"/>
+      <point x="513" y="214"/>
+      <point x="500" y="214" type="qcurve"/>
+      <point x="100" y="214" type="line"/>
+      <point x="87" y="214"/>
+      <point x="78" y="223" type="qcurve"/>
+      <point x="69" y="232"/>
+      <point x="69" y="245" type="qcurve"/>
+      <point x="69" y="258"/>
+      <point x="78" y="267" type="qcurve"/>
+      <point x="87" y="276"/>
+      <point x="100" y="276" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="100" y="156" type="line"/>
+      <point x="500" y="156" type="line"/>
+      <point x="513" y="156"/>
+      <point x="522" y="147" type="qcurve"/>
+      <point x="531" y="138"/>
+      <point x="531" y="125" type="qcurve"/>
+      <point x="531" y="112"/>
+      <point x="522" y="103" type="qcurve"/>
+      <point x="513" y="94"/>
+      <point x="500" y="94" type="qcurve"/>
+      <point x="100" y="94" type="line"/>
+      <point x="87" y="94"/>
+      <point x="78" y="103" type="qcurve"/>
+      <point x="69" y="112"/>
+      <point x="69" y="125" type="qcurve"/>
+      <point x="69" y="138"/>
+      <point x="78" y="147" type="qcurve"/>
+      <point x="87" y="156"/>
+      <point x="100" y="156" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

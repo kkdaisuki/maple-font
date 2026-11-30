@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="smile" format="2">
+  <advance width="600"/>
+  <unicode hex="2323"/>
+  <outline>
+    <contour>
+      <point x="593" y="535" type="qcurve"/>
+      <point x="597" y="547"/>
+      <point x="587" y="560"/>
+      <point x="574" y="560" type="qcurve"/>
+      <point x="566" y="560"/>
+      <point x="554" y="555"/>
+      <point x="545" y="544"/>
+      <point x="542" y="535" type="qcurve"/>
+      <point x="527" y="489"/>
+      <point x="451" y="436"/>
+      <point x="400" y="425" type="qcurve"/>
+      <point x="290" y="402"/>
+      <point x="190" y="425" type="qcurve"/>
+      <point x="142" y="436"/>
+      <point x="86" y="489"/>
+      <point x="86" y="535" type="qcurve"/>
+      <point x="86" y="544"/>
+      <point x="82" y="555"/>
+      <point x="72" y="560"/>
+      <point x="64" y="560" type="qcurve"/>
+      <point x="51" y="560"/>
+      <point x="36" y="547"/>
+      <point x="35" y="535" type="qcurve"/>
+      <point x="31" y="470"/>
+      <point x="110" y="394"/>
+      <point x="177" y="380" type="qcurve"/>
+      <point x="282" y="357"/>
+      <point x="397" y="380" type="qcurve"/>
+      <point x="469" y="394"/>
+      <point x="574" y="470"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bar.v5200" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="279" y="-2225" type="line"/>
+      <point x="279" y="2885" type="line"/>
+      <point x="279" y="2894"/>
+      <point x="285" y="2900" type="qcurve"/>
+      <point x="291" y="2906"/>
+      <point x="300" y="2906" type="qcurve"/>
+      <point x="309" y="2906"/>
+      <point x="315" y="2900" type="qcurve"/>
+      <point x="321" y="2894"/>
+      <point x="321" y="2885" type="qcurve"/>
+      <point x="321" y="-2225" type="line"/>
+      <point x="321" y="-2234"/>
+      <point x="315" y="-2240" type="qcurve"/>
+      <point x="309" y="-2246"/>
+      <point x="300" y="-2246" type="qcurve"/>
+      <point x="291" y="-2246"/>
+      <point x="285" y="-2240" type="qcurve"/>
+      <point x="279" y="-2234"/>
+      <point x="279" y="-2225" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

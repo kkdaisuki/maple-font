@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="question_question_question.liga.cv62" format="2">
+  <advance width="600"/>
+  <outline>
+    <component base="question.cv62" xOffset="-1140"/>
+    <component base="question.cv62" xOffset="-600"/>
+    <component base="question.cv62" xOffset="-60"/>
+  </outline>
+</glyph>

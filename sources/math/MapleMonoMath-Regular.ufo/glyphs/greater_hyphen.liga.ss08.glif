@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="greater_hyphen.liga.ss08" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="-207" y="271" type="line"/>
+      <point x="-193" y="285"/>
+      <point x="-174" y="285" type="qcurve"/>
+      <point x="480" y="285" type="line"/>
+      <point x="525" y="285"/>
+      <point x="525" y="330" type="qcurve"/>
+      <point x="525" y="375"/>
+      <point x="480" y="375" type="qcurve"/>
+      <point x="-174" y="375" type="line"/>
+      <point x="-193" y="375"/>
+      <point x="-207" y="389" type="qcurve"/>
+      <point x="-444" y="626" type="line"/>
+      <point x="-476" y="658"/>
+      <point x="-508" y="626" type="qcurve"/>
+      <point x="-540" y="594"/>
+      <point x="-508" y="562" type="qcurve"/>
+      <point x="-304" y="358" type="line"/>
+      <point x="-276" y="330"/>
+      <point x="-304" y="302" type="qcurve"/>
+      <point x="-508" y="98" type="line"/>
+      <point x="-540" y="66"/>
+      <point x="-508" y="34" type="qcurve"/>
+      <point x="-476" y="2"/>
+      <point x="-444" y="34" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

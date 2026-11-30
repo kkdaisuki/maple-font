@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="De-cy.loclBGR" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="356" y="45" type="line"/>
+      <point x="100" y="45" type="line"/>
+      <point x="322" y="655" type="line"/>
+      <point x="328" y="669"/>
+      <point x="347" y="669"/>
+      <point x="347" y="655" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="-34" y="-140" type="qcurve"/>
+      <point x="-12" y="-140"/>
+      <point x="-8" y="-117" type="qcurve"/>
+      <point x="8" y="-30" type="line"/>
+      <point x="13" y="0"/>
+      <point x="43" y="0" type="qcurve"/>
+      <point x="395" y="0" type="line"/>
+      <point x="425" y="0"/>
+      <point x="420" y="-30" type="qcurve"/>
+      <point x="404" y="-117" type="line"/>
+      <point x="400" y="-140"/>
+      <point x="423" y="-140" type="qcurve"/>
+      <point x="445" y="-140"/>
+      <point x="449" y="-118" type="qcurve"/>
+      <point x="467" y="-15" type="line"/>
+      <point x="478" y="45"/>
+      <point x="418" y="45" type="qcurve"/>
+      <point x="406" y="45" type="line"/>
+      <point x="400" y="670" type="line"/>
+      <point x="400" y="699"/>
+      <point x="381" y="730"/>
+      <point x="351" y="730" type="qcurve"/>
+      <point x="347" y="730" type="line"/>
+      <point x="317" y="730"/>
+      <point x="286" y="699"/>
+      <point x="275" y="670" type="qcurve"/>
+      <point x="50" y="45" type="line"/>
+      <point x="38" y="45" type="line"/>
+      <point x="10" y="45"/>
+      <point x="-30" y="12"/>
+      <point x="-35" y="-15" type="qcurve"/>
+      <point x="-53" y="-118" type="line"/>
+      <point x="-57" y="-140"/>
+    </contour>
+  </outline>
+</glyph>

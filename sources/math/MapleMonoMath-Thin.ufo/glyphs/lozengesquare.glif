@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lozengesquare" format="2">
+  <advance width="600"/>
+  <unicode hex="2311"/>
+  <outline>
+    <contour>
+      <point x="552" y="8" type="qcurve"/>
+      <point x="489" y="260"/>
+      <point x="552" y="512" type="qcurve"/>
+      <point x="300" y="449"/>
+      <point x="48" y="512" type="qcurve"/>
+      <point x="111" y="260"/>
+      <point x="48" y="8" type="qcurve"/>
+      <point x="300" y="71"/>
+    </contour>
+    <contour>
+      <point x="135" y="425" type="qcurve"/>
+      <point x="300" y="389"/>
+      <point x="465" y="425" type="qcurve"/>
+      <point x="429" y="260"/>
+      <point x="465" y="95" type="qcurve"/>
+      <point x="300" y="131"/>
+      <point x="135" y="95" type="qcurve"/>
+      <point x="171" y="260"/>
+    </contour>
+  </outline>
+</glyph>

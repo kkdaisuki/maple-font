@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="currency.decorator" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="567" y="269" type="line"/>
+      <point x="590" y="269"/>
+      <point x="590" y="291.5" type="qcurve"/>
+      <point x="590" y="314"/>
+      <point x="567" y="314" type="qcurve"/>
+      <point x="33" y="314" type="line"/>
+      <point x="10" y="314"/>
+      <point x="10" y="291.5" type="qcurve"/>
+      <point x="10" y="269"/>
+      <point x="33" y="269" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="567" y="409" type="line"/>
+      <point x="590" y="409"/>
+      <point x="590" y="431.5" type="qcurve"/>
+      <point x="590" y="454"/>
+      <point x="567" y="454" type="qcurve"/>
+      <point x="33" y="454" type="line"/>
+      <point x="10" y="454"/>
+      <point x="10" y="431.5" type="qcurve"/>
+      <point x="10" y="409"/>
+      <point x="33" y="409" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="longs" format="2">
+  <advance width="600"/>
+  <unicode hex="017F"/>
+  <outline>
+    <contour>
+      <point x="255" y="595" type="line"/>
+      <point x="263" y="635"/>
+      <point x="320" y="685"/>
+      <point x="357" y="685" type="qcurve"/>
+      <point x="515" y="685" type="line"/>
+      <point x="537" y="685"/>
+      <point x="540" y="708" type="qcurve"/>
+      <point x="546" y="730"/>
+      <point x="522" y="730" type="qcurve"/>
+      <point x="366" y="730" type="line"/>
+      <point x="325" y="730"/>
+      <point x="257" y="697"/>
+      <point x="213" y="637"/>
+      <point x="205" y="595" type="qcurve"/>
+      <point x="102" y="15" type="line"/>
+      <point x="99" y="-10"/>
+      <point x="123" y="-10" type="qcurve"/>
+      <point x="149" y="-10"/>
+      <point x="152" y="15" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

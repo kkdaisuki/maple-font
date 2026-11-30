@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="palochkacyr" format="2">
+  <advance width="600"/>
+  <unicode hex="04CF"/>
+  <outline>
+    <contour>
+      <point x="48" y="50" type="line"/>
+      <point x="36.627450980392155" y="50"/>
+      <point x="21.274509803921568" y="36.111111111111114"/>
+      <point x="19" y="25" type="qcurve"/>
+      <point x="17" y="14"/>
+      <point x="27.717948717948715" y="0"/>
+      <point x="39" y="0" type="qcurve"/>
+      <point x="431" y="0" type="line"/>
+      <point x="441.90909090909093" y="0"/>
+      <point x="456.6363636363636" y="13.846153846153845"/>
+      <point x="458.8181818181818" y="24.923076923076923" type="qcurve"/>
+      <point x="461" y="36"/>
+      <point x="450.28205128205127" y="50"/>
+      <point x="439" y="50" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="270" y="25" type="line"/>
+      <point x="349" y="470" type="line"/>
+      <point x="359" y="530"/>
+      <point x="299" y="530" type="qcurve"/>
+      <point x="158" y="530" type="line"/>
+      <point x="146.72727272727272" y="530"/>
+      <point x="130.94545454545454" y="516.1538461538462"/>
+      <point x="129.25454545454545" y="505.0769230769231" type="qcurve"/>
+      <point x="127" y="494"/>
+      <point x="137.925" y="480"/>
+      <point x="150" y="480" type="qcurve"/>
+      <point x="271" y="480" type="line"/>
+      <point x="301" y="480"/>
+      <point x="295" y="450" type="qcurve"/>
+      <point x="220" y="25" type="line"/>
+    </contour>
+  </outline>
+</glyph>

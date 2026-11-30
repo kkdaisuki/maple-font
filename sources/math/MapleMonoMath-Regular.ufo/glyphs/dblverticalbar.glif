@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dblverticalbar" format="2">
+  <advance width="600"/>
+  <unicode hex="2016"/>
+  <outline>
+    <contour>
+      <point x="215" y="785" type="line"/>
+      <point x="215" y="830"/>
+      <point x="170" y="830" type="qcurve"/>
+      <point x="125" y="830"/>
+      <point x="125" y="785" type="qcurve"/>
+      <point x="125" y="-65" type="line"/>
+      <point x="125" y="-110"/>
+      <point x="170" y="-110" type="qcurve"/>
+      <point x="215" y="-110"/>
+      <point x="215" y="-65" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="475" y="785" type="line"/>
+      <point x="475" y="830"/>
+      <point x="430" y="830" type="qcurve"/>
+      <point x="385" y="830"/>
+      <point x="385" y="785" type="qcurve"/>
+      <point x="385" y="-65" type="line"/>
+      <point x="385" y="-110"/>
+      <point x="430" y="-110" type="qcurve"/>
+      <point x="475" y="-110"/>
+      <point x="475" y="-65" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

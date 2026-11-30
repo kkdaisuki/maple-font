@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rightwhitesquarebracket-math.v5200" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="90" y="-2191" type="line"/>
+      <point x="342" y="-2191" type="line"/>
+      <point x="354" y="-2191"/>
+      <point x="359" y="-2189" type="qcurve"/>
+      <point x="364" y="-2187"/>
+      <point x="365" y="-2185" type="qcurve"/>
+      <point x="367" y="-2184"/>
+      <point x="369" y="-2179" type="qcurve"/>
+      <point x="371" y="-2174"/>
+      <point x="371" y="-2162" type="qcurve"/>
+      <point x="371" y="2822" type="line"/>
+      <point x="371" y="2834"/>
+      <point x="369" y="2839" type="qcurve"/>
+      <point x="367" y="2844"/>
+      <point x="365" y="2845" type="qcurve"/>
+      <point x="364" y="2847"/>
+      <point x="359" y="2849" type="qcurve"/>
+      <point x="354" y="2851"/>
+      <point x="342" y="2851" type="qcurve"/>
+      <point x="90" y="2851" type="line"/>
+      <point x="76" y="2851"/>
+      <point x="66" y="2861" type="qcurve"/>
+      <point x="56" y="2871"/>
+      <point x="56" y="2885" type="qcurve"/>
+      <point x="56" y="2899"/>
+      <point x="66" y="2909" type="qcurve"/>
+      <point x="76" y="2919"/>
+      <point x="90" y="2919" type="qcurve"/>
+      <point x="342" y="2919" type="line"/>
+      <point x="362" y="2919"/>
+      <point x="380" y="2913" type="qcurve"/>
+      <point x="399" y="2907"/>
+      <point x="413" y="2893" type="qcurve"/>
+      <point x="427" y="2879"/>
+      <point x="433" y="2860" type="qcurve"/>
+      <point x="439" y="2842"/>
+      <point x="439" y="2822" type="qcurve"/>
+      <point x="439" y="-2162" type="line"/>
+      <point x="439" y="-2182"/>
+      <point x="433" y="-2200" type="qcurve"/>
+      <point x="427" y="-2219"/>
+      <point x="413" y="-2233" type="qcurve"/>
+      <point x="399" y="-2247"/>
+      <point x="380" y="-2253" type="qcurve"/>
+      <point x="362" y="-2259"/>
+      <point x="342" y="-2259" type="qcurve"/>
+      <point x="90" y="-2259" type="line"/>
+      <point x="76" y="-2259"/>
+      <point x="66" y="-2249" type="qcurve"/>
+      <point x="56" y="-2239"/>
+      <point x="56" y="-2225" type="qcurve"/>
+      <point x="56" y="-2211"/>
+      <point x="66" y="-2201" type="qcurve"/>
+      <point x="76" y="-2191"/>
+      <point x="90" y="-2191" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="186" y="-2225" type="line"/>
+      <point x="186" y="2885" type="line"/>
+      <point x="186" y="2899"/>
+      <point x="196" y="2909" type="qcurve"/>
+      <point x="206" y="2919"/>
+      <point x="220" y="2919" type="qcurve"/>
+      <point x="234" y="2919"/>
+      <point x="244" y="2909" type="qcurve"/>
+      <point x="254" y="2899"/>
+      <point x="254" y="2885" type="qcurve"/>
+      <point x="254" y="-2225" type="line"/>
+      <point x="254" y="-2239"/>
+      <point x="244" y="-2249" type="qcurve"/>
+      <point x="234" y="-2259"/>
+      <point x="220" y="-2259" type="qcurve"/>
+      <point x="206" y="-2259"/>
+      <point x="196" y="-2249" type="qcurve"/>
+      <point x="186" y="-2239"/>
+      <point x="186" y="-2225" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

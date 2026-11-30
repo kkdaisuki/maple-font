@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lcaron.cv04" format="2">
+  <advance width="600"/>
+  <outline>
+    <component base="caroncomb.alt" xOffset="570"/>
+    <component base="l.cv04" xOffset="-50"/>
+  </outline>
+</glyph>

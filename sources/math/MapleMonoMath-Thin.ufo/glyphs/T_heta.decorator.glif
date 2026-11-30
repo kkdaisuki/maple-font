@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Theta.decorator" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="373" y="352" type="line"/>
+      <point x="395" y="352"/>
+      <point x="395" y="374.5" type="qcurve"/>
+      <point x="395" y="397"/>
+      <point x="373" y="397" type="qcurve"/>
+      <point x="227" y="397" type="line"/>
+      <point x="205" y="397"/>
+      <point x="205" y="374.5" type="qcurve"/>
+      <point x="205" y="352"/>
+      <point x="227" y="352" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hookabovecomb.case" format="2">
+  <outline>
+    <contour>
+      <point x="-224" y="796" type="qcurve"/>
+      <point x="-187" y="796"/>
+      <point x="-159" y="824" type="qcurve"/>
+      <point x="-144" y="838" type="line"/>
+      <point x="-119" y="863"/>
+      <point x="-111" y="899" type="qcurve"/>
+      <point x="-106" y="938"/>
+      <point x="-154" y="985"/>
+      <point x="-201" y="985" type="qcurve"/>
+      <point x="-264" y="985" type="line"/>
+      <point x="-306" y="985"/>
+      <point x="-314" y="943" type="qcurve"/>
+      <point x="-322" y="900"/>
+      <point x="-279" y="900" type="qcurve"/>
+      <point x="-241" y="900" type="line"/>
+      <point x="-215" y="900"/>
+      <point x="-217" y="883" type="qcurve"/>
+      <point x="-217" y="871"/>
+      <point x="-237" y="854" type="qcurve"/>
+      <point x="-240" y="852" type="line"/>
+      <point x="-271" y="826"/>
+      <point x="-253" y="796"/>
+    </contour>
+  </outline>
+</glyph>

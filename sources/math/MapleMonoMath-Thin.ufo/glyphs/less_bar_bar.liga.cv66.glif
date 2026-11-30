@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less_bar_bar.liga.cv66" format="2">
+  <advance width="600"/>
+  <outline>
+    <component base="bar_bar_greater.liga.cv66" xScale="-1.0" xOffset="-600"/>
+  </outline>
+</glyph>

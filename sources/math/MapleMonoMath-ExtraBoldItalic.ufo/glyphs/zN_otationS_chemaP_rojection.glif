@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="zNotationSchemaProjection" format="2">
+  <advance width="600"/>
+  <unicode hex="2A21"/>
+  <outline>
+    <contour>
+      <point x="158" y="70" type="line"/>
+      <point x="158" y="590" type="line"/>
+      <point x="158" y="612"/>
+      <point x="173" y="627" type="qcurve"/>
+      <point x="188" y="642"/>
+      <point x="210" y="642" type="qcurve"/>
+      <point x="232" y="642"/>
+      <point x="247" y="627" type="qcurve"/>
+      <point x="427" y="447" type="line"/>
+      <point x="442" y="432"/>
+      <point x="442" y="410" type="qcurve"/>
+      <point x="442" y="388"/>
+      <point x="427" y="373" type="qcurve"/>
+      <point x="412" y="358"/>
+      <point x="390" y="358" type="qcurve"/>
+      <point x="368" y="358"/>
+      <point x="353" y="373" type="qcurve"/>
+      <point x="173" y="553" type="line"/>
+      <point x="262" y="590" type="line"/>
+      <point x="262" y="70" type="line"/>
+      <point x="262" y="48"/>
+      <point x="247" y="33" type="qcurve"/>
+      <point x="232" y="18"/>
+      <point x="210" y="18" type="qcurve"/>
+      <point x="188" y="18"/>
+      <point x="173" y="33" type="qcurve"/>
+      <point x="158" y="48"/>
+      <point x="158" y="70" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

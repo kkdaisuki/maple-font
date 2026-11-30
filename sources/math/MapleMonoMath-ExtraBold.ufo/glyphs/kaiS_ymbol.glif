@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="kaiSymbol" format="2">
+  <advance width="600"/>
+  <unicode hex="03D7"/>
+  <outline>
+    <component base="ii-cy"/>
+    <component base="horncomb" xOffset="615" yOffset="-600"/>
+  </outline>
+</glyph>

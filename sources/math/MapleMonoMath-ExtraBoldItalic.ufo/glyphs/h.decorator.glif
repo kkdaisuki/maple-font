@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="h.decorator" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="216" y="480" type="line"/>
+      <point x="248" y="665" type="line"/>
+      <point x="262" y="740"/>
+      <point x="188" y="740" type="qcurve"/>
+      <point x="151" y="740"/>
+      <point x="110" y="703"/>
+      <point x="103" y="665" type="qcurve"/>
+      <point x="71" y="480" type="line"/>
+    </contour>
+  </outline>
+</glyph>

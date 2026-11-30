@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dentistrytopverticalleft" format="2">
+  <advance width="600"/>
+  <unicode hex="23CB"/>
+  <outline>
+    <contour>
+      <point x="281" y="630" type="line"/>
+      <point x="11" y="630" type="line"/>
+      <point x="29" y="730" type="line"/>
+      <point x="399" y="730" type="line"/>
+      <point x="270" y="0" type="line"/>
+      <point x="170" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

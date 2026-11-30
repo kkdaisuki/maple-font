@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dentistrybottomverticalright" format="2">
+  <advance width="600"/>
+  <unicode hex="23BF"/>
+  <outline>
+    <component base="dentistrytopverticalright" yScale="-1.0" yOffset="730"/>
+  </outline>
+</glyph>

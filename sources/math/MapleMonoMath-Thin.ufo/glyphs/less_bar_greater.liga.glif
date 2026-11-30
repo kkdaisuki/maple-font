@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less_bar_greater.liga" format="2">
+  <advance width="600"/>
+  <outline>
+    <component base="arrow_pipe.decorator" xOffset="-40"/>
+    <component base="bar_pipe.decorator" xOffset="-600"/>
+    <component base="arrow_pipe.decorator" xScale="-1.0" xOffset="-560"/>
+  </outline>
+</glyph>

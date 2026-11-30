@@ -1,0 +1,11 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mathUpright.i" format="2">
+  <advance width="600"/>
+  <unicode hex="1D5C2"/>
+  <unicode hex="1D62A"/>
+  <unicode hex="1D692"/>
+  <outline>
+    <component base="mathUpright.idotless"/>
+    <component base="mathUpright.dotaccentcomb" xOffset="620" yOffset="-20"/>
+  </outline>
+</glyph>

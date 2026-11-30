@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="e-cy" format="2">
+  <advance width="600"/>
+  <unicode hex="0454"/>
+  <outline>
+    <component base="Eth.decorator" xOffset="95" yOffset="-100"/>
+    <component base="c"/>
+  </outline>
+</glyph>

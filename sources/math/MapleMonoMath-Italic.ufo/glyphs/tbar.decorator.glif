@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tbar.decorator" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="399" y="239" type="line"/>
+      <point x="436" y="239"/>
+      <point x="444" y="277" type="qcurve"/>
+      <point x="450" y="314"/>
+      <point x="412" y="314" type="qcurve"/>
+      <point x="98" y="314" type="line"/>
+      <point x="60" y="314"/>
+      <point x="54" y="277" type="qcurve"/>
+      <point x="46" y="239"/>
+      <point x="85" y="239" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

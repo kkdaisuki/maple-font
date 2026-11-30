@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ygrave.cv13" format="2">
+  <advance width="600"/>
+  <outline>
+    <component base="y.cv13"/>
+    <component base="gravecomb" xOffset="590"/>
+  </outline>
+</glyph>

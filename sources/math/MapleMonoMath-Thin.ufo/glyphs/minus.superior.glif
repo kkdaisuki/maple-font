@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="minus.superior" format="2">
+  <advance width="600"/>
+  <unicode hex="207B"/>
+  <outline>
+    <contour>
+      <point x="427" y="614" type="line"/>
+      <point x="454" y="614"/>
+      <point x="454" y="641.3506493506494" type="qcurve"/>
+      <point x="454" y="668"/>
+      <point x="427" y="668" type="qcurve"/>
+      <point x="173" y="668" type="line"/>
+      <point x="146" y="668"/>
+      <point x="146" y="641.3506493506494" type="qcurve"/>
+      <point x="146" y="614"/>
+      <point x="173" y="614" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="100" maximum="800" default="400">
+      <map input="100" output="100"/>
+      <map input="200" output="210"/>
+      <map input="300" output="320"/>
+      <map input="400" output="400"/>
+      <map input="500" output="490"/>
+      <map input="600" output="570"/>
+      <map input="700" output="680"/>
+      <map input="800" output="800"/>
+    </axis>
+  </axes>
+  <sources>
+    <source filename="MapleMonoMath-ThinItalic.ufo" name="Maple Mono Math ThinItalic" familyname="Maple Mono Math" stylename="ThinItalic">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="MapleMonoMath-Italic.ufo" name="Maple Mono Math Italic" familyname="Maple Mono Math" stylename="Italic">
+      <lib copy="1"/>
+      <groups copy="1"/>
+      <features copy="1"/>
+      <info copy="1"/>
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="MapleMonoMath-ExtraBoldItalic.ufo" name="Maple Mono Math ExtraBoldItalic" familyname="Maple Mono Math" stylename="ExtraBoldItalic">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="Maple Mono Math ThinItalic" familyname="Maple Mono Math" stylename="ThinItalic" filename="instance_ufos/MapleMonoMath-ThinItalic.ufo" stylemapfamilyname="Maple Mono Math ThinItalic" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </instance>
+    <instance name="Maple Mono Math ExtraLightItalic" familyname="Maple Mono Math" stylename="ExtraLightItalic" filename="instance_ufos/MapleMonoMath-ExtraLightItalic.ufo" stylemapfamilyname="Maple Mono Math ExtraLightItalic" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="210"/>
+      </location>
+    </instance>
+    <instance name="Maple Mono Math LightItalic" familyname="Maple Mono Math" stylename="LightItalic" filename="instance_ufos/MapleMonoMath-LightItalic.ufo" stylemapfamilyname="Maple Mono Math LightItalic" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="320"/>
+      </location>
+    </instance>
+    <instance name="Maple Mono Math Italic" familyname="Maple Mono Math" stylename="Italic" filename="instance_ufos/MapleMonoMath-Italic.ufo" stylemapfamilyname="Maple Mono Math Italic" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="Maple Mono Math MediumItalic" familyname="Maple Mono Math" stylename="MediumItalic" filename="instance_ufos/MapleMonoMath-MediumItalic.ufo" stylemapfamilyname="Maple Mono Math MediumItalic" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="490"/>
+      </location>
+    </instance>
+    <instance name="Maple Mono Math SemiBoldItalic" familyname="Maple Mono Math" stylename="SemiBoldItalic" filename="instance_ufos/MapleMonoMath-SemiBoldItalic.ufo" stylemapfamilyname="Maple Mono Math SemiBoldItalic" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="570"/>
+      </location>
+    </instance>
+    <instance name="Maple Mono Math BoldItalic" familyname="Maple Mono Math" stylename="BoldItalic" filename="instance_ufos/MapleMonoMath-BoldItalic.ufo" stylemapfamilyname="Maple Mono Math BoldItalic" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="680"/>
+      </location>
+    </instance>
+    <instance name="Maple Mono Math ExtraBoldItalic" familyname="Maple Mono Math" stylename="ExtraBoldItalic" filename="instance_ufos/MapleMonoMath-ExtraBoldItalic.ufo" stylemapfamilyname="Maple Mono Math ExtraBoldItalic" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </instance>
+  </instances>
+  <lib>
+    <dict>
+      <key>GSDimensionPlugin.Dimensions</key>
+      <dict>
+        <key>17C652C9-1B54-478F-A7AB-022AB883EB1C</key>
+        <dict/>
+        <key>4BE084A9-FE37-40A1-8A57-65F04112F3DD</key>
+        <dict/>
+        <key>8FECAE77-3B47-4A36-AD64-9594FD075E0A</key>
+        <dict/>
+      </dict>
+      <key>public.skipExportGlyphs</key>
+      <array>
+        <string>e.orig</string>
+      </array>
+    </dict>
+  </lib>
+</designspace>

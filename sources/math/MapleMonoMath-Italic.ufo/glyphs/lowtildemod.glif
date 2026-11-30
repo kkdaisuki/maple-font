@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lowtildemod" format="2">
+  <advance width="600"/>
+  <unicode hex="02F7"/>
+  <outline>
+    <contour>
+      <point x="306" y="-119" type="line"/>
+      <point x="301" y="-150"/>
+      <point x="273" y="-150" type="qcurve"/>
+      <point x="257" y="-150"/>
+      <point x="238" y="-124"/>
+      <point x="216" y="-90"/>
+      <point x="181" y="-63"/>
+      <point x="150" y="-63" type="qcurve"/>
+      <point x="101" y="-63"/>
+      <point x="52" y="-113"/>
+      <point x="46" y="-148" type="qcurve"/>
+      <point x="40" y="-181" type="line"/>
+      <point x="35" y="-212"/>
+      <point x="65" y="-212" type="qcurve"/>
+      <point x="97" y="-212"/>
+      <point x="102" y="-181" type="qcurve"/>
+      <point x="107" y="-155" type="line"/>
+      <point x="109" y="-142"/>
+      <point x="125" y="-126"/>
+      <point x="139" y="-126" type="qcurve"/>
+      <point x="155" y="-126"/>
+      <point x="173" y="-152"/>
+      <point x="194" y="-186"/>
+      <point x="230" y="-212"/>
+      <point x="262" y="-212" type="qcurve"/>
+      <point x="311" y="-212"/>
+      <point x="361" y="-161"/>
+      <point x="367" y="-126" type="qcurve"/>
+      <point x="372" y="-95" type="line"/>
+      <point x="379" y="-63"/>
+      <point x="347" y="-63" type="qcurve"/>
+      <point x="317" y="-63"/>
+      <point x="310" y="-95" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

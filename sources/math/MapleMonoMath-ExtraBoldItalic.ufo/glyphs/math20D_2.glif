@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="math20D2" format="2">
+  <unicode hex="20D2"/>
+  <outline>
+    <contour>
+      <point x="-336" y="-80" type="line"/>
+      <point x="-336" y="760" type="line"/>
+      <point x="-336" y="775"/>
+      <point x="-326" y="786" type="qcurve"/>
+      <point x="-315" y="796"/>
+      <point x="-300" y="796" type="qcurve"/>
+      <point x="-285" y="796"/>
+      <point x="-274" y="786" type="qcurve"/>
+      <point x="-264" y="775"/>
+      <point x="-264" y="760" type="qcurve"/>
+      <point x="-264" y="-80" type="line"/>
+      <point x="-264" y="-95"/>
+      <point x="-274" y="-106" type="qcurve"/>
+      <point x="-285" y="-116"/>
+      <point x="-300" y="-116" type="qcurve"/>
+      <point x="-315" y="-116"/>
+      <point x="-326" y="-106" type="qcurve"/>
+      <point x="-336" y="-95"/>
+      <point x="-336" y="-80" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

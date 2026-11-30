@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sevensuperior" format="2">
+  <advance width="600"/>
+  <unicode hex="2077"/>
+  <outline>
+    <contour>
+      <point x="239" y="461" type="line"/>
+      <point x="237" y="457"/>
+      <point x="233" y="449"/>
+      <point x="233" y="446" type="qcurve"/>
+      <point x="229" y="430"/>
+      <point x="252" y="430" type="qcurve"/>
+      <point x="263" y="430"/>
+      <point x="276" y="438"/>
+      <point x="281" y="446" type="qcurve"/>
+      <point x="494" y="819" type="line"/>
+      <point x="496" y="824"/>
+      <point x="501" y="833"/>
+      <point x="502" y="839" type="qcurve"/>
+      <point x="507" y="874"/>
+      <point x="471" y="874" type="qcurve"/>
+      <point x="256" y="874" type="line"/>
+      <point x="234" y="874"/>
+      <point x="229" y="851" type="qcurve"/>
+      <point x="224" y="828"/>
+      <point x="248" y="828" type="qcurve"/>
+      <point x="428" y="828" type="line"/>
+      <point x="437" y="828"/>
+      <point x="444" y="823"/>
+      <point x="442" y="818" type="qcurve"/>
+      <point x="442" y="815"/>
+      <point x="439" y="807" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

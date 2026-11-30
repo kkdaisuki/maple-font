@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="math23A4" format="2">
+  <advance width="600"/>
+  <unicode hex="23A4"/>
+  <outline>
+    <contour>
+      <point x="364" y="-140" type="line"/>
+      <point x="364" y="810" type="line"/>
+      <point x="400" y="774" type="line"/>
+      <point x="160" y="774" type="line"/>
+      <point x="145" y="774"/>
+      <point x="135" y="785" type="qcurve"/>
+      <point x="124" y="795"/>
+      <point x="124" y="810" type="qcurve"/>
+      <point x="124" y="825"/>
+      <point x="135" y="835" type="qcurve"/>
+      <point x="145" y="846"/>
+      <point x="160" y="846" type="qcurve"/>
+      <point x="400" y="846" type="line"/>
+      <point x="415" y="846"/>
+      <point x="425" y="835" type="qcurve"/>
+      <point x="436" y="825"/>
+      <point x="436" y="810" type="qcurve"/>
+      <point x="436" y="-140" type="line"/>
+      <point x="436" y="-155"/>
+      <point x="425" y="-165" type="qcurve"/>
+      <point x="415" y="-176"/>
+      <point x="400" y="-176" type="qcurve"/>
+      <point x="385" y="-176"/>
+      <point x="375" y="-165" type="qcurve"/>
+      <point x="364" y="-155"/>
+      <point x="364" y="-140" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Hardsign-cy" format="2">
+  <advance width="600"/>
+  <unicode hex="042A"/>
+  <outline>
+    <contour>
+      <point x="260" y="630" type="line"/>
+      <point x="260" y="730"/>
+      <point x="160" y="730" type="qcurve"/>
+      <point x="55" y="730" type="line"/>
+      <point x="-5" y="730"/>
+      <point x="-5" y="670" type="qcurve"/>
+      <point x="-5" y="610"/>
+      <point x="55" y="610" type="qcurve"/>
+      <point x="60" y="610" type="line"/>
+      <point x="110" y="610"/>
+      <point x="110" y="560" type="qcurve"/>
+      <point x="110" y="100" type="line"/>
+      <point x="110" y="0"/>
+      <point x="210" y="0" type="qcurve"/>
+      <point x="310" y="0" type="line"/>
+      <point x="389" y="0"/>
+      <point x="506" y="55"/>
+      <point x="570" y="156"/>
+      <point x="570" y="223" type="qcurve"/>
+      <point x="570" y="291"/>
+      <point x="506" y="390"/>
+      <point x="389" y="445"/>
+      <point x="310" y="445" type="qcurve"/>
+      <point x="260" y="445" type="line"/>
+    </contour>
+    <contour>
+      <point x="260" y="315" type="line"/>
+      <point x="310" y="315" type="line"/>
+      <point x="360" y="315"/>
+      <point x="420" y="265"/>
+      <point x="420" y="222" type="qcurve"/>
+      <point x="420" y="180"/>
+      <point x="361" y="130"/>
+      <point x="311" y="130" type="qcurve"/>
+      <point x="310" y="130" type="line"/>
+      <point x="260" y="130"/>
+      <point x="260" y="180" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

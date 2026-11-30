@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less_bar.liga" format="2">
+  <advance width="600"/>
+  <outline>
+    <component base="bar_greater.liga" xScale="-1.0"/>
+  </outline>
+</glyph>

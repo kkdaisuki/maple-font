@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="divides" format="2">
+  <advance width="600"/>
+  <unicode hex="2223"/>
+  <outline>
+    <contour>
+      <point x="218" y="-10" type="qcurve"/>
+      <point x="293" y="-10"/>
+      <point x="306" y="65" type="qcurve"/>
+      <point x="412" y="665" type="line"/>
+      <point x="425" y="740"/>
+      <point x="350" y="740" type="qcurve"/>
+      <point x="275" y="740"/>
+      <point x="262" y="665" type="qcurve"/>
+      <point x="156" y="65" type="line"/>
+      <point x="143" y="-10"/>
+    </contour>
+  </outline>
+</glyph>

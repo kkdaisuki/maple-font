@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="parallel" format="2">
+  <advance width="600"/>
+  <unicode hex="2225"/>
+  <outline>
+    <contour>
+      <point x="200" y="-10" type="qcurve"/>
+      <point x="245" y="-10"/>
+      <point x="245" y="35" type="qcurve"/>
+      <point x="245" y="695" type="line"/>
+      <point x="245" y="740"/>
+      <point x="200" y="740" type="qcurve"/>
+      <point x="155" y="740"/>
+      <point x="155" y="695" type="qcurve"/>
+      <point x="155" y="35" type="line"/>
+      <point x="155" y="-10"/>
+    </contour>
+    <contour>
+      <point x="400" y="-10" type="qcurve"/>
+      <point x="445" y="-10"/>
+      <point x="445" y="35" type="qcurve"/>
+      <point x="445" y="695" type="line"/>
+      <point x="445" y="740"/>
+      <point x="400" y="740" type="qcurve"/>
+      <point x="355" y="740"/>
+      <point x="355" y="695" type="qcurve"/>
+      <point x="355" y="35" type="line"/>
+      <point x="355" y="-10"/>
+    </contour>
+  </outline>
+</glyph>

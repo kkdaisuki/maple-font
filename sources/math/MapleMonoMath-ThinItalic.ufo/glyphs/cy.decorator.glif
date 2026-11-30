@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cy.decorator" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="430.48837209302326" y="-140" type="qcurve"/>
+      <point x="456.2325581395349" y="-140"/>
+      <point x="460" y="-115" type="qcurve"/>
+      <point x="484" y="20" type="line"/>
+      <point x="488" y="45"/>
+      <point x="463.17241379310343" y="45" type="qcurve"/>
+      <point x="438.3448275862069" y="45"/>
+      <point x="434" y="20" type="qcurve"/>
+      <point x="410" y="-115" type="line"/>
+      <point x="406" y="-140"/>
+    </contour>
+  </outline>
+</glyph>

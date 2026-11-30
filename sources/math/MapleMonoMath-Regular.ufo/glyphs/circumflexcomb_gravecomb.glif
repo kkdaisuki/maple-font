@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflexcomb_gravecomb" format="2">
+  <outline>
+    <contour>
+      <point x="-118" y="760" type="qcurve"/>
+      <point x="-56" y="760"/>
+      <point x="-97" y="807" type="qcurve"/>
+      <point x="-158" y="875" type="line"/>
+      <point x="-180" y="900"/>
+      <point x="-213" y="900" type="qcurve"/>
+      <point x="-235" y="900"/>
+      <point x="-255" y="889"/>
+      <point x="-250" y="868"/>
+      <point x="-235" y="851" type="qcurve"/>
+      <point x="-172" y="783" type="line"/>
+      <point x="-152" y="760"/>
+    </contour>
+    <contour>
+      <point x="-414" y="645" type="qcurve"/>
+      <point x="-382" y="645"/>
+      <point x="-357" y="668" type="qcurve"/>
+      <point x="-329" y="695" type="line"/>
+      <point x="-300" y="724"/>
+      <point x="-271" y="695" type="qcurve"/>
+      <point x="-244" y="669" type="line"/>
+      <point x="-220" y="645"/>
+      <point x="-186" y="645" type="qcurve"/>
+      <point x="-118" y="645"/>
+      <point x="-166" y="693" type="qcurve"/>
+      <point x="-228" y="755" type="line"/>
+      <point x="-258" y="785"/>
+      <point x="-300" y="785" type="qcurve"/>
+      <point x="-341" y="785"/>
+      <point x="-371" y="755" type="qcurve"/>
+      <point x="-434" y="692" type="line"/>
+      <point x="-481" y="645"/>
+    </contour>
+  </outline>
+</glyph>

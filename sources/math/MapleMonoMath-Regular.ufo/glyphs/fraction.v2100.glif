@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="fraction.v2100" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="37" y="-678" type="line"/>
+      <point x="497" y="1354" type="line"/>
+      <point x="500" y="1367"/>
+      <point x="512" y="1375" type="qcurve"/>
+      <point x="524" y="1382"/>
+      <point x="538" y="1379" type="qcurve"/>
+      <point x="551" y="1376"/>
+      <point x="559" y="1364" type="qcurve"/>
+      <point x="566" y="1352"/>
+      <point x="563" y="1338" type="qcurve"/>
+      <point x="103" y="-694" type="line"/>
+      <point x="100" y="-707"/>
+      <point x="88" y="-715" type="qcurve"/>
+      <point x="76" y="-722"/>
+      <point x="62" y="-719" type="qcurve"/>
+      <point x="49" y="-716"/>
+      <point x="41" y="-704" type="qcurve"/>
+      <point x="34" y="-692"/>
+      <point x="37" y="-678" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

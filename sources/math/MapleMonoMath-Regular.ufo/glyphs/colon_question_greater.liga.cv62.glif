@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="colon_question_greater.liga.cv62" format="2">
+  <advance width="600"/>
+  <outline>
+    <component base="question.cv62" xOffset="-600"/>
+    <component base="colon.case" xOffset="-1000"/>
+    <component base="greater" xOffset="-50"/>
+  </outline>
+</glyph>

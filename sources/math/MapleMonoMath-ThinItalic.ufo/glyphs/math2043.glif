@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="math2043" format="2">
+  <advance width="600"/>
+  <unicode hex="2043"/>
+  <outline>
+    <contour>
+      <point x="170" y="316" type="line"/>
+      <point x="430" y="316" type="line"/>
+      <point x="436" y="316"/>
+      <point x="441" y="311" type="qcurve"/>
+      <point x="446" y="306"/>
+      <point x="446" y="300" type="qcurve"/>
+      <point x="446" y="294"/>
+      <point x="441" y="289" type="qcurve"/>
+      <point x="436" y="284"/>
+      <point x="430" y="284" type="qcurve"/>
+      <point x="170" y="284" type="line"/>
+      <point x="164" y="284"/>
+      <point x="159" y="289" type="qcurve"/>
+      <point x="154" y="294"/>
+      <point x="154" y="300" type="qcurve"/>
+      <point x="154" y="306"/>
+      <point x="159" y="311" type="qcurve"/>
+      <point x="164" y="316"/>
+      <point x="170" y="316" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

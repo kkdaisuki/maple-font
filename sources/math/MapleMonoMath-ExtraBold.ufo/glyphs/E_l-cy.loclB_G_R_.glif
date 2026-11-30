@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="El-cy.loclBGR" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="305" y="555" type="line"/>
+      <point x="304" y="562"/>
+      <point x="297" y="562"/>
+      <point x="295" y="555" type="qcurve"/>
+      <point x="205" y="59" type="line"/>
+      <point x="193" y="-10"/>
+      <point x="122" y="-10" type="qcurve"/>
+      <point x="52" y="-10"/>
+      <point x="65" y="59" type="qcurve"/>
+      <point x="175" y="630" type="line"/>
+      <point x="185" y="680"/>
+      <point x="227" y="730"/>
+      <point x="277" y="730" type="qcurve"/>
+      <point x="325" y="730" type="line"/>
+      <point x="375" y="730"/>
+      <point x="415" y="680"/>
+      <point x="425" y="630" type="qcurve"/>
+      <point x="535" y="59" type="line"/>
+      <point x="549" y="-10"/>
+      <point x="478" y="-10" type="qcurve"/>
+      <point x="407" y="-10"/>
+      <point x="395" y="59" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

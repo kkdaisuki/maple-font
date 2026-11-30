@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mathUpright.N" format="2">
+  <advance width="600"/>
+  <unicode hex="1D5AD"/>
+  <unicode hex="1D615"/>
+  <unicode hex="1D67D"/>
+  <outline>
+    <contour>
+      <point x="110" y="15" type="line"/>
+      <point x="110" y="-10"/>
+      <point x="135" y="-10" type="qcurve"/>
+      <point x="160" y="-10"/>
+      <point x="160" y="15" type="qcurve"/>
+      <point x="160" y="680" type="line"/>
+      <point x="396" y="23" type="line"/>
+      <point x="402" y="7"/>
+      <point x="425" y="-10"/>
+      <point x="443" y="-10" type="qcurve"/>
+      <point x="490" y="-10"/>
+      <point x="490" y="37" type="qcurve"/>
+      <point x="490" y="715" type="line"/>
+      <point x="490" y="740"/>
+      <point x="465" y="740" type="qcurve"/>
+      <point x="440" y="740"/>
+      <point x="440" y="715" type="qcurve"/>
+      <point x="440" y="50" type="line"/>
+      <point x="204" y="707" type="line"/>
+      <point x="198" y="724"/>
+      <point x="175" y="740"/>
+      <point x="157" y="740" type="qcurve"/>
+      <point x="110" y="740"/>
+      <point x="110" y="693" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

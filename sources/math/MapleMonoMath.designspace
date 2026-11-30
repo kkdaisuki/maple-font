@@ -1,0 +1,102 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="100" maximum="800" default="400">
+      <map input="100" output="100"/>
+      <map input="200" output="210"/>
+      <map input="300" output="320"/>
+      <map input="400" output="400"/>
+      <map input="500" output="490"/>
+      <map input="600" output="570"/>
+      <map input="700" output="680"/>
+      <map input="800" output="800"/>
+    </axis>
+  </axes>
+  <sources>
+    <source filename="MapleMonoMath-Thin.ufo" name="Maple Mono Math Thin" familyname="Maple Mono Math" stylename="Thin">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </source>
+    <source filename="MapleMonoMath-Regular.ufo" name="Maple Mono Math Regular" familyname="Maple Mono Math" stylename="Regular">
+      <lib copy="1"/>
+      <groups copy="1"/>
+      <features copy="1"/>
+      <info copy="1"/>
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </source>
+    <source filename="MapleMonoMath-ExtraBold.ufo" name="Maple Mono Math ExtraBold" familyname="Maple Mono Math" stylename="ExtraBold">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance name="Maple Mono Math Thin" familyname="Maple Mono Math" stylename="Thin" filename="instance_ufos/MapleMonoMath-Thin.ufo" stylemapfamilyname="Maple Mono Math Thin" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+      </location>
+    </instance>
+    <instance name="Maple Mono Math ExtraLight" familyname="Maple Mono Math" stylename="ExtraLight" filename="instance_ufos/MapleMonoMath-ExtraLight.ufo" stylemapfamilyname="Maple Mono Math ExtraLight" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="210"/>
+      </location>
+    </instance>
+    <instance name="Maple Mono Math Light" familyname="Maple Mono Math" stylename="Light" filename="instance_ufos/MapleMonoMath-Light.ufo" stylemapfamilyname="Maple Mono Math Light" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="320"/>
+      </location>
+    </instance>
+    <instance name="Maple Mono Math Regular" familyname="Maple Mono Math" stylename="Regular" filename="instance_ufos/MapleMonoMath-Regular.ufo" stylemapfamilyname="Maple Mono Math" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+      </location>
+    </instance>
+    <instance name="Maple Mono Math Medium" familyname="Maple Mono Math" stylename="Medium" filename="instance_ufos/MapleMonoMath-Medium.ufo" stylemapfamilyname="Maple Mono Math Medium" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="490"/>
+      </location>
+    </instance>
+    <instance name="Maple Mono Math SemiBold" familyname="Maple Mono Math" stylename="SemiBold" filename="instance_ufos/MapleMonoMath-SemiBold.ufo" stylemapfamilyname="Maple Mono Math SemiBold" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="570"/>
+      </location>
+    </instance>
+    <instance name="Maple Mono Math Bold" familyname="Maple Mono Math" stylename="Bold" filename="instance_ufos/MapleMonoMath-Bold.ufo" stylemapfamilyname="Maple Mono Math Bold" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="680"/>
+      </location>
+    </instance>
+    <instance name="Maple Mono Math ExtraBold" familyname="Maple Mono Math" stylename="ExtraBold" filename="instance_ufos/MapleMonoMath-ExtraBold.ufo" stylemapfamilyname="Maple Mono Math ExtraBold" stylemapstylename="regular">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+      </location>
+    </instance>
+  </instances>
+  <lib>
+    <dict>
+      <key>GSDimensionPlugin.Dimensions</key>
+      <dict>
+        <key>038CC824-B076-4D4C-98DA-8BA9D100F4E5</key>
+        <dict/>
+        <key>45319DAE-2862-44D8-831C-35A5EF9BCA3E</key>
+        <dict/>
+        <key>5520A8B2-081D-490B-B344-BE89DE88E20E</key>
+        <dict/>
+      </dict>
+      <key>public.skipExportGlyphs</key>
+      <array>
+        <string>arrow_bar</string>
+        <string>arrow_double.decorator</string>
+        <string>arrow_double.decorator.cv01</string>
+        <string>arrow_double_rev.decorator</string>
+        <string>arrow_single.decorator</string>
+        <string>arrow_single.decorator.cv01</string>
+        <string>arrow_single_rev.decorator</string>
+        <string>e.orig</string>
+      </array>
+    </dict>
+  </lib>
+</designspace>

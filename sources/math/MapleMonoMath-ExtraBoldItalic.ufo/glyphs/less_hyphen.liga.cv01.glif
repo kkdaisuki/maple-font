@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less_hyphen.liga.cv01" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="-174" y="543" type="line"/>
+      <point x="-118" y="590"/>
+      <point x="-158" y="638" type="qcurve"/>
+      <point x="-197" y="686"/>
+      <point x="-254" y="638" type="qcurve"/>
+      <point x="-535" y="400" type="line"/>
+      <point x="-619" y="330"/>
+      <point x="-560" y="260" type="qcurve"/>
+      <point x="-362" y="22" type="line"/>
+      <point x="-323" y="-25"/>
+      <point x="-266" y="23" type="qcurve"/>
+      <point x="-211" y="70"/>
+      <point x="-249" y="117" type="qcurve"/>
+      <point x="-372" y="265" type="line"/>
+      <point x="447" y="265" type="line"/>
+      <point x="512" y="265"/>
+      <point x="523" y="330" type="qcurve"/>
+      <point x="535" y="395"/>
+      <point x="470" y="395" type="qcurve"/>
+      <point x="-349" y="395" type="line"/>
+    </contour>
+  </outline>
+</glyph>

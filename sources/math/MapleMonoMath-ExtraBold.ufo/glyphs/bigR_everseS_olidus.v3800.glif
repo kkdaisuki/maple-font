@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bigReverseSolidus.v3800" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="474" y="-1543" type="line"/>
+      <point x="34" y="2193" type="line"/>
+      <point x="32" y="2212"/>
+      <point x="44" y="2227" type="qcurve"/>
+      <point x="55" y="2242"/>
+      <point x="75" y="2244" type="qcurve"/>
+      <point x="94" y="2246"/>
+      <point x="109" y="2234" type="qcurve"/>
+      <point x="124" y="2223"/>
+      <point x="126" y="2203" type="qcurve"/>
+      <point x="566" y="-1533" type="line"/>
+      <point x="568" y="-1552"/>
+      <point x="556" y="-1567" type="qcurve"/>
+      <point x="545" y="-1582"/>
+      <point x="525" y="-1584" type="qcurve"/>
+      <point x="506" y="-1586"/>
+      <point x="491" y="-1574" type="qcurve"/>
+      <point x="476" y="-1563"/>
+      <point x="474" y="-1543" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

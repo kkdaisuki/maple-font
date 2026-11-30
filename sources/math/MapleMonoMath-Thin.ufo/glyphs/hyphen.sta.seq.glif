@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hyphen.sta.seq" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="610" y="305" type="line"/>
+      <point x="610" y="355" type="line"/>
+      <point x="115" y="355" type="line"/>
+      <point x="90" y="355"/>
+      <point x="90" y="330" type="qcurve"/>
+      <point x="90" y="305"/>
+      <point x="115" y="305" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

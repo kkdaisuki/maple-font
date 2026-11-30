@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mathUpright.nine" format="2">
+  <advance width="600"/>
+  <unicode hex="1D7EB"/>
+  <unicode hex="1D7FF"/>
+  <outline>
+    <component base="mathUpright.six" xScale="-1.0" yScale="-1.0" xOffset="600" yOffset="729"/>
+  </outline>
+</glyph>

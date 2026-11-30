@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="radical.ext" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="400" y="0" type="line"/>
+      <point x="400" y="320" type="line"/>
+      <point x="400" y="320"/>
+      <point x="409" y="320" type="qcurve"/>
+      <point x="419" y="320"/>
+      <point x="432" y="320" type="qcurve"/>
+      <point x="445" y="320"/>
+      <point x="455" y="320" type="qcurve"/>
+      <point x="464" y="320"/>
+      <point x="464" y="320" type="qcurve"/>
+      <point x="464" y="0" type="line"/>
+      <point x="464" y="0"/>
+      <point x="455" y="0" type="qcurve"/>
+      <point x="445" y="0"/>
+      <point x="432" y="0" type="qcurve"/>
+      <point x="419" y="0"/>
+      <point x="409" y="0" type="qcurve"/>
+      <point x="400" y="0"/>
+      <point x="400" y="0" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mathUpright.Xi" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="440" y="325" type="line"/>
+      <point x="485" y="325"/>
+      <point x="485" y="370" type="qcurve"/>
+      <point x="485" y="415"/>
+      <point x="440" y="415" type="qcurve"/>
+      <point x="160" y="415" type="line"/>
+      <point x="115" y="415"/>
+      <point x="115" y="370" type="qcurve"/>
+      <point x="115" y="325"/>
+      <point x="160" y="325" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="480" y="0" type="line"/>
+      <point x="525" y="0"/>
+      <point x="525" y="45" type="qcurve"/>
+      <point x="525" y="90"/>
+      <point x="480" y="90" type="qcurve"/>
+      <point x="120" y="90" type="line"/>
+      <point x="75" y="90"/>
+      <point x="75" y="45" type="qcurve"/>
+      <point x="75" y="0"/>
+      <point x="120" y="0" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="480" y="640" type="line"/>
+      <point x="525" y="640"/>
+      <point x="525" y="685" type="qcurve"/>
+      <point x="525" y="730"/>
+      <point x="480" y="730" type="qcurve"/>
+      <point x="120" y="730" type="line"/>
+      <point x="75" y="730"/>
+      <point x="75" y="685" type="qcurve"/>
+      <point x="75" y="640"/>
+      <point x="120" y="640" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

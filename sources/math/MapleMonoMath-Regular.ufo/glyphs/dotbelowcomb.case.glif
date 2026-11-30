@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotbelowcomb.case" format="2">
+  <outline>
+    <contour>
+      <point x="-300" y="-213" type="qcurve"/>
+      <point x="-267" y="-213"/>
+      <point x="-229" y="-179"/>
+      <point x="-229" y="-150" type="qcurve"/>
+      <point x="-229" y="-120"/>
+      <point x="-267" y="-85"/>
+      <point x="-300" y="-85" type="qcurve"/>
+      <point x="-333" y="-85"/>
+      <point x="-371" y="-120"/>
+      <point x="-371" y="-150" type="qcurve"/>
+      <point x="-371" y="-179"/>
+      <point x="-333" y="-213"/>
+    </contour>
+  </outline>
+</glyph>

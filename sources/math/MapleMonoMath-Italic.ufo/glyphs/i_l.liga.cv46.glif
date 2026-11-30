@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="i_l.liga.cv46" format="2">
+  <advance width="600"/>
+  <outline>
+    <component base="i.cv33" xOffset="-600"/>
+    <component base="l.cv46"/>
+  </outline>
+</glyph>

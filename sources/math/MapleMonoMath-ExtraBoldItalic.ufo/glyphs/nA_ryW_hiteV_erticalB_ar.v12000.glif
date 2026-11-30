@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="nAryWhiteVerticalBar.v12000" format="2">
+  <advance width="1200"/>
+  <outline>
+    <contour>
+      <point x="434" y="5130" type="line"/>
+      <point x="766" y="5130" type="line"/>
+      <point x="784" y="5130"/>
+      <point x="796" y="5118" type="qcurve"/>
+      <point x="808" y="5105"/>
+      <point x="808" y="5088" type="qcurve"/>
+      <point x="808" y="-4428" type="line"/>
+      <point x="808" y="-4445"/>
+      <point x="796" y="-4458" type="qcurve"/>
+      <point x="784" y="-4470"/>
+      <point x="766" y="-4470" type="qcurve"/>
+      <point x="434" y="-4470" type="line"/>
+      <point x="416" y="-4470"/>
+      <point x="404" y="-4458" type="qcurve"/>
+      <point x="392" y="-4445"/>
+      <point x="392" y="-4428" type="qcurve"/>
+      <point x="392" y="5088" type="line"/>
+      <point x="392" y="5105"/>
+      <point x="404" y="5118" type="qcurve"/>
+      <point x="416" y="5130"/>
+      <point x="434" y="5130" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="475" y="5088" type="line"/>
+      <point x="475" y="-4428" type="line"/>
+      <point x="434" y="-4387" type="line"/>
+      <point x="766" y="-4387" type="line"/>
+      <point x="725" y="-4428" type="line"/>
+      <point x="725" y="5088" type="line"/>
+      <point x="766" y="5047" type="line"/>
+      <point x="434" y="5047" type="line"/>
+      <point x="475" y="5088" type="line"/>
+    </contour>
+    <contour>
+      <point x="600" y="-5670" type="line"/>
+      <point x="601" y="-5670" type="line"/>
+    </contour>
+    <contour>
+      <point x="600" y="6330" type="line"/>
+      <point x="601" y="6330" type="line"/>
+    </contour>
+  </outline>
+</glyph>

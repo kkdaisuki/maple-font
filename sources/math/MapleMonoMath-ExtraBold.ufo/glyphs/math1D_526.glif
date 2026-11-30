@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="math1D526" format="2">
+  <advance width="600"/>
+  <unicode hex="1D526"/>
+  <outline>
+    <component base="math1D526.stem"/>
+    <component base="fraktur.dotaccentcomb" xOffset="620" yOffset="-20"/>
+  </outline>
+</glyph>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="znotationrightimagebracket.v5200" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="215" y="2900" type="line"/>
+      <point x="605" y="330"/>
+      <point x="215" y="-2240" type="qcurve"/>
+      <point x="214" y="-2246"/>
+      <point x="210" y="-2249" type="qcurve"/>
+      <point x="205" y="-2253"/>
+      <point x="199" y="-2253" type="qcurve"/>
+      <point x="193" y="-2252"/>
+      <point x="189" y="-2248" type="qcurve"/>
+      <point x="185" y="-2243"/>
+      <point x="185" y="-2237" type="qcurve"/>
+      <point x="185" y="2898" type="line"/>
+      <point x="185" y="2903"/>
+      <point x="189" y="2908" type="qcurve"/>
+      <point x="193" y="2912"/>
+      <point x="199" y="2913" type="qcurve"/>
+      <point x="205" y="2913"/>
+      <point x="210" y="2909" type="qcurve"/>
+      <point x="214" y="2906"/>
+      <point x="215" y="2900" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="215" y="2898" type="line"/>
+      <point x="215" y="-2237" type="line"/>
+      <point x="185" y="-2235" type="line"/>
+      <point x="575" y="330"/>
+      <point x="185" y="2895" type="qcurve"/>
+      <point x="215" y="2898" type="line"/>
+    </contour>
+  </outline>
+</glyph>

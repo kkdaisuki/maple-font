@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="epsilonreversedlunatesymbol" format="2">
+  <advance width="600"/>
+  <unicode hex="03F6"/>
+  <outline>
+    <component base="epsilonlunatesymbol" xScale="-1.0" xOffset="603"/>
+  </outline>
+</glyph>

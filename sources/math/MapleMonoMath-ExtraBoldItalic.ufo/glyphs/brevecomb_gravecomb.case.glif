@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb_gravecomb.case" format="2">
+  <outline>
+    <contour>
+      <point x="-221" y="900" type="qcurve"/>
+      <point x="-199" y="900"/>
+      <point x="-171" y="919"/>
+      <point x="-170" y="948"/>
+      <point x="-191" y="962" type="qcurve"/>
+      <point x="-228" y="987" type="line"/>
+      <point x="-244" y="998"/>
+      <point x="-271" y="1020"/>
+      <point x="-293" y="1020" type="qcurve"/>
+      <point x="-322" y="1020"/>
+      <point x="-357" y="999"/>
+      <point x="-357" y="969"/>
+      <point x="-334" y="955" type="qcurve"/>
+      <point x="-293" y="930" type="line"/>
+      <point x="-276" y="920"/>
+      <point x="-241" y="900"/>
+    </contour>
+    <contour>
+      <point x="-423" y="866" type="qcurve"/>
+      <point x="-419" y="839"/>
+      <point x="-389" y="814" type="qcurve"/>
+      <point x="-341" y="775"/>
+      <point x="-243" y="775" type="qcurve"/>
+      <point x="-144" y="775"/>
+      <point x="-83" y="814" type="qcurve"/>
+      <point x="-44" y="839"/>
+      <point x="-31" y="866" type="qcurve"/>
+      <point x="-21" y="886"/>
+      <point x="-57" y="915"/>
+      <point x="-84" y="915" type="qcurve"/>
+      <point x="-95" y="915"/>
+      <point x="-120" y="906"/>
+      <point x="-136" y="891" type="qcurve"/>
+      <point x="-149" y="878"/>
+      <point x="-163" y="873" type="qcurve"/>
+      <point x="-189" y="865"/>
+      <point x="-228" y="865" type="qcurve"/>
+      <point x="-265" y="865"/>
+      <point x="-289" y="873" type="qcurve"/>
+      <point x="-296" y="875"/>
+      <point x="-306" y="884"/>
+      <point x="-310" y="891" type="qcurve"/>
+      <point x="-320" y="908"/>
+      <point x="-343" y="915"/>
+      <point x="-354" y="915" type="qcurve"/>
+      <point x="-381" y="915"/>
+      <point x="-427" y="888"/>
+    </contour>
+  </outline>
+</glyph>

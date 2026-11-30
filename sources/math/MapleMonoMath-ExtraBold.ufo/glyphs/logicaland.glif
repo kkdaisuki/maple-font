@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="logicaland" format="2">
+  <advance width="600"/>
+  <unicode hex="2227"/>
+  <outline>
+    <contour>
+      <point x="33" y="112" type="line"/>
+      <point x="253" y="592" type="line"/>
+      <point x="261" y="611"/>
+      <point x="281" y="618" type="qcurve"/>
+      <point x="300" y="626"/>
+      <point x="319" y="618" type="qcurve"/>
+      <point x="339" y="611"/>
+      <point x="347" y="592" type="qcurve"/>
+      <point x="567" y="112" type="line"/>
+      <point x="576" y="92"/>
+      <point x="569" y="72" type="qcurve"/>
+      <point x="561" y="52"/>
+      <point x="542" y="43" type="qcurve"/>
+      <point x="522" y="34"/>
+      <point x="502" y="41" type="qcurve"/>
+      <point x="482" y="49"/>
+      <point x="473" y="68" type="qcurve"/>
+      <point x="253" y="548" type="line"/>
+      <point x="347" y="548" type="line"/>
+      <point x="127" y="68" type="line"/>
+      <point x="118" y="49"/>
+      <point x="98" y="41" type="qcurve"/>
+      <point x="78" y="34"/>
+      <point x="58" y="43" type="qcurve"/>
+      <point x="39" y="52"/>
+      <point x="31" y="72" type="qcurve"/>
+      <point x="24" y="92"/>
+      <point x="33" y="112" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

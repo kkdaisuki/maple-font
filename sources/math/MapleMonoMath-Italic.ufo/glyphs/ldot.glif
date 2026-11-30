@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ldot" format="2">
+  <advance width="600"/>
+  <unicode hex="0140"/>
+  <outline>
+    <component base="l.cv35" xOffset="-20"/>
+    <component base="period" xOffset="227" yOffset="275"/>
+  </outline>
+</glyph>

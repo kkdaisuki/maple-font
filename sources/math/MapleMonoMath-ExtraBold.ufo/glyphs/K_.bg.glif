@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="K.bg" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="620" y="-300" type="line"/>
+      <point x="-20" y="-300" type="line"/>
+      <point x="-20" y="1020" type="line"/>
+      <point x="620" y="1020" type="line"/>
+    </contour>
+    <contour>
+      <point x="215" y="665" type="line"/>
+      <point x="215" y="740"/>
+      <point x="140" y="740" type="qcurve"/>
+      <point x="65" y="740"/>
+      <point x="65" y="665" type="qcurve"/>
+      <point x="65" y="65" type="line"/>
+      <point x="65" y="-10"/>
+      <point x="140" y="-10" type="qcurve"/>
+      <point x="215" y="-10"/>
+      <point x="215" y="65" type="qcurve"/>
+      <point x="215" y="265" type="line"/>
+      <point x="230" y="286" type="line"/>
+      <point x="382" y="39" type="line"/>
+      <point x="397" y="15"/>
+      <point x="439" y="-10"/>
+      <point x="468" y="-10" type="qcurve"/>
+      <point x="496" y="-10"/>
+      <point x="535" y="12"/>
+      <point x="544" y="55"/>
+      <point x="524" y="88" type="qcurve"/>
+      <point x="325" y="417" type="line"/>
+      <point x="494" y="648" type="line"/>
+      <point x="516" y="678"/>
+      <point x="507" y="719"/>
+      <point x="467" y="740"/>
+      <point x="442" y="740" type="qcurve"/>
+      <point x="391" y="740"/>
+      <point x="356" y="695" type="qcurve"/>
+      <point x="215" y="512" type="line"/>
+    </contour>
+  </outline>
+</glyph>

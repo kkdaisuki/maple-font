@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="degree" format="2">
+  <advance width="600"/>
+  <unicode hex="00B0"/>
+  <outline>
+    <contour>
+      <point x="301.1301775147929" y="460" type="qcurve"/>
+      <point x="344" y="460"/>
+      <point x="414" y="495"/>
+      <point x="462" y="559"/>
+      <point x="469" y="600.0092592592592" type="qcurve"/>
+      <point x="480" y="662"/>
+      <point x="414.06666666666666" y="740"/>
+      <point x="350.0444444444444" y="740" type="qcurve"/>
+      <point x="308" y="740"/>
+      <point x="237" y="705"/>
+      <point x="190" y="642"/>
+      <point x="183" y="600" type="qcurve"/>
+      <point x="172" y="538.2068965517242"/>
+      <point x="237.301775147929" y="460"/>
+    </contour>
+    <contour>
+      <point x="308" y="500" type="qcurve"/>
+      <point x="265.1578947368421" y="500"/>
+      <point x="220" y="556"/>
+      <point x="228" y="600.5" type="qcurve"/>
+      <point x="236" y="645"/>
+      <point x="301.48936170212767" y="701"/>
+      <point x="344" y="701" type="qcurve"/>
+      <point x="388" y="701"/>
+      <point x="432" y="645"/>
+      <point x="424" y="600.5" type="qcurve"/>
+      <point x="416" y="556"/>
+      <point x="351.6595744680851" y="500"/>
+    </contour>
+  </outline>
+</glyph>

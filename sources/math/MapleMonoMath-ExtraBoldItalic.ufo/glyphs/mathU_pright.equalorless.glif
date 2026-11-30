@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mathUpright.equalorless" format="2">
+  <advance width="600"/>
+  <unicode hex="22DC"/>
+  <outline>
+    <contour>
+      <point x="446" y="541" type="line"/>
+      <point x="495" y="561"/>
+      <point x="543" y="529"/>
+      <point x="543" y="477" type="qcurve"/>
+      <point x="543" y="437"/>
+      <point x="510" y="424" type="qcurve"/>
+      <point x="263" y="330" type="line"/>
+      <point x="245" y="323"/>
+      <point x="247" y="297"/>
+      <point x="263" y="290" type="qcurve"/>
+      <point x="510" y="195" type="line"/>
+      <point x="543" y="182"/>
+      <point x="543" y="142" type="qcurve"/>
+      <point x="543" y="90"/>
+      <point x="494" y="59"/>
+      <point x="446" y="79" type="qcurve"/>
+      <point x="115" y="217" type="line"/>
+      <point x="57" y="242"/>
+      <point x="57" y="310" type="qcurve"/>
+      <point x="57" y="379"/>
+      <point x="115" y="403" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="480" y="725" type="line"/>
+      <point x="545" y="725"/>
+      <point x="545" y="660" type="qcurve"/>
+      <point x="545" y="595"/>
+      <point x="480" y="595" type="qcurve"/>
+      <point x="120" y="595" type="line"/>
+      <point x="55" y="595"/>
+      <point x="55" y="660" type="qcurve"/>
+      <point x="55" y="725"/>
+      <point x="120" y="725" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

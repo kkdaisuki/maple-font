@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="circumflexcomb.h4500" format="2">
+  <advance width="4500"/>
+  <outline>
+    <contour>
+      <point x="26" y="692" type="line"/>
+      <point x="2247" y="837" type="line"/>
+      <point x="2250" y="837"/>
+      <point x="2253" y="837" type="qcurve"/>
+      <point x="4474" y="692" type="line"/>
+      <point x="4491" y="691"/>
+      <point x="4503" y="678" type="qcurve"/>
+      <point x="4514" y="665"/>
+      <point x="4513" y="647" type="qcurve"/>
+      <point x="4512" y="630"/>
+      <point x="4499" y="618" type="qcurve"/>
+      <point x="4486" y="607"/>
+      <point x="4468" y="608" type="qcurve"/>
+      <point x="2247" y="753" type="line"/>
+      <point x="2253" y="753" type="line"/>
+      <point x="32" y="608" type="line"/>
+      <point x="14" y="607"/>
+      <point x="1" y="618" type="qcurve"/>
+      <point x="-12" y="630"/>
+      <point x="-13" y="647" type="qcurve"/>
+      <point x="-14" y="665"/>
+      <point x="-3" y="678" type="qcurve"/>
+      <point x="9" y="691"/>
+      <point x="26" y="692" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

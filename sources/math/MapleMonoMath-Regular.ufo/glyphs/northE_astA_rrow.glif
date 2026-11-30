@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="northEastArrow" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="347" y="651" type="line"/>
+      <point x="367" y="651"/>
+      <point x="403" y="653"/>
+      <point x="413" y="660" type="qcurve"/>
+      <point x="47" y="294" type="line"/>
+      <point x="104" y="237" type="line"/>
+      <point x="467" y="601" type="line"/>
+      <point x="462" y="590"/>
+      <point x="457" y="556"/>
+      <point x="457" y="540" type="qcurve"/>
+      <point x="457" y="258" type="line"/>
+      <point x="540" y="341" type="line"/>
+      <point x="540" y="730" type="line"/>
+      <point x="155" y="730" type="line"/>
+      <point x="76" y="651" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="backslash.v3800" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="185" y="2197" type="line"/>
+      <point x="525" y="-1527" type="line"/>
+      <point x="527" y="-1550"/>
+      <point x="512" y="-1567" type="qcurve"/>
+      <point x="498" y="-1585"/>
+      <point x="475" y="-1587" type="qcurve"/>
+      <point x="452" y="-1589"/>
+      <point x="435" y="-1574" type="qcurve"/>
+      <point x="417" y="-1560"/>
+      <point x="415" y="-1537" type="qcurve"/>
+      <point x="75" y="2187" type="line"/>
+      <point x="73" y="2210"/>
+      <point x="88" y="2227" type="qcurve"/>
+      <point x="102" y="2245"/>
+      <point x="125" y="2247" type="qcurve"/>
+      <point x="148" y="2249"/>
+      <point x="165" y="2234" type="qcurve"/>
+      <point x="183" y="2220"/>
+      <point x="185" y="2197" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

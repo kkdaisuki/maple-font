@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dblverticalbar.v5200" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="184" y="-2225" type="line"/>
+      <point x="184" y="2885" type="line"/>
+      <point x="184" y="2894"/>
+      <point x="190" y="2900" type="qcurve"/>
+      <point x="196" y="2906"/>
+      <point x="205" y="2906" type="qcurve"/>
+      <point x="214" y="2906"/>
+      <point x="220" y="2900" type="qcurve"/>
+      <point x="226" y="2894"/>
+      <point x="226" y="2885" type="qcurve"/>
+      <point x="226" y="-2225" type="line"/>
+      <point x="226" y="-2234"/>
+      <point x="220" y="-2240" type="qcurve"/>
+      <point x="214" y="-2246"/>
+      <point x="205" y="-2246" type="qcurve"/>
+      <point x="196" y="-2246"/>
+      <point x="190" y="-2240" type="qcurve"/>
+      <point x="184" y="-2234"/>
+      <point x="184" y="-2225" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="374" y="-2225" type="line"/>
+      <point x="374" y="2885" type="line"/>
+      <point x="374" y="2894"/>
+      <point x="380" y="2900" type="qcurve"/>
+      <point x="386" y="2906"/>
+      <point x="395" y="2906" type="qcurve"/>
+      <point x="404" y="2906"/>
+      <point x="410" y="2900" type="qcurve"/>
+      <point x="416" y="2894"/>
+      <point x="416" y="2885" type="qcurve"/>
+      <point x="416" y="-2225" type="line"/>
+      <point x="416" y="-2234"/>
+      <point x="410" y="-2240" type="qcurve"/>
+      <point x="404" y="-2246"/>
+      <point x="395" y="-2246" type="qcurve"/>
+      <point x="386" y="-2246"/>
+      <point x="380" y="-2240" type="qcurve"/>
+      <point x="374" y="-2234"/>
+      <point x="374" y="-2225" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ZEROWIDTHSPACE" format="2">
+  <unicode hex="200B"/>
+  <unicode hex="2061"/>
+  <unicode hex="2062"/>
+  <unicode hex="2063"/>
+  <unicode hex="2064"/>
+  <outline>
+  </outline>
+</glyph>

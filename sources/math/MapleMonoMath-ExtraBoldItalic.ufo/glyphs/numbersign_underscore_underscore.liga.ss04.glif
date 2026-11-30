@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="numbersign_underscore_underscore.liga.ss04" format="2">
+  <advance width="600"/>
+  <outline>
+    <component base="numbersign" xOffset="-1201"/>
+    <component base="underscore" xOffset="-600"/>
+    <component base="underscore"/>
+  </outline>
+</glyph>

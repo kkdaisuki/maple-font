@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Lslash.decorator" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="375" y="485" type="line"/>
+      <point x="390" y="496"/>
+      <point x="390" y="513" type="qcurve"/>
+      <point x="390" y="550"/>
+      <point x="360" y="529" type="qcurve"/>
+      <point x="35" y="305" type="line"/>
+      <point x="20" y="295"/>
+      <point x="20" y="277" type="qcurve"/>
+      <point x="20" y="240"/>
+      <point x="50" y="261" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

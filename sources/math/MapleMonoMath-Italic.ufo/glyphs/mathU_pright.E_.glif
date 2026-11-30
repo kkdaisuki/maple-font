@@ -1,0 +1,47 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mathUpright.E" format="2">
+  <advance width="600"/>
+  <unicode hex="1D5A4"/>
+  <unicode hex="1D60C"/>
+  <unicode hex="1D674"/>
+  <outline>
+    <contour>
+      <point x="190" y="600" type="line"/>
+      <point x="190" y="620"/>
+      <point x="210" y="640"/>
+      <point x="230" y="640" type="qcurve"/>
+      <point x="479" y="640" type="line"/>
+      <point x="499" y="640"/>
+      <point x="520" y="665"/>
+      <point x="520" y="685" type="qcurve"/>
+      <point x="520" y="705"/>
+      <point x="499" y="730"/>
+      <point x="479" y="730" type="qcurve"/>
+      <point x="180" y="730" type="line"/>
+      <point x="100" y="730"/>
+      <point x="100" y="650" type="qcurve"/>
+      <point x="100" y="80" type="line"/>
+      <point x="100" y="0"/>
+      <point x="180" y="0" type="qcurve"/>
+      <point x="479" y="0" type="line"/>
+      <point x="499" y="0"/>
+      <point x="520" y="25"/>
+      <point x="520" y="45" type="qcurve"/>
+      <point x="520" y="65"/>
+      <point x="499" y="90"/>
+      <point x="479" y="90" type="qcurve"/>
+      <point x="230" y="90" type="line"/>
+      <point x="190" y="90"/>
+      <point x="190" y="130" type="qcurve"/>
+      <point x="190" y="337" type="line"/>
+      <point x="445" y="337" type="line"/>
+      <point x="465" y="337"/>
+      <point x="490" y="362"/>
+      <point x="490" y="382" type="qcurve"/>
+      <point x="490" y="402"/>
+      <point x="465" y="427"/>
+      <point x="445" y="427" type="qcurve"/>
+      <point x="190" y="427" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="greater_equal.end.seq.cv01" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="491" y="387" type="line"/>
+      <point x="538" y="330"/>
+      <point x="471" y="273" type="qcurve"/>
+      <point x="190" y="34" type="line"/>
+      <point x="152" y="2"/>
+      <point x="126" y="34" type="qcurve"/>
+      <point x="100" y="66"/>
+      <point x="137" y="98" type="qcurve"/>
+      <point x="377" y="302" type="line"/>
+      <point x="410" y="330"/>
+      <point x="387" y="358" type="qcurve"/>
+      <point x="219" y="562" type="line"/>
+      <point x="193" y="594"/>
+      <point x="230" y="626" type="qcurve"/>
+      <point x="268" y="658"/>
+      <point x="294" y="626" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="-60" y="165" type="line"/>
+      <point x="-44" y="255" type="line"/>
+      <point x="346" y="255" type="line"/>
+      <point x="330" y="165" type="line"/>
+    </contour>
+    <contour>
+      <point x="-18" y="405" type="line"/>
+      <point x="-2" y="495" type="line"/>
+      <point x="388" y="495" type="line"/>
+      <point x="372" y="405" type="line"/>
+    </contour>
+  </outline>
+</glyph>

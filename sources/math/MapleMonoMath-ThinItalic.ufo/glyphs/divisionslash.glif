@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="divisionslash" format="2">
+  <advance width="600"/>
+  <unicode hex="2215"/>
+  <outline>
+    <contour>
+      <point x="85" y="-1" type="line"/>
+      <point x="485" y="679" type="line"/>
+      <point x="489" y="685"/>
+      <point x="496" y="686" type="qcurve"/>
+      <point x="503" y="688"/>
+      <point x="509" y="685" type="qcurve"/>
+      <point x="515" y="681"/>
+      <point x="516" y="674" type="qcurve"/>
+      <point x="518" y="667"/>
+      <point x="515" y="661" type="qcurve"/>
+      <point x="115" y="-19" type="line"/>
+      <point x="111" y="-25"/>
+      <point x="104" y="-26" type="qcurve"/>
+      <point x="97" y="-28"/>
+      <point x="91" y="-25" type="qcurve"/>
+      <point x="85" y="-21"/>
+      <point x="84" y="-14" type="qcurve"/>
+      <point x="82" y="-7"/>
+      <point x="85" y="-1" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="idotless.cv06" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="296" y="15" type="line"/>
+      <point x="296" y="-10"/>
+      <point x="321" y="-10" type="qcurve"/>
+      <point x="346" y="-10"/>
+      <point x="346" y="15" type="qcurve"/>
+      <point x="346" y="470" type="line"/>
+      <point x="346" y="530"/>
+      <point x="286" y="530" type="qcurve"/>
+      <point x="145" y="530" type="line"/>
+      <point x="133.63636363636363" y="530"/>
+      <point x="120" y="516.1538461538462"/>
+      <point x="120" y="505.0769230769231" type="qcurve"/>
+      <point x="120" y="494"/>
+      <point x="133.63636363636363" y="480"/>
+      <point x="145" y="480" type="qcurve"/>
+      <point x="266" y="480" type="line"/>
+      <point x="296" y="480"/>
+      <point x="296" y="450" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

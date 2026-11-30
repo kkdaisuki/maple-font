@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="geo.decorator" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="385" y="396" type="line"/>
+      <point x="368" y="396"/>
+      <point x="349" y="413"/>
+      <point x="344" y="435" type="qcurve"/>
+      <point x="340" y="450"/>
+      <point x="321" y="471"/>
+      <point x="303" y="471" type="qcurve"/>
+      <point x="285" y="471"/>
+      <point x="258" y="450"/>
+      <point x="250" y="435" type="qcurve"/>
+      <point x="237" y="413"/>
+      <point x="212" y="396"/>
+      <point x="195" y="396" type="qcurve"/>
+      <point x="107" y="396" type="line"/>
+      <point x="65" y="396"/>
+      <point x="72" y="438" type="qcurve"/>
+      <point x="80" y="480"/>
+      <point x="122" y="480" type="qcurve"/>
+      <point x="159" y="480" type="line"/>
+      <point x="178" y="480"/>
+      <point x="190" y="498" type="qcurve"/>
+      <point x="213" y="533"/>
+      <point x="280" y="567"/>
+      <point x="320" y="567" type="qcurve"/>
+      <point x="360" y="567"/>
+      <point x="415" y="532"/>
+      <point x="426" y="498" type="qcurve"/>
+      <point x="432" y="480"/>
+      <point x="451" y="480" type="qcurve"/>
+      <point x="488" y="480" type="line"/>
+      <point x="530" y="480"/>
+      <point x="522" y="438" type="qcurve"/>
+      <point x="515" y="396"/>
+      <point x="473" y="396" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

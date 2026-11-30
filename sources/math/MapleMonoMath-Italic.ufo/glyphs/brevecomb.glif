@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="brevecomb" format="2">
+  <unicode hex="0306"/>
+  <outline>
+    <contour>
+      <point x="-404" y="750" type="qcurve"/>
+      <point x="-403" y="710"/>
+      <point x="-376" y="680" type="qcurve"/>
+      <point x="-339" y="640"/>
+      <point x="-267" y="640" type="qcurve"/>
+      <point x="-194" y="640"/>
+      <point x="-144" y="680" type="qcurve"/>
+      <point x="-126" y="694"/>
+      <point x="-100" y="730"/>
+      <point x="-92" y="750" type="qcurve"/>
+      <point x="-85" y="767"/>
+      <point x="-99" y="785"/>
+      <point x="-118" y="785" type="qcurve"/>
+      <point x="-130" y="785"/>
+      <point x="-145" y="778"/>
+      <point x="-153" y="772" type="qcurve"/>
+      <point x="-163" y="763"/>
+      <point x="-178" y="740"/>
+      <point x="-187" y="730" type="qcurve"/>
+      <point x="-217" y="698"/>
+      <point x="-258" y="698" type="qcurve"/>
+      <point x="-299" y="698"/>
+      <point x="-316" y="730" type="qcurve"/>
+      <point x="-322" y="741"/>
+      <point x="-329" y="765"/>
+      <point x="-337" y="774" type="qcurve"/>
+      <point x="-345" y="785"/>
+      <point x="-367" y="785" type="qcurve"/>
+      <point x="-386" y="785"/>
+      <point x="-405" y="767"/>
+    </contour>
+  </outline>
+</glyph>

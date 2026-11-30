@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gradient" format="2">
+  <advance width="600"/>
+  <unicode hex="2207"/>
+  <outline>
+    <contour>
+      <point x="284" y="46" type="line"/>
+      <point x="504" y="626" type="line"/>
+      <point x="520" y="603" type="line"/>
+      <point x="80" y="603" type="line"/>
+      <point x="96" y="626" type="line"/>
+      <point x="316" y="46" type="line"/>
+      <point x="284" y="46" type="line"/>
+    </contour>
+    <contour>
+      <point x="284" y="34" type="line"/>
+      <point x="64" y="614" type="line"/>
+      <point x="62" y="619"/>
+      <point x="64" y="625" type="qcurve"/>
+      <point x="65" y="630"/>
+      <point x="70" y="634" type="qcurve"/>
+      <point x="74" y="637"/>
+      <point x="80" y="637" type="qcurve"/>
+      <point x="520" y="637" type="line"/>
+      <point x="526" y="637"/>
+      <point x="530" y="634" type="qcurve"/>
+      <point x="535" y="630"/>
+      <point x="536" y="625" type="qcurve"/>
+      <point x="538" y="619"/>
+      <point x="536" y="614" type="qcurve"/>
+      <point x="316" y="34" type="line"/>
+      <point x="314" y="29"/>
+      <point x="310" y="26" type="qcurve"/>
+      <point x="305" y="23"/>
+      <point x="300" y="23" type="qcurve"/>
+      <point x="295" y="23"/>
+      <point x="290" y="26" type="qcurve"/>
+      <point x="286" y="29"/>
+      <point x="284" y="34" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

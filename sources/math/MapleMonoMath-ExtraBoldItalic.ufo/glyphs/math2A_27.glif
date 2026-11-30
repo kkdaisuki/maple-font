@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="math2A27" format="2">
+  <advance width="600"/>
+  <unicode hex="2A27"/>
+  <outline>
+    <component base="plus" xScale="0.80999755859375" yScale="0.80999755859375" xOffset="8" yOffset="63"/>
+    <component base="mathUpright.two" xScale="0.3699951171875" yScale="0.3699951171875" xOffset="365" yOffset="-76"/>
+  </outline>
+</glyph>

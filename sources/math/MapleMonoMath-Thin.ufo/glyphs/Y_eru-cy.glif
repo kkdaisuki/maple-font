@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Yeru-cy" format="2">
+  <advance width="600"/>
+  <unicode hex="042B"/>
+  <outline>
+    <contour>
+      <point x="125" y="715" type="line"/>
+      <point x="125" y="740"/>
+      <point x="100" y="740" type="qcurve"/>
+      <point x="75" y="740"/>
+      <point x="75" y="715" type="qcurve"/>
+      <point x="75" y="60" type="line"/>
+      <point x="75" y="0"/>
+      <point x="135" y="0" type="qcurve"/>
+      <point x="190" y="0" type="line"/>
+      <point x="279" y="0"/>
+      <point x="378" y="104"/>
+      <point x="385" y="190" type="qcurve"/>
+      <point x="387" y="210"/>
+      <point x="385" y="230" type="qcurve"/>
+      <point x="378" y="316"/>
+      <point x="279" y="420"/>
+      <point x="190" y="420" type="qcurve"/>
+      <point x="125" y="420" type="line"/>
+    </contour>
+    <contour>
+      <point x="125" y="375" type="line"/>
+      <point x="190" y="375" type="line"/>
+      <point x="258" y="375"/>
+      <point x="330" y="298"/>
+      <point x="335" y="230" type="qcurve"/>
+      <point x="337" y="210"/>
+      <point x="335" y="190" type="qcurve"/>
+      <point x="330" y="123"/>
+      <point x="258" y="45"/>
+      <point x="190" y="45" type="qcurve"/>
+      <point x="155" y="45" type="line"/>
+      <point x="140" y="45"/>
+      <point x="125" y="60"/>
+      <point x="125" y="75" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="500" y="-10" type="qcurve"/>
+      <point x="525" y="-10"/>
+      <point x="525" y="15" type="qcurve"/>
+      <point x="525" y="715" type="line"/>
+      <point x="525" y="740"/>
+      <point x="500" y="740" type="qcurve"/>
+      <point x="475" y="740"/>
+      <point x="475" y="715" type="qcurve"/>
+      <point x="475" y="15" type="line"/>
+      <point x="475" y="-10"/>
+    </contour>
+  </outline>
+</glyph>

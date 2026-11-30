@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Softsign-cy" format="2">
+  <advance width="600"/>
+  <unicode hex="042C"/>
+  <outline>
+    <contour>
+      <point x="110" y="60" type="line"/>
+      <point x="110" y="0"/>
+      <point x="170" y="0" type="qcurve"/>
+      <point x="325" y="0" type="line"/>
+      <point x="388.95238095238096" y="0"/>
+      <point x="483" y="48"/>
+      <point x="535" y="135"/>
+      <point x="535" y="193" type="qcurve"/>
+      <point x="535" y="251"/>
+      <point x="483.2062780269058" y="337.8531468531469"/>
+      <point x="389.0358744394619" y="386"/>
+      <point x="325" y="386" type="qcurve"/>
+      <point x="160" y="386" type="line"/>
+      <point x="160" y="715" type="line"/>
+      <point x="160" y="740"/>
+      <point x="135" y="740" type="qcurve"/>
+      <point x="110" y="740"/>
+      <point x="110" y="715" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="160" y="336" type="line"/>
+      <point x="325" y="336" type="line"/>
+      <point x="397.61538461538464" y="336"/>
+      <point x="485" y="261"/>
+      <point x="485" y="193.15238095238095" type="qcurve"/>
+      <point x="485" y="124"/>
+      <point x="399" y="50"/>
+      <point x="325" y="50" type="qcurve"/>
+      <point x="190" y="50" type="line"/>
+      <point x="160" y="50"/>
+      <point x="160" y="80" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

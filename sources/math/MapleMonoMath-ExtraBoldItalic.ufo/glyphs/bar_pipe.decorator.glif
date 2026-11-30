@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bar_pipe.decorator" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="143" y="-10" type="line"/>
+      <point x="130" y="-85"/>
+      <point x="204.8469387755102" y="-85" type="qcurve"/>
+      <point x="279.6938775510204" y="-85"/>
+      <point x="293" y="-10" type="qcurve"/>
+      <point x="414" y="675" type="line"/>
+      <point x="427" y="750"/>
+      <point x="352.1530612244898" y="750" type="qcurve"/>
+      <point x="277.3061224489796" y="750"/>
+      <point x="264" y="675" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

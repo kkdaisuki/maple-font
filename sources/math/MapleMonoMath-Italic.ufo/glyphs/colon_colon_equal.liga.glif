@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="colon_colon_equal.liga" format="2">
+  <advance width="600"/>
+  <outline>
+    <component base="colon.case" xOffset="-1150"/>
+    <component base="colon.case" xOffset="-700"/>
+    <component base="equal"/>
+  </outline>
+</glyph>

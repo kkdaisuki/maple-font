@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Gheupturn-cy" format="2">
+  <advance width="600"/>
+  <unicode hex="0490"/>
+  <outline>
+    <contour>
+      <point x="190" y="-10" type="qcurve"/>
+      <point x="265" y="-10"/>
+      <point x="265" y="65" type="qcurve"/>
+      <point x="265" y="540" type="line"/>
+      <point x="265" y="590"/>
+      <point x="315" y="590" type="qcurve"/>
+      <point x="460" y="590" type="line"/>
+      <point x="560" y="590"/>
+      <point x="560" y="690" type="qcurve"/>
+      <point x="560" y="747" type="line"/>
+      <point x="560" y="825"/>
+      <point x="482" y="825" type="qcurve"/>
+      <point x="415" y="825"/>
+      <point x="415" y="758" type="qcurve"/>
+      <point x="415" y="757" type="line"/>
+      <point x="415" y="730"/>
+      <point x="388" y="730" type="qcurve"/>
+      <point x="215" y="730" type="line"/>
+      <point x="115" y="730"/>
+      <point x="115" y="630" type="qcurve"/>
+      <point x="115" y="65" type="line"/>
+      <point x="115" y="-10"/>
+    </contour>
+  </outline>
+</glyph>

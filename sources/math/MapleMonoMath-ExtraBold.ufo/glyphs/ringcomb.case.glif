@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ringcomb.case" format="2">
+  <outline>
+    <contour>
+      <point x="-300" y="753" type="qcurve"/>
+      <point x="-237" y="753"/>
+      <point x="-160" y="823.2545454545455"/>
+      <point x="-160" y="880.1272727272727" type="qcurve"/>
+      <point x="-160" y="937"/>
+      <point x="-237" y="1007"/>
+      <point x="-300" y="1007" type="qcurve"/>
+      <point x="-363" y="1007"/>
+      <point x="-440" y="936.7454545454545"/>
+      <point x="-440" y="879.8727272727273" type="qcurve"/>
+      <point x="-440" y="823"/>
+      <point x="-363" y="753"/>
+    </contour>
+    <contour>
+      <point x="-300" y="823" type="qcurve"/>
+      <point x="-327" y="823"/>
+      <point x="-360" y="855"/>
+      <point x="-360" y="880.5" type="qcurve"/>
+      <point x="-360" y="906"/>
+      <point x="-327" y="937"/>
+      <point x="-300" y="937" type="qcurve"/>
+      <point x="-273" y="937"/>
+      <point x="-240" y="906.0222222222222"/>
+      <point x="-240" y="880.5111111111111" type="qcurve"/>
+      <point x="-240" y="855"/>
+      <point x="-273" y="823"/>
+    </contour>
+  </outline>
+</glyph>

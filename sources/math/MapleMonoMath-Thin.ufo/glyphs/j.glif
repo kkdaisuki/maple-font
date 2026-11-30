@@ -1,0 +1,12 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="j" format="2">
+  <advance width="600"/>
+  <unicode hex="006A"/>
+  <unicode hex="1D5C3"/>
+  <unicode hex="1D62B"/>
+  <unicode hex="1D693"/>
+  <outline>
+    <component base="jdotless"/>
+    <component base="dotaccentcomb" xOffset="680" yOffset="-20"/>
+  </outline>
+</glyph>

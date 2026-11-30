@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mathUpright.turnstiletplverticalbarright" format="2">
+  <advance width="600"/>
+  <unicode hex="22AA"/>
+  <outline>
+    <contour>
+      <point x="540" y="265" type="line"/>
+      <point x="580" y="265"/>
+      <point x="580" y="305" type="qcurve"/>
+      <point x="580" y="345"/>
+      <point x="540" y="345" type="qcurve"/>
+      <point x="420" y="345" type="line"/>
+      <point x="420" y="265" type="line"/>
+    </contour>
+    <contour>
+      <point x="85" y="0" type="qcurve"/>
+      <point x="130" y="0"/>
+      <point x="130" y="45" type="qcurve"/>
+      <point x="130" y="555" type="line"/>
+      <point x="130" y="600"/>
+      <point x="85" y="600" type="qcurve"/>
+      <point x="40" y="600"/>
+      <point x="40" y="555" type="qcurve"/>
+      <point x="40" y="45" type="line"/>
+      <point x="40" y="0"/>
+    </contour>
+    <contour>
+      <point x="250" y="0" type="qcurve"/>
+      <point x="295" y="0"/>
+      <point x="295" y="45" type="qcurve"/>
+      <point x="295" y="555" type="line"/>
+      <point x="295" y="600"/>
+      <point x="250" y="600" type="qcurve"/>
+      <point x="205" y="600"/>
+      <point x="205" y="555" type="qcurve"/>
+      <point x="205" y="45" type="line"/>
+      <point x="205" y="0"/>
+    </contour>
+    <contour>
+      <point x="415" y="0" type="qcurve"/>
+      <point x="460" y="0"/>
+      <point x="460" y="45" type="qcurve"/>
+      <point x="460" y="555" type="line"/>
+      <point x="460" y="600"/>
+      <point x="415" y="600" type="qcurve"/>
+      <point x="370" y="600"/>
+      <point x="370" y="555" type="qcurve"/>
+      <point x="370" y="45" type="line"/>
+      <point x="370" y="0"/>
+    </contour>
+  </outline>
+</glyph>

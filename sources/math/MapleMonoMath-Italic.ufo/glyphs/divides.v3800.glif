@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="divides.v3800" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="255" y="-1525" type="line"/>
+      <point x="255" y="2185" type="line"/>
+      <point x="255" y="2204"/>
+      <point x="268" y="2217" type="qcurve"/>
+      <point x="281" y="2230"/>
+      <point x="300" y="2230" type="qcurve"/>
+      <point x="319" y="2230"/>
+      <point x="332" y="2217" type="qcurve"/>
+      <point x="345" y="2204"/>
+      <point x="345" y="2185" type="qcurve"/>
+      <point x="345" y="-1525" type="line"/>
+      <point x="345" y="-1544"/>
+      <point x="332" y="-1557" type="qcurve"/>
+      <point x="319" y="-1570"/>
+      <point x="300" y="-1570" type="qcurve"/>
+      <point x="281" y="-1570"/>
+      <point x="268" y="-1557" type="qcurve"/>
+      <point x="255" y="-1544"/>
+      <point x="255" y="-1525" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

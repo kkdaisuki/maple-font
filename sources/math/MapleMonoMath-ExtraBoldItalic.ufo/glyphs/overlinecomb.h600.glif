@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="overlinecomb.h600" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="32" y="756" type="line"/>
+      <point x="568" y="756" type="line"/>
+      <point x="587" y="756"/>
+      <point x="601" y="743" type="qcurve"/>
+      <point x="614" y="729"/>
+      <point x="614" y="710" type="qcurve"/>
+      <point x="614" y="691"/>
+      <point x="601" y="677" type="qcurve"/>
+      <point x="587" y="664"/>
+      <point x="568" y="664" type="qcurve"/>
+      <point x="32" y="664" type="line"/>
+      <point x="13" y="664"/>
+      <point x="-1" y="677" type="qcurve"/>
+      <point x="-14" y="691"/>
+      <point x="-14" y="710" type="qcurve"/>
+      <point x="-14" y="729"/>
+      <point x="-1" y="743" type="qcurve"/>
+      <point x="13" y="756"/>
+      <point x="32" y="756" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

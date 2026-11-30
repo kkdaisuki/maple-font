@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hyphen_hyphen_hyphen.liga" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="-689" y="285" type="line"/>
+      <point x="-643" y="285"/>
+      <point x="-637" y="330" type="qcurve"/>
+      <point x="-628" y="375"/>
+      <point x="-673" y="375" type="qcurve"/>
+      <point x="-1033" y="375" type="line"/>
+      <point x="-1078" y="375"/>
+      <point x="-1087" y="330" type="qcurve"/>
+      <point x="-1093" y="285"/>
+      <point x="-1049" y="285" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="-149" y="285" type="line"/>
+      <point x="-103" y="285"/>
+      <point x="-97" y="330" type="qcurve"/>
+      <point x="-88" y="375"/>
+      <point x="-133" y="375" type="qcurve"/>
+      <point x="-493" y="375" type="line"/>
+      <point x="-538" y="375"/>
+      <point x="-547" y="330" type="qcurve"/>
+      <point x="-553" y="285"/>
+      <point x="-509" y="285" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="391" y="285" type="line"/>
+      <point x="437" y="285"/>
+      <point x="443" y="330" type="qcurve"/>
+      <point x="452" y="375"/>
+      <point x="407" y="375" type="qcurve"/>
+      <point x="47" y="375" type="line"/>
+      <point x="2" y="375"/>
+      <point x="-7" y="330" type="qcurve"/>
+      <point x="-13" y="285"/>
+      <point x="31" y="285" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

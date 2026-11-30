@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Engecyr" format="2">
+  <advance width="600"/>
+  <unicode hex="04A4"/>
+  <outline>
+    <contour>
+      <point x="555" y="680" type="line"/>
+      <point x="568" y="680"/>
+      <point x="580" y="692"/>
+      <point x="580" y="705" type="qcurve"/>
+      <point x="580" y="718"/>
+      <point x="568" y="730"/>
+      <point x="555" y="730" type="qcurve"/>
+      <point x="404" y="730" type="line"/>
+      <point x="380" y="730"/>
+      <point x="380" y="705" type="qcurve"/>
+      <point x="380" y="405" type="line"/>
+      <point x="140" y="405" type="line"/>
+      <point x="140" y="715" type="line"/>
+      <point x="140" y="740"/>
+      <point x="115" y="740" type="qcurve"/>
+      <point x="90" y="740"/>
+      <point x="90" y="715" type="qcurve"/>
+      <point x="90" y="15" type="line"/>
+      <point x="90" y="-10"/>
+      <point x="115" y="-10" type="qcurve"/>
+      <point x="140" y="-10"/>
+      <point x="140" y="15" type="qcurve"/>
+      <point x="140" y="355" type="line"/>
+      <point x="380" y="355" type="line"/>
+      <point x="380" y="15" type="line"/>
+      <point x="380" y="-10"/>
+      <point x="405" y="-10" type="qcurve"/>
+      <point x="430" y="-10"/>
+      <point x="430" y="15" type="qcurve"/>
+      <point x="430" y="670" type="line"/>
+      <point x="430" y="680"/>
+      <point x="440" y="680" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

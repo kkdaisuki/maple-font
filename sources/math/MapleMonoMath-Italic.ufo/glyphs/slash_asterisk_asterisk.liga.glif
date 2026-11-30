@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="slash_asterisk_asterisk.liga" format="2">
+  <advance width="600"/>
+  <outline>
+    <component base="slash" xOffset="-1200"/>
+    <component base="asterisk" xOffset="-600" yOffset="130"/>
+    <component base="asterisk" yOffset="130"/>
+  </outline>
+</glyph>

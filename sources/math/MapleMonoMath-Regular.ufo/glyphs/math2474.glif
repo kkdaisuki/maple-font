@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="math2474" format="2">
+  <advance width="600"/>
+  <unicode hex="2474"/>
+  <outline>
+    <component base="parenleft" xScale="0.46002197265625" yScale="0.65997314453125" xOffset="-25" yOffset="105"/>
+    <component base="one" xScale="0.5" yScale="0.5" xOffset="142" yOffset="145"/>
+    <component base="parenright" xScale="0.46002197265625" yScale="0.65997314453125" xOffset="353" yOffset="105"/>
+  </outline>
+</glyph>

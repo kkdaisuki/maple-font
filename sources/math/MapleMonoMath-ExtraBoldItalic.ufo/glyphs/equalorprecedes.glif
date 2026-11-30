@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="equalorprecedes" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="448" y="415" type="qcurve"/>
+      <point x="494" y="447"/>
+      <point x="525" y="420"/>
+      <point x="517" y="370" type="qcurve"/>
+      <point x="512" y="343"/>
+      <point x="487" y="286"/>
+      <point x="460" y="269" type="qcurve"/>
+      <point x="411" y="239"/>
+      <point x="293" y="198"/>
+      <point x="223" y="187" type="qcurve"/>
+      <point x="198" y="183"/>
+      <point x="195" y="167"/>
+      <point x="219" y="163" type="qcurve"/>
+      <point x="285" y="153"/>
+      <point x="388" y="111"/>
+      <point x="427" y="81" type="qcurve"/>
+      <point x="444" y="68"/>
+      <point x="454" y="17"/>
+      <point x="450" y="-10" type="qcurve"/>
+      <point x="444" y="-39"/>
+      <point x="426" y="-83"/>
+      <point x="392" y="-90"/>
+      <point x="364" y="-65" type="qcurve"/>
+      <point x="324" y="-28"/>
+      <point x="238" y="27"/>
+      <point x="138" y="68"/>
+      <point x="77" y="81" type="qcurve"/>
+      <point x="6" y="97"/>
+      <point x="20" y="175" type="qcurve"/>
+      <point x="27" y="213"/>
+      <point x="71" y="261"/>
+      <point x="110" y="269" type="qcurve"/>
+      <point x="176" y="283"/>
+      <point x="290" y="323"/>
+      <point x="396" y="379"/>
+    </contour>
+    <contour>
+      <point x="563" y="634" type="qcurve"/>
+      <point x="557" y="601"/>
+      <point x="532" y="545"/>
+      <point x="502" y="522" type="qcurve"/>
+      <point x="417" y="456"/>
+      <point x="215" y="355"/>
+      <point x="113" y="334" type="qcurve"/>
+      <point x="46" y="320"/>
+      <point x="58" y="389" type="qcurve"/>
+      <point x="68" y="449"/>
+      <point x="136" y="466" type="qcurve"/>
+      <point x="191" y="480"/>
+      <point x="316" y="538"/>
+      <point x="444" y="618"/>
+      <point x="502" y="664" type="qcurve"/>
+      <point x="546" y="699"/>
+      <point x="572" y="684"/>
+    </contour>
+  </outline>
+</glyph>

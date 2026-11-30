@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dieresiscomb" format="2">
+  <unicode hex="0308"/>
+  <outline>
+    <contour>
+      <point x="-145.87654320987656" y="637" type="qcurve"/>
+      <point x="-109" y="637"/>
+      <point x="-58" y="679"/>
+      <point x="-52" y="715" type="qcurve"/>
+      <point x="-46" y="751"/>
+      <point x="-81" y="793"/>
+      <point x="-118" y="793" type="qcurve"/>
+      <point x="-155" y="793"/>
+      <point x="-205.80434782608697" y="751"/>
+      <point x="-212" y="715" type="qcurve"/>
+      <point x="-218" y="679.0952380952381"/>
+      <point x="-182.7530864197531" y="637"/>
+    </contour>
+    <contour>
+      <point x="-389.87654320987656" y="637" type="qcurve"/>
+      <point x="-353" y="637"/>
+      <point x="-302" y="679"/>
+      <point x="-296" y="715" type="qcurve"/>
+      <point x="-290" y="751"/>
+      <point x="-325" y="793"/>
+      <point x="-362" y="793" type="qcurve"/>
+      <point x="-399" y="793"/>
+      <point x="-449.80434782608694" y="751"/>
+      <point x="-456" y="715" type="qcurve"/>
+      <point x="-462" y="679.0952380952381"/>
+      <point x="-426.7530864197531" y="637"/>
+    </contour>
+  </outline>
+</glyph>

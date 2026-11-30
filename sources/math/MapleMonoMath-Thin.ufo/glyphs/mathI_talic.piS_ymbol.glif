@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mathItalic.piSymbol" format="2">
+  <advance width="600"/>
+  <unicode hex="1D71B"/>
+  <outline>
+    <component base="mathItalic.omega"/>
+    <component base="mathItalic.Hbar.decorator" xOffset="-5" yOffset="-28"/>
+  </outline>
+</glyph>

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ceilingright.ext" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="384" y="0" type="line"/>
+      <point x="384" y="600" type="line"/>
+      <point x="384" y="600"/>
+      <point x="390" y="600" type="qcurve"/>
+      <point x="396" y="600"/>
+      <point x="405" y="600" type="qcurve"/>
+      <point x="414" y="600"/>
+      <point x="420" y="600" type="qcurve"/>
+      <point x="426" y="600"/>
+      <point x="426" y="600" type="qcurve"/>
+      <point x="426" y="0" type="line"/>
+      <point x="426" y="0"/>
+      <point x="420" y="0" type="qcurve"/>
+      <point x="414" y="0"/>
+      <point x="405" y="0" type="qcurve"/>
+      <point x="396" y="0"/>
+      <point x="390" y="0" type="qcurve"/>
+      <point x="384" y="0"/>
+      <point x="384" y="0" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

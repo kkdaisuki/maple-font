@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="crossedswords" format="2">
+  <advance width="600"/>
+  <unicode hex="2694"/>
+  <outline>
+    <contour>
+      <point x="59" y="116" type="line"/>
+      <point x="35" y="86"/>
+      <point x="64" y="62" type="qcurve"/>
+      <point x="92" y="38"/>
+      <point x="118" y="68" type="qcurve"/>
+      <point x="535" y="574" type="line"/>
+      <point x="559" y="604"/>
+      <point x="530" y="628" type="qcurve"/>
+      <point x="502" y="652"/>
+      <point x="476" y="622" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="202" y="92" type="line"/>
+      <point x="230" y="68"/>
+      <point x="256" y="95" type="qcurve"/>
+      <point x="282" y="125"/>
+      <point x="252" y="149" type="qcurve"/>
+      <point x="113" y="266" type="line"/>
+      <point x="85" y="290"/>
+      <point x="59" y="263" type="qcurve"/>
+      <point x="33" y="234"/>
+      <point x="63" y="209" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="124" y="617" type="line"/>
+      <point x="98" y="647"/>
+      <point x="70" y="623" type="qcurve"/>
+      <point x="41" y="599"/>
+      <point x="65" y="569" type="qcurve"/>
+      <point x="482" y="63" type="line"/>
+      <point x="508" y="33"/>
+      <point x="536" y="57" type="qcurve"/>
+      <point x="565" y="81"/>
+      <point x="541" y="111" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="537" y="209" type="line"/>
+      <point x="567" y="234"/>
+      <point x="541" y="263" type="qcurve"/>
+      <point x="516" y="290"/>
+      <point x="487" y="266" type="qcurve"/>
+      <point x="348" y="149" type="line"/>
+      <point x="318" y="125"/>
+      <point x="344" y="95" type="qcurve"/>
+      <point x="370" y="68"/>
+      <point x="398" y="92" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

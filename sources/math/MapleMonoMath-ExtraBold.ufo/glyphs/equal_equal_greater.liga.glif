@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="equal_equal_greater.liga" format="2">
+  <advance width="600"/>
+  <outline>
+    <component base="less_equal_equal.liga" xScale="-1.0" xOffset="-592"/>
+  </outline>
+</glyph>

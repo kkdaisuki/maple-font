@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dotaccentcomb.case" format="2">
+  <outline>
+    <contour>
+      <point x="-235" y="825" type="qcurve"/>
+      <point x="-209" y="825"/>
+      <point x="-171.28571428571428" y="855.078125"/>
+      <point x="-167" y="880" type="qcurve"/>
+      <point x="-162" y="904.921875"/>
+      <point x="-188.6" y="935"/>
+      <point x="-215" y="935" type="qcurve"/>
+      <point x="-241" y="935"/>
+      <point x="-278.48148148148147" y="904.8924731182796"/>
+      <point x="-282.74074074074076" y="879.9462365591398" type="qcurve"/>
+      <point x="-287" y="855"/>
+      <point x="-261.4" y="825"/>
+    </contour>
+  </outline>
+</glyph>

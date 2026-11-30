@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ampersand_ampersand_equal.liga.ss11" format="2">
+  <advance width="600"/>
+  <outline>
+    <component base="ampersand_equal.liga.ss11"/>
+    <component base="ampersand" xOffset="-1100"/>
+  </outline>
+</glyph>

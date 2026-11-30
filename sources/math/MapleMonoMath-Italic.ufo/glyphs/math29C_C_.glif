@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="math29CC" format="2">
+  <advance width="600"/>
+  <unicode hex="29CC"/>
+  <outline>
+    <component base="increment" xScale="0.8800048828125" yScale="0.8800048828125" xOffset="36" yOffset="40"/>
+    <component base="mathUpright.S" xScale="0.219970703125" yScale="0.219970703125" xOffset="234" yOffset="150"/>
+  </outline>
+</glyph>

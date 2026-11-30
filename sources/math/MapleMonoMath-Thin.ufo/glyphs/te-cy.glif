@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="te-cy" format="2">
+  <advance width="600"/>
+  <unicode hex="0442"/>
+  <outline>
+    <contour>
+      <point x="276" y="15" type="line"/>
+      <point x="276" y="-10"/>
+      <point x="301" y="-10" type="qcurve"/>
+      <point x="326" y="-10"/>
+      <point x="326" y="15" type="qcurve"/>
+      <point x="325" y="500" type="line"/>
+      <point x="514" y="500" type="line"/>
+      <point x="525" y="500"/>
+      <point x="540" y="513.8461538461538"/>
+      <point x="540" y="524.9230769230769" type="qcurve"/>
+      <point x="540" y="536"/>
+      <point x="526.1111111111111" y="550"/>
+      <point x="515" y="550" type="qcurve"/>
+      <point x="85" y="550" type="line"/>
+      <point x="73.88888888888889" y="550"/>
+      <point x="60" y="536.1538461538462"/>
+      <point x="60" y="525.0769230769231" type="qcurve"/>
+      <point x="60" y="514"/>
+      <point x="73.88888888888889" y="500"/>
+      <point x="85" y="500" type="qcurve"/>
+      <point x="276" y="500" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tse-cy" format="2">
+  <advance width="600"/>
+  <unicode hex="0446"/>
+  <outline>
+    <contour>
+      <point x="565" y="20" type="line"/>
+      <point x="565" y="80"/>
+      <point x="505" y="80" type="qcurve"/>
+      <point x="490" y="80" type="line"/>
+      <point x="490" y="515" type="line"/>
+      <point x="490" y="560"/>
+      <point x="445" y="560" type="qcurve"/>
+      <point x="400" y="560"/>
+      <point x="400" y="515" type="qcurve"/>
+      <point x="400" y="80" type="line"/>
+      <point x="204" y="80" type="line"/>
+      <point x="184" y="80"/>
+      <point x="184" y="100" type="qcurve"/>
+      <point x="184" y="515" type="line"/>
+      <point x="184" y="560"/>
+      <point x="139" y="560" type="qcurve"/>
+      <point x="94" y="560"/>
+      <point x="94" y="515" type="qcurve"/>
+      <point x="94" y="80" type="line"/>
+      <point x="94" y="0"/>
+      <point x="174" y="0" type="qcurve"/>
+      <point x="445" y="0" type="line"/>
+      <point x="485" y="0"/>
+      <point x="485" y="-40" type="qcurve"/>
+      <point x="485" y="-100" type="line"/>
+      <point x="485" y="-140"/>
+      <point x="525" y="-140" type="qcurve"/>
+      <point x="565" y="-140"/>
+      <point x="565" y="-100" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

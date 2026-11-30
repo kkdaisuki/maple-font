@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mathItalic.L" format="2">
+  <advance width="600"/>
+  <unicode hex="1D43F"/>
+  <outline>
+    <contour>
+      <point x="412" y="0" type="line"/>
+      <point x="446" y="0"/>
+      <point x="486" y="34"/>
+      <point x="492" y="68" type="qcurve"/>
+      <point x="498" y="102"/>
+      <point x="471" y="135"/>
+      <point x="437" y="135" type="qcurve"/>
+      <point x="269" y="135" type="line"/>
+      <point x="209" y="135"/>
+      <point x="219" y="195" type="qcurve"/>
+      <point x="302" y="665" type="line"/>
+      <point x="316" y="740"/>
+      <point x="240" y="740" type="qcurve"/>
+      <point x="166" y="740"/>
+      <point x="152" y="665" type="qcurve"/>
+      <point x="56" y="120" type="line"/>
+      <point x="35" y="0"/>
+      <point x="155" y="0" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

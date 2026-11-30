@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="math2A7C" format="2">
+  <advance width="600"/>
+  <unicode hex="2A7C"/>
+  <outline>
+    <component base="mathUpright.greater" xScale="0.8800048828125" yScale="0.8800048828125" xOffset="36" yOffset="-40"/>
+    <component base="mathUpright.question" xScale="0.3699951171875" yScale="0.3699951171875" xOffset="352" yOffset="390"/>
+  </outline>
+</glyph>

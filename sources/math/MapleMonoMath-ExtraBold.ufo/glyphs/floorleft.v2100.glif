@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="floorleft.v2100" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="410" y="-740" type="line"/>
+      <point x="258" y="-740" type="line"/>
+      <point x="234" y="-741"/>
+      <point x="210" y="-733" type="qcurve"/>
+      <point x="185" y="-725"/>
+      <point x="165" y="-705" type="qcurve"/>
+      <point x="145" y="-685"/>
+      <point x="137" y="-660" type="qcurve"/>
+      <point x="129" y="-636"/>
+      <point x="130" y="-612" type="qcurve"/>
+      <point x="130" y="1335" type="line"/>
+      <point x="130" y="1362"/>
+      <point x="149" y="1381" type="qcurve"/>
+      <point x="168" y="1400"/>
+      <point x="195" y="1400" type="qcurve"/>
+      <point x="222" y="1400"/>
+      <point x="241" y="1381" type="qcurve"/>
+      <point x="260" y="1362"/>
+      <point x="260" y="1335" type="qcurve"/>
+      <point x="260" y="-612" type="line"/>
+      <point x="261" y="-620"/>
+      <point x="261" y="-619" type="qcurve"/>
+      <point x="261" y="-618"/>
+      <point x="257" y="-613" type="qcurve"/>
+      <point x="252" y="-609"/>
+      <point x="251" y="-609" type="qcurve"/>
+      <point x="250" y="-609"/>
+      <point x="258" y="-610" type="qcurve"/>
+      <point x="410" y="-610" type="line"/>
+      <point x="437" y="-610"/>
+      <point x="456" y="-629" type="qcurve"/>
+      <point x="475" y="-648"/>
+      <point x="475" y="-675" type="qcurve"/>
+      <point x="475" y="-702"/>
+      <point x="456" y="-721" type="qcurve"/>
+      <point x="437" y="-740"/>
+      <point x="410" y="-740" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

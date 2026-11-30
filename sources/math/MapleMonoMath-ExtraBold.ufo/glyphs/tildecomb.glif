@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="tildecomb" format="2">
+  <unicode hex="0303"/>
+  <outline>
+    <contour>
+      <point x="-390" y="682" type="qcurve"/>
+      <point x="-387" y="688"/>
+      <point x="-375" y="695"/>
+      <point x="-365" y="695" type="qcurve"/>
+      <point x="-349" y="695"/>
+      <point x="-327" y="677"/>
+      <point x="-301" y="653"/>
+      <point x="-262" y="635"/>
+      <point x="-230" y="635" type="qcurve"/>
+      <point x="-180" y="635"/>
+      <point x="-122" y="701"/>
+      <point x="-120" y="748" type="qcurve"/>
+      <point x="-118" y="790"/>
+      <point x="-163" y="790" type="qcurve"/>
+      <point x="-187" y="790"/>
+      <point x="-209" y="748" type="qcurve"/>
+      <point x="-212" y="742"/>
+      <point x="-224" y="735"/>
+      <point x="-235" y="735" type="qcurve"/>
+      <point x="-251" y="735"/>
+      <point x="-273" y="753"/>
+      <point x="-299" y="777"/>
+      <point x="-338" y="795"/>
+      <point x="-370" y="795" type="qcurve"/>
+      <point x="-419" y="795"/>
+      <point x="-478" y="729"/>
+      <point x="-480" y="682" type="qcurve"/>
+      <point x="-481" y="640"/>
+      <point x="-438" y="640" type="qcurve"/>
+      <point x="-425" y="640"/>
+      <point x="-402" y="660"/>
+    </contour>
+  </outline>
+</glyph>

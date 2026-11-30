@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="lambdastroke.decorator" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="497" y="685" type="line"/>
+      <point x="512" y="692"/>
+      <point x="515" y="708" type="qcurve"/>
+      <point x="521" y="741"/>
+      <point x="489" y="726" type="qcurve"/>
+      <point x="122" y="557" type="line"/>
+      <point x="107" y="550"/>
+      <point x="104" y="534" type="qcurve"/>
+      <point x="98" y="501"/>
+      <point x="130" y="516" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

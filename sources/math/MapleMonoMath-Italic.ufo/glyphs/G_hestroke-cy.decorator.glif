@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Ghestroke-cy.decorator" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="317" y="326" type="line"/>
+      <point x="358" y="326"/>
+      <point x="365" y="366" type="qcurve"/>
+      <point x="371" y="406"/>
+      <point x="332" y="406" type="qcurve"/>
+      <point x="62" y="406" type="line"/>
+      <point x="21" y="406"/>
+      <point x="15" y="366" type="qcurve"/>
+      <point x="8" y="326"/>
+      <point x="47" y="326" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

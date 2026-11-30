@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="anglearcright.decorator" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="595" y="95" type="qcurve"/>
+      <point x="595" y="170"/>
+      <point x="520" y="170" type="qcurve"/>
+      <point x="210" y="170" type="line"/>
+      <point x="160" y="170"/>
+      <point x="160" y="220" type="qcurve"/>
+      <point x="160" y="520" type="line"/>
+      <point x="160" y="590"/>
+      <point x="90" y="590" type="qcurve"/>
+      <point x="20" y="590"/>
+      <point x="20" y="520" type="qcurve"/>
+      <point x="20" y="120" type="line"/>
+      <point x="20" y="20"/>
+      <point x="120" y="20" type="qcurve"/>
+      <point x="520" y="20" type="line"/>
+      <point x="595" y="20"/>
+    </contour>
+  </outline>
+</glyph>

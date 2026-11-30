@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Sigmalunatesymboldotted" format="2">
+  <advance width="600"/>
+  <unicode hex="03FE"/>
+  <outline>
+    <component base="C"/>
+    <component base="uni2802" xOffset="186" yOffset="-80"/>
+  </outline>
+</glyph>

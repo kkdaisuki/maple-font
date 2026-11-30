@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="overline" format="2">
+  <advance width="600"/>
+  <unicode hex="203E"/>
+  <outline>
+    <contour>
+      <point x="645" y="785" type="line"/>
+      <point x="669" y="785"/>
+      <point x="672" y="808" type="qcurve"/>
+      <point x="676" y="830"/>
+      <point x="653" y="830" type="qcurve"/>
+      <point x="79" y="830" type="line"/>
+      <point x="56" y="830"/>
+      <point x="52" y="808" type="qcurve"/>
+      <point x="49" y="785"/>
+      <point x="71" y="785" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

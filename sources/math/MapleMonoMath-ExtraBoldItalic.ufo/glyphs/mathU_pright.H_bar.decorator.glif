@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mathUpright.Hbar.decorator" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="542" y="525" type="line"/>
+      <point x="590" y="525"/>
+      <point x="590" y="573" type="qcurve"/>
+      <point x="590" y="620"/>
+      <point x="542" y="620" type="qcurve"/>
+      <point x="58" y="620" type="line"/>
+      <point x="10" y="620"/>
+      <point x="10" y="573" type="qcurve"/>
+      <point x="10" y="525"/>
+      <point x="58" y="525" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

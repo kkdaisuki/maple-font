@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="curlylogicaland" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="11" y="19" type="qcurve"/>
+      <point x="106" y="146"/>
+      <point x="240" y="404"/>
+      <point x="276" y="531" type="qcurve"/>
+      <point x="280" y="546"/>
+      <point x="304" y="560"/>
+      <point x="319" y="560" type="qcurve"/>
+      <point x="334" y="560"/>
+      <point x="353" y="546"/>
+      <point x="352" y="531" type="qcurve"/>
+      <point x="342" y="404"/>
+      <point x="385" y="146"/>
+      <point x="435" y="19" type="qcurve"/>
+      <point x="438" y="11"/>
+      <point x="428" y="-2"/>
+      <point x="411" y="-10"/>
+      <point x="404" y="-10" type="qcurve"/>
+      <point x="398" y="-10"/>
+      <point x="386" y="-1"/>
+      <point x="382" y="9" type="qcurve"/>
+      <point x="333" y="119"/>
+      <point x="298" y="341"/>
+      <point x="309" y="450" type="qcurve"/>
+      <point x="311" y="463"/>
+      <point x="292" y="463"/>
+      <point x="289" y="450" type="qcurve"/>
+      <point x="263" y="341"/>
+      <point x="148" y="119"/>
+      <point x="62" y="9" type="qcurve"/>
+      <point x="54" y="-1"/>
+      <point x="39" y="-10"/>
+      <point x="32" y="-10" type="qcurve"/>
+      <point x="25" y="-10"/>
+      <point x="11" y="-2"/>
+      <point x="5" y="11"/>
+    </contour>
+  </outline>
+</glyph>

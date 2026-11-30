@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Eth.decorator" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="247" y="325" type="line"/>
+      <point x="272" y="325"/>
+      <point x="302" y="350"/>
+      <point x="306" y="375" type="qcurve"/>
+      <point x="311" y="401"/>
+      <point x="290" y="425"/>
+      <point x="265" y="425" type="qcurve"/>
+      <point x="45" y="425" type="line"/>
+      <point x="20" y="425"/>
+      <point x="-9" y="401"/>
+      <point x="-14" y="375" type="qcurve"/>
+      <point x="-18" y="350"/>
+      <point x="3" y="325"/>
+      <point x="27" y="325" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

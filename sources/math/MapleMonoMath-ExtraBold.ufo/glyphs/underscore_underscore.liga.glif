@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="underscore_underscore.liga" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="480" y="-185" type="line"/>
+      <point x="545" y="-185"/>
+      <point x="545" y="-120" type="qcurve"/>
+      <point x="545" y="-55"/>
+      <point x="480" y="-55" type="qcurve"/>
+      <point x="-480" y="-55" type="line"/>
+      <point x="-545" y="-55"/>
+      <point x="-545" y="-120" type="qcurve"/>
+      <point x="-545" y="-185"/>
+      <point x="-480" y="-185" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ustraightstroke-cy.decorator" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="345" y="-75" type="line"/>
+      <point x="382" y="-75"/>
+      <point x="388" y="-38" type="qcurve"/>
+      <point x="396" y="0"/>
+      <point x="358" y="0" type="qcurve"/>
+      <point x="82" y="0" type="line"/>
+      <point x="46" y="0"/>
+      <point x="38" y="-38" type="qcurve"/>
+      <point x="32" y="-75"/>
+      <point x="69" y="-75" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

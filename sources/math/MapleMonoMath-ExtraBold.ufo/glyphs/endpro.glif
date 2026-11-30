@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="endpro" format="2">
+  <advance width="600"/>
+  <unicode hex="220E"/>
+  <outline>
+    <contour>
+      <point x="400" y="0" type="line"/>
+      <point x="480" y="0"/>
+      <point x="480" y="80" type="qcurve"/>
+      <point x="480" y="430" type="line"/>
+      <point x="480" y="510"/>
+      <point x="400" y="510" type="qcurve"/>
+      <point x="200" y="510" type="line"/>
+      <point x="120" y="510"/>
+      <point x="120" y="430" type="qcurve"/>
+      <point x="120" y="80" type="line"/>
+      <point x="120" y="0"/>
+      <point x="200" y="0" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

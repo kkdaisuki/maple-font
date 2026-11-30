@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="rightlongArrow.h4500" format="2">
+  <advance width="4500"/>
+  <outline>
+    <contour>
+      <point x="40" y="343" type="line"/>
+      <point x="4460" y="343" type="line"/>
+      <point x="4465" y="343"/>
+      <point x="4469" y="339" type="qcurve"/>
+      <point x="4473" y="335"/>
+      <point x="4473" y="330" type="qcurve"/>
+      <point x="4473" y="325"/>
+      <point x="4469" y="321" type="qcurve"/>
+      <point x="4465" y="317"/>
+      <point x="4460" y="317" type="qcurve"/>
+      <point x="40" y="317" type="line"/>
+      <point x="35" y="317"/>
+      <point x="31" y="321" type="qcurve"/>
+      <point x="27" y="325"/>
+      <point x="27" y="330" type="qcurve"/>
+      <point x="27" y="335"/>
+      <point x="31" y="339" type="qcurve"/>
+      <point x="35" y="343"/>
+      <point x="40" y="343" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="4362" y="454" type="line"/>
+      <point x="4470" y="339" type="line"/>
+      <point x="4473" y="335"/>
+      <point x="4473" y="330" type="qcurve"/>
+      <point x="4473" y="325"/>
+      <point x="4470" y="321" type="qcurve"/>
+      <point x="4362" y="206" type="line"/>
+      <point x="4358" y="202"/>
+      <point x="4353" y="202" type="qcurve"/>
+      <point x="4347" y="202"/>
+      <point x="4343" y="206" type="qcurve"/>
+      <point x="4339" y="209"/>
+      <point x="4339" y="215" type="qcurve"/>
+      <point x="4339" y="220"/>
+      <point x="4343" y="224" type="qcurve"/>
+      <point x="4451" y="339" type="line"/>
+      <point x="4451" y="321" type="line"/>
+      <point x="4343" y="436" type="line"/>
+      <point x="4339" y="440"/>
+      <point x="4339" y="445" type="qcurve"/>
+      <point x="4339" y="451"/>
+      <point x="4343" y="454" type="qcurve"/>
+      <point x="4347" y="458"/>
+      <point x="4353" y="458" type="qcurve"/>
+      <point x="4358" y="458"/>
+      <point x="4362" y="454" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="ordmasculine" format="2">
+  <advance width="600"/>
+  <unicode hex="00BA"/>
+  <outline>
+    <contour>
+      <point x="299.6793893129771" y="455" type="qcurve"/>
+      <point x="342.42748091603056" y="455"/>
+      <point x="398" y="495"/>
+      <point x="425" y="561"/>
+      <point x="425" y="598.0253164556962" type="qcurve"/>
+      <point x="425" y="636"/>
+      <point x="398" y="700"/>
+      <point x="342" y="740"/>
+      <point x="299.98765432098764" y="740" type="qcurve"/>
+      <point x="259" y="740"/>
+      <point x="203" y="700"/>
+      <point x="175" y="635"/>
+      <point x="175" y="597.5316455696203" type="qcurve"/>
+      <point x="175" y="561"/>
+      <point x="202.66666666666666" y="494.75"/>
+      <point x="258" y="455"/>
+    </contour>
+    <contour>
+      <point x="299.6666666666667" y="522" type="qcurve"/>
+      <point x="278" y="522"/>
+      <point x="258" y="569"/>
+      <point x="258" y="597.6133333333333" type="qcurve"/>
+      <point x="258" y="627"/>
+      <point x="279" y="673"/>
+      <point x="300.5" y="673" type="qcurve"/>
+      <point x="322" y="673"/>
+      <point x="343" y="628"/>
+      <point x="343" y="598.1066666666667" type="qcurve"/>
+      <point x="343" y="569"/>
+      <point x="322.08045977011494" y="522"/>
+    </contour>
+  </outline>
+</glyph>

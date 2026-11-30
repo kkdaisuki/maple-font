@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less.v5200" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="403" y="-2233" type="line"/>
+      <point x="105" y="283" type="line"/>
+      <point x="119" y="250" type="line"/>
+      <point x="91" y="283"/>
+      <point x="89" y="330" type="qcurve"/>
+      <point x="91" y="377"/>
+      <point x="119" y="410" type="qcurve"/>
+      <point x="105" y="377" type="line"/>
+      <point x="403" y="2893" type="line"/>
+      <point x="406" y="2920"/>
+      <point x="428" y="2936" type="qcurve"/>
+      <point x="449" y="2953"/>
+      <point x="476" y="2950" type="qcurve"/>
+      <point x="503" y="2947"/>
+      <point x="519" y="2925" type="qcurve"/>
+      <point x="536" y="2904"/>
+      <point x="533" y="2877" type="qcurve"/>
+      <point x="235" y="361" type="line"/>
+      <point x="233" y="343"/>
+      <point x="221" y="328" type="qcurve"/>
+      <point x="218" y="322"/>
+      <point x="220" y="330" type="qcurve"/>
+      <point x="218" y="338"/>
+      <point x="221" y="332" type="qcurve"/>
+      <point x="233" y="317"/>
+      <point x="235" y="299" type="qcurve"/>
+      <point x="533" y="-2217" type="line"/>
+      <point x="536" y="-2244"/>
+      <point x="519" y="-2265" type="qcurve"/>
+      <point x="503" y="-2287"/>
+      <point x="476" y="-2290" type="qcurve"/>
+      <point x="449" y="-2293"/>
+      <point x="428" y="-2276" type="qcurve"/>
+      <point x="406" y="-2260"/>
+      <point x="403" y="-2233" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

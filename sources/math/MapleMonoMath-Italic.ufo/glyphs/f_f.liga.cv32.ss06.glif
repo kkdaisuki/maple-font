@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="f_f.liga.cv32.ss06" format="2">
+  <advance width="600"/>
+  <outline>
+    <component base="f.cv32" xOffset="-600"/>
+    <component base="f.cv32"/>
+  </outline>
+</glyph>

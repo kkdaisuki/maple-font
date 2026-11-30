@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="hungarumlautcomb" format="2">
+  <unicode hex="030B"/>
+  <outline>
+    <contour>
+      <point x="-196" y="645" type="qcurve"/>
+      <point x="-178" y="645"/>
+      <point x="-166" y="659" type="qcurve"/>
+      <point x="-72" y="755" type="line"/>
+      <point x="-42" y="785"/>
+      <point x="-82" y="785" type="qcurve"/>
+      <point x="-100" y="785"/>
+      <point x="-115" y="770" type="qcurve"/>
+      <point x="-205" y="673" type="line"/>
+      <point x="-232" y="645"/>
+    </contour>
+    <contour>
+      <point x="-355" y="645" type="qcurve"/>
+      <point x="-337" y="645"/>
+      <point x="-325" y="659" type="qcurve"/>
+      <point x="-231" y="755" type="line"/>
+      <point x="-201" y="785"/>
+      <point x="-241" y="785" type="qcurve"/>
+      <point x="-259" y="785"/>
+      <point x="-274" y="770" type="qcurve"/>
+      <point x="-364" y="673" type="line"/>
+      <point x="-391" y="645"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="dblgravecomb.case" format="2">
+  <outline>
+    <contour>
+      <point x="-317" y="912" type="line"/>
+      <point x="-339" y="950"/>
+      <point x="-387" y="950" type="qcurve"/>
+      <point x="-481" y="950"/>
+      <point x="-435" y="876" type="qcurve"/>
+      <point x="-414" y="844" type="line"/>
+      <point x="-392" y="810"/>
+      <point x="-348" y="810" type="qcurve"/>
+      <point x="-259" y="810"/>
+      <point x="-300" y="881" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="-100" y="912" type="line"/>
+      <point x="-122" y="950"/>
+      <point x="-170" y="950" type="qcurve"/>
+      <point x="-264" y="950"/>
+      <point x="-218" y="876" type="qcurve"/>
+      <point x="-197" y="844" type="line"/>
+      <point x="-175" y="810"/>
+      <point x="-131" y="810" type="qcurve"/>
+      <point x="-42" y="810"/>
+      <point x="-83" y="881" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

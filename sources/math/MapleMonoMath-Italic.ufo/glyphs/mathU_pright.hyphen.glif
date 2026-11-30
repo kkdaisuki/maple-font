@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="mathUpright.hyphen" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="480" y="285" type="line"/>
+      <point x="525" y="285"/>
+      <point x="525" y="330" type="qcurve"/>
+      <point x="525" y="375"/>
+      <point x="480" y="375" type="qcurve"/>
+      <point x="120" y="375" type="line"/>
+      <point x="75" y="375"/>
+      <point x="75" y="330" type="qcurve"/>
+      <point x="75" y="285"/>
+      <point x="120" y="285" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

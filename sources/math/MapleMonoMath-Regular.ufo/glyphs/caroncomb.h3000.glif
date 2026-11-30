@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="caroncomb.h3000" format="2">
+  <advance width="3000"/>
+  <outline>
+    <contour>
+      <point x="32" y="679" type="line"/>
+      <point x="1503" y="534" type="line"/>
+      <point x="1497" y="534" type="line"/>
+      <point x="2968" y="679" type="line"/>
+      <point x="2980" y="680"/>
+      <point x="2989" y="672" type="qcurve"/>
+      <point x="2999" y="665"/>
+      <point x="3000" y="653" type="qcurve"/>
+      <point x="3001" y="641"/>
+      <point x="2993" y="632" type="qcurve"/>
+      <point x="2986" y="622"/>
+      <point x="2974" y="621" type="qcurve"/>
+      <point x="1503" y="476" type="line"/>
+      <point x="1500" y="476"/>
+      <point x="1497" y="476" type="qcurve"/>
+      <point x="26" y="621" type="line"/>
+      <point x="14" y="622"/>
+      <point x="7" y="632" type="qcurve"/>
+      <point x="-1" y="641"/>
+      <point x="0" y="653" type="qcurve"/>
+      <point x="1" y="665"/>
+      <point x="11" y="672" type="qcurve"/>
+      <point x="20" y="680"/>
+      <point x="32" y="679" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

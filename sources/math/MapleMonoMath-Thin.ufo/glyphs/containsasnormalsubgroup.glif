@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="containsasnormalsubgroup" format="2">
+  <advance width="600"/>
+  <unicode hex="22B3"/>
+  <outline>
+    <contour>
+      <point x="90" y="475" type="line"/>
+      <point x="90" y="535"/>
+      <point x="145" y="511" type="qcurve"/>
+      <point x="489" y="357" type="line"/>
+      <point x="510" y="348"/>
+      <point x="510" y="325" type="qcurve"/>
+      <point x="510" y="302"/>
+      <point x="489" y="293" type="qcurve"/>
+      <point x="145" y="139" type="line"/>
+      <point x="90" y="115"/>
+      <point x="90" y="175" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="424" y="320" type="line"/>
+      <point x="431" y="323"/>
+      <point x="431" y="329"/>
+      <point x="424" y="332" type="qcurve"/>
+      <point x="149" y="453" type="line"/>
+      <point x="135" y="459"/>
+      <point x="135" y="444" type="qcurve"/>
+      <point x="135" y="207" type="line"/>
+      <point x="135" y="192"/>
+      <point x="149" y="198" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less_hyphen.end.seq" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="200" y="285" type="line"/>
+      <point x="216" y="375" type="line"/>
+      <point x="-24" y="375" type="line"/>
+      <point x="-40" y="285" type="line"/>
+    </contour>
+    <contour>
+      <point x="186" y="387" type="line"/>
+      <point x="119" y="330"/>
+      <point x="166" y="273" type="qcurve"/>
+      <point x="363" y="34" type="line"/>
+      <point x="389" y="2"/>
+      <point x="427" y="34" type="qcurve"/>
+      <point x="465" y="66"/>
+      <point x="438" y="98" type="qcurve"/>
+      <point x="270" y="302" type="line"/>
+      <point x="247" y="330"/>
+      <point x="280" y="358" type="qcurve"/>
+      <point x="520" y="562" type="line"/>
+      <point x="558" y="594"/>
+      <point x="531" y="626" type="qcurve"/>
+      <point x="505" y="658"/>
+      <point x="467" y="626" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

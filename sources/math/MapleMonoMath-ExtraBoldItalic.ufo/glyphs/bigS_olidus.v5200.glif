@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="bigSolidus.v5200" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="34" y="-2234" type="line"/>
+      <point x="474" y="2902" type="line"/>
+      <point x="475" y="2921"/>
+      <point x="490" y="2933" type="qcurve"/>
+      <point x="505" y="2946"/>
+      <point x="524" y="2944" type="qcurve"/>
+      <point x="543" y="2943"/>
+      <point x="555" y="2928" type="qcurve"/>
+      <point x="568" y="2913"/>
+      <point x="566" y="2894" type="qcurve"/>
+      <point x="126" y="-2242" type="line"/>
+      <point x="125" y="-2261"/>
+      <point x="110" y="-2273" type="qcurve"/>
+      <point x="95" y="-2286"/>
+      <point x="76" y="-2284" type="qcurve"/>
+      <point x="57" y="-2283"/>
+      <point x="45" y="-2268" type="qcurve"/>
+      <point x="32" y="-2253"/>
+      <point x="34" y="-2234" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

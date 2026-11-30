@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="period_equal.liga" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="-332" y="235" type="qcurve"/>
+      <point x="-289" y="235"/>
+      <point x="-228" y="287"/>
+      <point x="-221" y="330" type="qcurve"/>
+      <point x="-213" y="373"/>
+      <point x="-256" y="425"/>
+      <point x="-299" y="425" type="qcurve"/>
+      <point x="-342" y="425"/>
+      <point x="-403" y="373"/>
+      <point x="-411" y="330" type="qcurve"/>
+      <point x="-418" y="287"/>
+      <point x="-375" y="235"/>
+    </contour>
+    <contour>
+      <point x="438" y="185" type="line"/>
+      <point x="463" y="185"/>
+      <point x="467" y="210" type="qcurve"/>
+      <point x="471" y="235"/>
+      <point x="446" y="235" type="qcurve"/>
+      <point x="76" y="235" type="line"/>
+      <point x="51" y="235"/>
+      <point x="47" y="210" type="qcurve"/>
+      <point x="43" y="185"/>
+      <point x="68" y="185" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="480" y="425" type="line"/>
+      <point x="505" y="425"/>
+      <point x="509" y="450" type="qcurve"/>
+      <point x="513" y="475"/>
+      <point x="489" y="475" type="qcurve"/>
+      <point x="119" y="475" type="line"/>
+      <point x="93" y="475"/>
+      <point x="89" y="450" type="qcurve"/>
+      <point x="85" y="425"/>
+      <point x="110" y="425" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

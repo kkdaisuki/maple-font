@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="commaturnedabovecomb" format="2">
+  <unicode hex="0312"/>
+  <outline>
+    <component base="comma" xScale="-0.6168212890625" yScale="-0.6168212890625" xOffset="-137" yOffset="741"/>
+  </outline>
+</glyph>

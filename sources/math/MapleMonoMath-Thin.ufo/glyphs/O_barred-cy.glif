@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Obarred-cy" format="2">
+  <advance width="600"/>
+  <unicode hex="04E8"/>
+  <outline>
+    <component base="hyphen" yOffset="41"/>
+    <component base="O"/>
+  </outline>
+</glyph>

@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="slash_equal.liga.ss11" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="-486" y="-36" type="line"/>
+      <point x="-495" y="-60"/>
+      <point x="-495" y="-78" type="qcurve"/>
+      <point x="-495" y="-130"/>
+      <point x="-423" y="-130" type="qcurve"/>
+      <point x="-393" y="-130"/>
+      <point x="-358" y="-109"/>
+      <point x="-348" y="-83" type="qcurve"/>
+      <point x="-54" y="736" type="line"/>
+      <point x="-45" y="762"/>
+      <point x="-45" y="778" type="qcurve"/>
+      <point x="-45" y="806"/>
+      <point x="-84" y="830"/>
+      <point x="-116" y="830" type="qcurve"/>
+      <point x="-148" y="830"/>
+      <point x="-184" y="806"/>
+      <point x="-192" y="783" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="480" y="145" type="line"/>
+      <point x="545" y="145"/>
+      <point x="545" y="210" type="qcurve"/>
+      <point x="545" y="275"/>
+      <point x="480" y="275" type="qcurve"/>
+      <point x="-290" y="275" type="line"/>
+      <point x="-355" y="275"/>
+      <point x="-355" y="210" type="qcurve"/>
+      <point x="-355" y="145"/>
+      <point x="-290" y="145" type="qcurve"/>
+    </contour>
+    <contour>
+      <point x="480" y="385" type="line"/>
+      <point x="545" y="385"/>
+      <point x="545" y="450" type="qcurve"/>
+      <point x="545" y="515"/>
+      <point x="480" y="515" type="qcurve"/>
+      <point x="-210" y="515" type="line"/>
+      <point x="-275" y="515"/>
+      <point x="-275" y="450" type="qcurve"/>
+      <point x="-275" y="385"/>
+      <point x="-210" y="385" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

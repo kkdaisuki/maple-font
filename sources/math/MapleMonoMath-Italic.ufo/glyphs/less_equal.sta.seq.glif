@@ -1,0 +1,51 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="less_equal.sta.seq" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="180" y="358" type="line"/>
+      <point x="147" y="330"/>
+      <point x="170" y="302" type="qcurve"/>
+      <point x="229" y="231" type="line"/>
+      <point x="239" y="219"/>
+      <point x="255" y="233" type="qcurve"/>
+      <point x="266" y="242" type="line"/>
+      <point x="274" y="250"/>
+      <point x="293" y="255"/>
+      <point x="303" y="255" type="qcurve"/>
+      <point x="575" y="255" type="line"/>
+      <point x="559" y="165" type="line"/>
+      <point x="303" y="165" type="line"/>
+      <point x="297" y="165"/>
+      <point x="291" y="156"/>
+      <point x="295" y="151" type="qcurve"/>
+      <point x="338" y="98" type="line"/>
+      <point x="351" y="82"/>
+      <point x="346" y="50"/>
+      <point x="327" y="34" type="qcurve"/>
+      <point x="289" y="2"/>
+      <point x="263" y="34" type="qcurve"/>
+      <point x="66" y="273" type="line"/>
+      <point x="19" y="330"/>
+      <point x="86" y="387" type="qcurve"/>
+      <point x="367" y="626" type="line"/>
+      <point x="405" y="658"/>
+      <point x="431" y="626" type="qcurve"/>
+      <point x="458" y="594"/>
+      <point x="420" y="562" type="qcurve"/>
+      <point x="358" y="509" type="line"/>
+      <point x="352" y="505"/>
+      <point x="355" y="495"/>
+      <point x="361" y="495" type="qcurve"/>
+      <point x="617" y="495" type="line"/>
+      <point x="601" y="405" type="line"/>
+      <point x="329" y="405" type="line"/>
+      <point x="320" y="405"/>
+      <point x="303" y="411"/>
+      <point x="297" y="418" type="qcurve"/>
+      <point x="289" y="427" type="line"/>
+      <point x="278" y="441"/>
+      <point x="260" y="426" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="piSymbol" format="2">
+  <advance width="600"/>
+  <unicode hex="03D6"/>
+  <outline>
+    <component base="omega"/>
+    <component base="Hbar.decorator" yOffset="-28"/>
+  </outline>
+</glyph>

@@ -1,0 +1,52 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="four-gujarati" format="2">
+  <advance width="600"/>
+  <unicode hex="0AEA"/>
+  <outline>
+    <contour>
+      <point x="150" y="332" type="line"/>
+      <point x="108" y="292"/>
+      <point x="57" y="212"/>
+      <point x="51" y="174" type="qcurve"/>
+      <point x="41" y="121"/>
+      <point x="77" y="37"/>
+      <point x="159" y="-10"/>
+      <point x="218" y="-10" type="qcurve"/>
+      <point x="279" y="-10"/>
+      <point x="377" y="37"/>
+      <point x="441" y="121"/>
+      <point x="451" y="174" type="qcurve"/>
+      <point x="458" y="216"/>
+      <point x="434" y="298"/>
+      <point x="410" y="332" type="qcurve"/>
+      <point x="200" y="635" type="line"/>
+      <point x="190" y="650"/>
+      <point x="170" y="650" type="qcurve"/>
+      <point x="157" y="650"/>
+      <point x="144" y="643"/>
+      <point x="145" y="630"/>
+      <point x="151" y="620" type="qcurve"/>
+      <point x="367" y="305" type="line"/>
+      <point x="386" y="277"/>
+      <point x="407" y="212"/>
+      <point x="401" y="177" type="qcurve"/>
+      <point x="394" y="137"/>
+      <point x="345" y="72"/>
+      <point x="271" y="34"/>
+      <point x="226" y="34" type="qcurve"/>
+      <point x="159" y="34"/>
+      <point x="91" y="117"/>
+      <point x="101" y="177" type="qcurve"/>
+      <point x="107" y="212"/>
+      <point x="145" y="271"/>
+      <point x="178" y="303" type="qcurve"/>
+      <point x="508" y="621" type="line"/>
+      <point x="519" y="631"/>
+      <point x="524" y="643"/>
+      <point x="514" y="650"/>
+      <point x="501" y="650" type="qcurve"/>
+      <point x="481" y="650"/>
+      <point x="467" y="636" type="qcurve"/>
+    </contour>
+  </outline>
+</glyph>

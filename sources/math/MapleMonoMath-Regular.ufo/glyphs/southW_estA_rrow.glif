@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="southWestArrow" format="2">
+  <advance width="600"/>
+  <outline>
+    <contour>
+      <point x="253" y="79" type="line"/>
+      <point x="233" y="79"/>
+      <point x="198" y="77"/>
+      <point x="187" y="70" type="qcurve"/>
+      <point x="553" y="436" type="line"/>
+      <point x="496" y="493" type="line"/>
+      <point x="133" y="129" type="line"/>
+      <point x="138" y="140"/>
+      <point x="143" y="174"/>
+      <point x="143" y="190" type="qcurve"/>
+      <point x="143" y="472" type="line"/>
+      <point x="60" y="389" type="line"/>
+      <point x="60" y="0" type="line"/>
+      <point x="445" y="0" type="line"/>
+      <point x="524" y="79" type="line"/>
+    </contour>
+  </outline>
+</glyph>
