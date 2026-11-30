@@ -13,7 +13,7 @@
     </axis>
   </axes>
   <sources>
-    <source filename="MapleMonoMath-ThinItalic.ufo" name="Maple Mono Math ThinItalic" familyname="Maple Mono Math" stylename="ThinItalic">
+    <source filename="MapleMonoMath-Italic.ufo" name="Maple Mono Math ThinItalic" familyname="Maple Mono Math" stylename="ThinItalic" layer="Thin">
       <location>
         <dimension name="Weight" xvalue="100"/>
       </location>
@@ -27,7 +27,7 @@
         <dimension name="Weight" xvalue="400"/>
       </location>
     </source>
-    <source filename="MapleMonoMath-ExtraBoldItalic.ufo" name="Maple Mono Math ExtraBoldItalic" familyname="Maple Mono Math" stylename="ExtraBoldItalic">
+    <source filename="MapleMonoMath-Italic.ufo" name="Maple Mono Math ExtraBoldItalic" familyname="Maple Mono Math" stylename="ExtraBoldItalic" layer="ExtraBold">
       <location>
         <dimension name="Weight" xvalue="800"/>
       </location>

@@ -6,5 +6,13 @@
       <string>public.default</string>
       <string>glyphs</string>
     </array>
+    <array>
+      <string>Thin</string>
+      <string>glyphs.thin</string>
+    </array>
+    <array>
+      <string>ExtraBold</string>
+      <string>glyphs.extrabold</string>
+    </array>
   </array>
 </plist>

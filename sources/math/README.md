@@ -1,7 +1,10 @@
 # Maple Mono Math sources
 
-Each designspace combines three quadratic UFO masters at weights 100, 400 and
-800. The masters contain the text and mathematical alphabets, unencoded size
+MapleMonoMath.ufo contains the upright outlines and MapleMonoMath-Italic.ufo
+contains the italic outlines. In each UFO, the Thin, public.default and
+ExtraBold layers hold the complete glyph sets at weights 100, 400 and 800.
+Open the matching designspace to interpolate along the weight axis.
+The layers contain the text and mathematical alphabets, unencoded size
 variants, and extender parts for the upright or italic companion. The matching
 TTX file stores the OpenType MATH constants, glyph attachments, variants and
 assemblies, along with the GDEF variation store, GSUB shaping rules, naming,

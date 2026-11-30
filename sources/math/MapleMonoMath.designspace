@@ -13,12 +13,12 @@
     </axis>
   </axes>
   <sources>
-    <source filename="MapleMonoMath-Thin.ufo" name="Maple Mono Math Thin" familyname="Maple Mono Math" stylename="Thin">
+    <source filename="MapleMonoMath.ufo" name="Maple Mono Math Thin" familyname="Maple Mono Math" stylename="Thin" layer="Thin">
       <location>
         <dimension name="Weight" xvalue="100"/>
       </location>
     </source>
-    <source filename="MapleMonoMath-Regular.ufo" name="Maple Mono Math Regular" familyname="Maple Mono Math" stylename="Regular">
+    <source filename="MapleMonoMath.ufo" name="Maple Mono Math Regular" familyname="Maple Mono Math" stylename="Regular">
       <lib copy="1"/>
       <groups copy="1"/>
       <features copy="1"/>
@@ -27,7 +27,7 @@
         <dimension name="Weight" xvalue="400"/>
       </location>
     </source>
-    <source filename="MapleMonoMath-ExtraBold.ufo" name="Maple Mono Math ExtraBold" familyname="Maple Mono Math" stylename="ExtraBold">
+    <source filename="MapleMonoMath.ufo" name="Maple Mono Math ExtraBold" familyname="Maple Mono Math" stylename="ExtraBold" layer="ExtraBold">
       <location>
         <dimension name="Weight" xvalue="800"/>
       </location>
