@@ -17,7 +17,6 @@ def cv33_subst():
             [
                 *GLYPHS_I,
                 "j",
-                "jcircumflex",
                 "jdotless",
                 "je-cy",
                 *gen(""),

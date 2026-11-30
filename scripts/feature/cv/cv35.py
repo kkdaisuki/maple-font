@@ -4,7 +4,7 @@ from scripts.feature.cv._common import GLYPHS_L
 
 def cv35_subst():
     base_glyphs = [
-        *[g for g in GLYPHS_L if g != "lslash"],
+        *GLYPHS_L,
         ast.gly("Cl"),
         ast.gly("al"),
         ast.gly("cl"),

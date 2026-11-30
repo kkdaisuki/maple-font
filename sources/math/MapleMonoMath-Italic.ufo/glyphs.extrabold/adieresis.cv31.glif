@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<glyph name="adieresis.cv31" format="2">
-  <advance width="600"/>
-  <outline>
-    <component base="dieresiscomb" xOffset="605"/>
-    <component base="a.cv31"/>
-  </outline>
-</glyph>

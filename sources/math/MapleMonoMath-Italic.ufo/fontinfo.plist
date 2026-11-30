@@ -7,7 +7,20 @@
     <key>capHeight</key>
     <integer>730</integer>
     <key>copyright</key>
-    <string>Copyright 2022 The Maple Mono Project Authors (https://github.com/subframe7536/maple-font); Math stroke references copyright 2022 Google LLC. GFS Neohellenic Math copyright 2016 George D. Matthiopoulos - GFS. MATH table and spacing copyright 2016 Antonis Tsolomitis, University of the Aegean, Department of Mathematics.</string>
+    <string>Copyright 2022 The Maple Mono Project Authors (https://github.com/subframe7536/maple-font)
+
+Maple Mono Math additions copyright (c) 2026 kkdaisuki (https://github.com/kkdaisuki)
+Maple Mono Math builds on Maple Mono and incorporates material from Noto Sans Math
+and GFS Neohellenic Math.
+
+Noto Sans Math:
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/math)
+Copyright 2022 Google LLC. All Rights Reserved.
+
+GFS Neohellenic Math:
+Copyright (c) 2016 by George D. Matthiopoulos -GFS.
+Copyright (c) 2016 for the MATH Table&amp;Spacing by Antonis Tsolomitis-University of the Aegean, Department of Mathematics.
+All rights reserved.</string>
     <key>descender</key>
     <integer>-300</integer>
     <key>familyName</key>
@@ -42,9 +55,9 @@
     <key>openTypeHheaLineGap</key>
     <integer>0</integer>
     <key>openTypeNameDesigner</key>
-    <string>subframe7536</string>
+    <string>kkdaisuki</string>
     <key>openTypeNameDesignerURL</key>
-    <string>https://github.com/subframe7536</string>
+    <string>https://github.com/kkdaisuki</string>
     <key>openTypeNameLicense</key>
     <string>This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org</string>
     <key>openTypeNameLicenseURL</key>

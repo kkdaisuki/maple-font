@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<glyph name="iacute.cv06" format="2">
-  <advance width="600"/>
-  <outline>
-    <component base="acutecomb" xOffset="625"/>
-    <component base="idotless.cv06"/>
-  </outline>
-</glyph>

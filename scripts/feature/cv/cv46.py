@@ -30,7 +30,7 @@ def cv46_subst():
 
     # Earlier character variants may have substituted these glyphs; cv46 takes precedence over cv35.
     chained = [
-        (".cv35", ".cv46", [g for g in GLYPHS_L if g != "lslash"] + ligas),
+        (".cv35", ".cv46", [*GLYPHS_L, *ligas]),
         (".cv31", ".cv31.cv46", [ast.gly("al"), ast.gly("all")]),
         (".cv33", ".cv33.cv46", [ast.gly("il"), ast.gly("ill")]),
         (".cv36", ".cv36.cv46", [ast.gly("xl")]),

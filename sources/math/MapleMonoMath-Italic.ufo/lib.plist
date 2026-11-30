@@ -8,382 +8,84 @@
     <array>
       <string>.notdef</string>
       <string>A</string>
-      <string>Aacute</string>
       <string>Abreve</string>
-      <string>Abreveacute</string>
-      <string>Abrevedotbelow</string>
-      <string>Abrevegrave</string>
-      <string>Abrevehookabove</string>
-      <string>Abrevetilde</string>
-      <string>Acaron</string>
-      <string>Acircumflex</string>
-      <string>Acircumflexacute</string>
-      <string>Acircumflexdotbelow</string>
-      <string>Acircumflexgrave</string>
-      <string>Acircumflexhookabove</string>
-      <string>Acircumflextilde</string>
-      <string>Adieresis</string>
-      <string>Adotbelow</string>
-      <string>Agrave</string>
-      <string>Ahookabove</string>
-      <string>Amacron</string>
-      <string>Aogonek</string>
-      <string>Aring</string>
-      <string>Atilde</string>
       <string>AE</string>
-      <string>AEacute</string>
       <string>B</string>
       <string>C</string>
-      <string>Cacute</string>
-      <string>Ccaron</string>
-      <string>Ccedilla</string>
-      <string>Ccircumflex</string>
-      <string>Cdotaccent</string>
       <string>D</string>
       <string>Eth</string>
-      <string>Dcaron</string>
-      <string>Dcroat</string>
       <string>E</string>
-      <string>Eacute</string>
-      <string>Ebreve</string>
-      <string>Ecaron</string>
-      <string>Ecircumflex</string>
-      <string>Ecircumflexacute</string>
-      <string>Ecircumflexdotbelow</string>
-      <string>Ecircumflexgrave</string>
-      <string>Ecircumflexhookabove</string>
-      <string>Ecircumflextilde</string>
-      <string>Edieresis</string>
-      <string>Edotaccent</string>
-      <string>Edotbelow</string>
-      <string>Egrave</string>
-      <string>Ehookabove</string>
-      <string>Emacron</string>
-      <string>Eogonek</string>
       <string>Eopen</string>
-      <string>Etilde</string>
       <string>Schwa</string>
       <string>F</string>
       <string>G</string>
-      <string>Gacute</string>
-      <string>Gbreve</string>
-      <string>Gcaron</string>
-      <string>Gcircumflex</string>
-      <string>Gcommaaccent</string>
-      <string>Gdotaccent</string>
       <string>H</string>
-      <string>Hbar</string>
-      <string>Hcircumflex</string>
-      <string>Hcaron</string>
       <string>I</string>
       <string>IJ</string>
-      <string>IJ_acute</string>
-      <string>Iacute</string>
-      <string>Ibreve</string>
-      <string>Icircumflex</string>
-      <string>Idieresis</string>
-      <string>Idotaccent</string>
-      <string>Idotbelow</string>
-      <string>Igrave</string>
-      <string>Ihookabove</string>
-      <string>Imacron</string>
-      <string>Iogonek</string>
-      <string>Itilde</string>
-      <string>Icaron</string>
       <string>J</string>
-      <string>Jcircumflex</string>
       <string>K</string>
-      <string>Kcommaaccent</string>
       <string>L</string>
-      <string>Lacute</string>
-      <string>Lcaron</string>
-      <string>Lcommaaccent</string>
       <string>Ldot</string>
-      <string>Lslash</string>
       <string>M</string>
       <string>N</string>
-      <string>Nacute</string>
-      <string>Ncaron</string>
-      <string>Ncommaaccent</string>
-      <string>Ntilde</string>
       <string>Eng</string>
       <string>O</string>
-      <string>Oacute</string>
-      <string>Obreve</string>
-      <string>Ocircumflex</string>
-      <string>Ocircumflexacute</string>
-      <string>Ocircumflexdotbelow</string>
-      <string>Ocircumflexgrave</string>
-      <string>Ocircumflexhookabove</string>
-      <string>Ocircumflextilde</string>
-      <string>Odieresis</string>
-      <string>Odotbelow</string>
-      <string>Ograve</string>
-      <string>Ohookabove</string>
-      <string>Ohorn</string>
-      <string>Ohornacute</string>
-      <string>Ohorndotbelow</string>
-      <string>Ohorngrave</string>
-      <string>Ohornhookabove</string>
-      <string>Ohorntilde</string>
-      <string>Ohungarumlaut</string>
-      <string>Omacron</string>
-      <string>Oogonek</string>
-      <string>Oslash</string>
-      <string>Oslashacute</string>
-      <string>Otilde</string>
-      <string>Ocaron</string>
       <string>OE</string>
       <string>P</string>
       <string>Thorn</string>
       <string>Q</string>
       <string>R</string>
-      <string>Racute</string>
-      <string>Rcaron</string>
-      <string>Rcommaaccent</string>
       <string>S</string>
-      <string>Sacute</string>
-      <string>Scaron</string>
-      <string>Scedilla</string>
-      <string>Scircumflex</string>
-      <string>Scommaaccent</string>
       <string>Germandbls</string>
       <string>T</string>
-      <string>Tbar</string>
-      <string>Tcaron</string>
-      <string>Tcedilla</string>
-      <string>Tcommaaccent</string>
       <string>U</string>
-      <string>Uacute</string>
-      <string>Ubreve</string>
-      <string>Ucircumflex</string>
-      <string>Udieresis</string>
-      <string>Udotbelow</string>
-      <string>Ugrave</string>
-      <string>Uhookabove</string>
-      <string>Uhorn</string>
-      <string>Uhornacute</string>
-      <string>Uhorndotbelow</string>
-      <string>Uhorngrave</string>
-      <string>Uhornhookabove</string>
-      <string>Uhorntilde</string>
-      <string>Uhungarumlaut</string>
-      <string>Umacron</string>
-      <string>Uogonek</string>
-      <string>Uring</string>
-      <string>Utilde</string>
-      <string>Ucaron</string>
       <string>V</string>
       <string>W</string>
-      <string>Wacute</string>
-      <string>Wcircumflex</string>
-      <string>Wdieresis</string>
-      <string>Wgrave</string>
       <string>X</string>
       <string>Y</string>
-      <string>Yacute</string>
-      <string>Ycircumflex</string>
-      <string>Ydieresis</string>
-      <string>Ydotbelow</string>
-      <string>Ygrave</string>
-      <string>Yhookabove</string>
-      <string>Ymacron</string>
-      <string>Ytilde</string>
       <string>Z</string>
-      <string>Zacute</string>
-      <string>Zcaron</string>
-      <string>Zdotaccent</string>
       <string>a</string>
-      <string>aacute</string>
       <string>abreve</string>
-      <string>abreveacute</string>
-      <string>abrevedotbelow</string>
-      <string>abrevegrave</string>
-      <string>abrevehookabove</string>
-      <string>abrevetilde</string>
-      <string>acaron</string>
-      <string>acircumflex</string>
-      <string>acircumflexacute</string>
-      <string>acircumflexdotbelow</string>
-      <string>acircumflexgrave</string>
-      <string>acircumflexhookabove</string>
-      <string>acircumflextilde</string>
-      <string>adieresis</string>
-      <string>adotbelow</string>
-      <string>agrave</string>
-      <string>ahookabove</string>
-      <string>amacron</string>
-      <string>aogonek</string>
-      <string>aring</string>
-      <string>atilde</string>
       <string>ae</string>
-      <string>aeacute</string>
       <string>b</string>
       <string>c</string>
-      <string>cacute</string>
-      <string>ccaron</string>
-      <string>ccedilla</string>
-      <string>ccircumflex</string>
-      <string>cdotaccent</string>
       <string>d</string>
       <string>eth</string>
-      <string>dcaron</string>
-      <string>dcroat</string>
       <string>e</string>
-      <string>eacute</string>
-      <string>ebreve</string>
-      <string>ecaron</string>
-      <string>ecircumflex</string>
-      <string>ecircumflexacute</string>
-      <string>ecircumflexdotbelow</string>
-      <string>ecircumflexgrave</string>
-      <string>ecircumflexhookabove</string>
-      <string>ecircumflextilde</string>
-      <string>edieresis</string>
-      <string>edotaccent</string>
-      <string>edotbelow</string>
-      <string>egrave</string>
-      <string>ehookabove</string>
-      <string>emacron</string>
-      <string>eogonek</string>
-      <string>etilde</string>
       <string>schwa</string>
       <string>f</string>
       <string>g</string>
-      <string>gacute</string>
-      <string>gbreve</string>
-      <string>gcaron</string>
-      <string>gcircumflex</string>
-      <string>gcommaaccent</string>
-      <string>gdotaccent</string>
       <string>h</string>
-      <string>hbar</string>
-      <string>hcircumflex</string>
-      <string>hcaron</string>
       <string>i</string>
       <string>idotless</string>
-      <string>iacute</string>
-      <string>ibreve</string>
-      <string>icaron</string>
-      <string>icircumflex</string>
-      <string>idieresis</string>
       <string>idotaccent</string>
-      <string>idotbelow</string>
-      <string>igrave</string>
-      <string>ihookabove</string>
       <string>ij</string>
-      <string>ij_acute</string>
-      <string>imacron</string>
-      <string>iogonek</string>
-      <string>itilde</string>
       <string>j</string>
       <string>jdotless</string>
-      <string>jcircumflex</string>
       <string>k</string>
-      <string>kcommaaccent</string>
       <string>kgreenlandic</string>
       <string>l</string>
-      <string>lacute</string>
-      <string>lambdastroke</string>
-      <string>lcaron</string>
-      <string>lcommaaccent</string>
       <string>ldot</string>
-      <string>lslash</string>
       <string>m</string>
       <string>n</string>
-      <string>nacute</string>
       <string>napostrophe</string>
-      <string>ncaron</string>
-      <string>ncommaaccent</string>
-      <string>ntilde</string>
       <string>eng</string>
       <string>o</string>
-      <string>oacute</string>
-      <string>obreve</string>
-      <string>ocaron</string>
-      <string>ocircumflex</string>
-      <string>ocircumflexacute</string>
-      <string>ocircumflexdotbelow</string>
-      <string>ocircumflexgrave</string>
-      <string>ocircumflexhookabove</string>
-      <string>ocircumflextilde</string>
-      <string>odieresis</string>
-      <string>odotbelow</string>
-      <string>ograve</string>
-      <string>ohookabove</string>
-      <string>ohorn</string>
-      <string>ohornacute</string>
-      <string>ohorndotbelow</string>
-      <string>ohorngrave</string>
-      <string>ohornhookabove</string>
-      <string>ohorntilde</string>
-      <string>ohungarumlaut</string>
-      <string>omacron</string>
-      <string>oogonek</string>
-      <string>oslash</string>
-      <string>oslashacute</string>
-      <string>otilde</string>
       <string>oe</string>
       <string>p</string>
       <string>thorn</string>
       <string>q</string>
       <string>r</string>
-      <string>racute</string>
-      <string>rcaron</string>
-      <string>rcommaaccent</string>
       <string>s</string>
-      <string>sacute</string>
-      <string>scaron</string>
-      <string>scedilla</string>
-      <string>scircumflex</string>
-      <string>scommaaccent</string>
       <string>germandbls</string>
       <string>longs</string>
       <string>t</string>
-      <string>tbar</string>
-      <string>tcaron</string>
-      <string>tcedilla</string>
-      <string>tcommaaccent</string>
       <string>u</string>
-      <string>uacute</string>
-      <string>ubreve</string>
-      <string>ucaron</string>
-      <string>ucircumflex</string>
-      <string>udieresis</string>
-      <string>udotbelow</string>
-      <string>ugrave</string>
-      <string>uhookabove</string>
-      <string>uhorn</string>
-      <string>uhornacute</string>
-      <string>uhorndotbelow</string>
-      <string>uhorngrave</string>
-      <string>uhornhookabove</string>
-      <string>uhorntilde</string>
-      <string>uhungarumlaut</string>
-      <string>umacron</string>
-      <string>uogonek</string>
-      <string>uring</string>
-      <string>utilde</string>
       <string>v</string>
       <string>w</string>
-      <string>wacute</string>
-      <string>wcircumflex</string>
-      <string>wdieresis</string>
-      <string>wgrave</string>
       <string>x</string>
       <string>y</string>
-      <string>yacute</string>
-      <string>ycircumflex</string>
-      <string>ydieresis</string>
-      <string>ydotbelow</string>
-      <string>ygrave</string>
-      <string>yhookabove</string>
-      <string>ymacron</string>
-      <string>ytilde</string>
       <string>z</string>
-      <string>zacute</string>
-      <string>zcaron</string>
-      <string>zdotaccent</string>
       <string>germandbls.calt</string>
       <string>ordfeminine</string>
       <string>ordmasculine</string>
@@ -647,7 +349,6 @@
       <string>Omicronasper</string>
       <string>Ohm</string>
       <string>kelvin</string>
-      <string>angstrom</string>
       <string>Oopen</string>
       <string>Ismall-latin</string>
       <string>Ereversed</string>
@@ -1754,28 +1455,7 @@
       <string>less_equal.sta.seq.cv01</string>
       <string>greater_equal.end.seq.cv01</string>
       <string>a.cv31</string>
-      <string>aacute.cv31</string>
       <string>abreve.cv31</string>
-      <string>abreveacute.cv31</string>
-      <string>abrevedotbelow.cv31</string>
-      <string>abrevegrave.cv31</string>
-      <string>abrevehookabove.cv31</string>
-      <string>abrevetilde.cv31</string>
-      <string>acaron.cv31</string>
-      <string>acircumflex.cv31</string>
-      <string>acircumflexacute.cv31</string>
-      <string>acircumflexdotbelow.cv31</string>
-      <string>acircumflexgrave.cv31</string>
-      <string>acircumflexhookabove.cv31</string>
-      <string>acircumflextilde.cv31</string>
-      <string>adieresis.cv31</string>
-      <string>adotbelow.cv31</string>
-      <string>agrave.cv31</string>
-      <string>ahookabove.cv31</string>
-      <string>amacron.cv31</string>
-      <string>aogonek.cv31</string>
-      <string>aring.cv31</string>
-      <string>atilde.cv31</string>
       <string>a-cy.cv31</string>
       <string>ordfeminine.cv31</string>
       <string>ainferior.cv31</string>
@@ -1785,18 +1465,7 @@
       <string>f_f.liga.cv32</string>
       <string>idotless.cv33</string>
       <string>i.cv33</string>
-      <string>iacute.cv33</string>
-      <string>ibreve.cv33</string>
-      <string>icaron.cv33</string>
-      <string>icircumflex.cv33</string>
-      <string>idieresis.cv33</string>
       <string>idotaccent.cv33</string>
-      <string>idotbelow.cv33</string>
-      <string>igrave.cv33</string>
-      <string>ihookabove.cv33</string>
-      <string>imacron.cv33</string>
-      <string>iogonek.cv33</string>
-      <string>itilde.cv33</string>
       <string>idotbelowdotless.cv33</string>
       <string>iogonekdotless.cv33</string>
       <string>i-cy.cv33</string>
@@ -1806,15 +1475,10 @@
       <string>i.superior.cv33</string>
       <string>j.cv33</string>
       <string>jdotless.cv33</string>
-      <string>jcircumflex.cv33</string>
       <string>je-cy.cv33</string>
       <string>k.cv34</string>
-      <string>kcommaaccent.cv34</string>
       <string>kinferior.cv34</string>
       <string>l.cv35</string>
-      <string>lacute.cv35</string>
-      <string>lcaron.cv35</string>
-      <string>lcommaaccent.cv35</string>
       <string>ldot.cv35</string>
       <string>linferior.cv35</string>
       <string>C_l.liga.cv35</string>
@@ -1843,40 +1507,15 @@
       <string>x_l.liga.cv36</string>
       <string>x_l.liga.cv35.cv36</string>
       <string>y.cv37</string>
-      <string>yacute.cv37</string>
-      <string>ycircumflex.cv37</string>
-      <string>ydieresis.cv37</string>
-      <string>ydotbelow.cv37</string>
-      <string>ygrave.cv37</string>
-      <string>yhookabove.cv37</string>
-      <string>ymacron.cv37</string>
-      <string>ytilde.cv37</string>
       <string>u-cy.cv37</string>
       <string>ushort-cy.cv37</string>
       <string>umacron-cy.cv37</string>
       <string>udieresis-cy.cv37</string>
       <string>uacutedbl-cy.cv37</string>
       <string>g.cv38</string>
-      <string>gacute.cv38</string>
-      <string>gbreve.cv38</string>
-      <string>gcaron.cv38</string>
-      <string>gcircumflex.cv38</string>
-      <string>gcommaaccent.cv38</string>
-      <string>gdotaccent.cv38</string>
       <string>idotless.cv39</string>
       <string>i.cv39</string>
-      <string>iacute.cv39</string>
-      <string>ibreve.cv39</string>
-      <string>icaron.cv39</string>
-      <string>icircumflex.cv39</string>
-      <string>idieresis.cv39</string>
       <string>idotaccent.cv39</string>
-      <string>idotbelow.cv39</string>
-      <string>igrave.cv39</string>
-      <string>ihookabove.cv39</string>
-      <string>imacron.cv39</string>
-      <string>iogonek.cv39</string>
-      <string>itilde.cv39</string>
       <string>idotbelowdotless.cv39</string>
       <string>iogonekdotless.cv39</string>
       <string>i-cy.cv39</string>
@@ -1890,56 +1529,23 @@
       <string>i_l_l.liga.cv33.cv35.cv39</string>
       <string>i.superior.cv39</string>
       <string>J.cv40</string>
-      <string>Jcircumflex.cv40</string>
       <string>Je-cy.cv40</string>
       <string>r.cv41</string>
-      <string>racute.cv41</string>
-      <string>rcaron.cv41</string>
-      <string>rcommaaccent.cv41</string>
       <string>seven.cv42</string>
       <string>seven.dnom.cv42</string>
       <string>seven.numr.cv42</string>
       <string>seveninferior.cv42</string>
       <string>sevensuperior.cv42</string>
       <string>Z.cv43</string>
-      <string>Zacute.cv43</string>
-      <string>Zcaron.cv43</string>
-      <string>Zdotaccent.cv43</string>
       <string>z.cv43</string>
-      <string>zacute.cv43</string>
-      <string>zcaron.cv43</string>
-      <string>zdotaccent.cv43</string>
       <string>f.cv44</string>
       <string>f_f.liga.cv44</string>
       <string>u.cv45</string>
-      <string>uacute.cv45</string>
-      <string>ubreve.cv45</string>
-      <string>ucaron.cv45</string>
-      <string>ucircumflex.cv45</string>
-      <string>udieresis.cv45</string>
-      <string>udotbelow.cv45</string>
-      <string>ugrave.cv45</string>
-      <string>uhookabove.cv45</string>
-      <string>uhorn.cv45</string>
-      <string>uhornacute.cv45</string>
-      <string>uhorndotbelow.cv45</string>
-      <string>uhorngrave.cv45</string>
-      <string>uhornhookabove.cv45</string>
-      <string>uhorntilde.cv45</string>
-      <string>uhungarumlaut.cv45</string>
-      <string>umacron.cv45</string>
-      <string>uogonek.cv45</string>
-      <string>uring.cv45</string>
-      <string>utilde.cv45</string>
       <string>upsilontonos.cv45</string>
       <string>upsilondieresis.cv45</string>
       <string>upsilondieresistonos.cv45</string>
       <string>l.cv46</string>
-      <string>lacute.cv46</string>
-      <string>lcaron.cv46</string>
-      <string>lcommaaccent.cv46</string>
       <string>ldot.cv46</string>
-      <string>lslash.cv46</string>
       <string>linferior.cv46</string>
       <string>C_l.liga.cv46</string>
       <string>a_l.liga.cv46</string>
@@ -5752,7 +5358,6 @@
       <string>mathUpright.doesnotcontainasnormalsubgroup</string>
       <string>mathUpright.notnormalsubgroorequalup</string>
       <string>mathUpright.doesnotcontainasnormalsubgroorequalup</string>
-      <string>math01B5</string>
       <string>math2047</string>
       <string>math299E</string>
       <string>math29CC</string>
@@ -6111,6 +5716,11 @@
       <string>math1D7D5</string>
       <string>math1D7D6</string>
       <string>math1D7D7</string>
+      <string>mathText.c</string>
+      <string>mathText.commaturnedabovecomb</string>
+      <string>mathText.h</string>
+      <string>mathText.n</string>
+      <string>mathText.t</string>
     </array>
   </dict>
 </plist>

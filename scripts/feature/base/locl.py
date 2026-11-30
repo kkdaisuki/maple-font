@@ -19,22 +19,6 @@ locl_0 = ast.Lookup(
     ],
 )
 
-st_acc = ast.subst_map(
-    ["S", "s", "T", "t"], source_suffix="cedilla", target_suffix="commaaccent"
-)
-
-locl_LATN = ast.Lookup(
-    "locl_latn_1",
-    None,
-    [
-        ast.script("latn"),
-        ast.lang("ROM"),
-        st_acc,
-        ast.lang("MOL"),
-        st_acc,
-    ],
-)
-
 glyph_2 = "periodcentered"
 
 locl_CAT = ast.Lookup(
@@ -45,17 +29,6 @@ locl_CAT = ast.Lookup(
         ast.lang("CAT"),
         ast.subst(["l"], glyph_2, ["l"], f"{glyph_2}.loclCAT"),
         ast.subst(["L"], glyph_2, ["L"], f"{glyph_2}.loclCAT.case"),
-    ],
-)
-
-locl_NLD = ast.Lookup(
-    "locl_latn_3",
-    None,
-    [
-        ast.script("latn"),
-        ast.lang("NLD"),
-        ast.__subst("ij acutecomb", "ij_acute"),
-        ast.__subst("IJ acutecomb", "IJ_acute"),
     ],
 )
 
@@ -157,9 +130,7 @@ def get_locl_feature_list(cn: bool, cn_only: bool = False, italic: bool = False)
     lookup_srb = lookup_CY_SRB_ITALIC if italic else lookup_CY_SRB
     locl = [
         locl_0,
-        locl_LATN,
         locl_CAT,
-        locl_NLD,
         ast.script("cyrl"),
         ast.lang("BGR"),
         lookup_bgr.use(),

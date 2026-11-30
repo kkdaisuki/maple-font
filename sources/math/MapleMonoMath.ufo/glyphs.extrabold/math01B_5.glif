@@ -1,9 +1,0 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<glyph name="math01B5" format="2">
-  <advance width="600"/>
-  <unicode hex="01B5"/>
-  <outline>
-    <component base="Z" xScale="0.969970703125" xOffset="9"/>
-    <component base="minus" xScale="0.780029296875" yScale="-1.0" xOffset="66" yOffset="695"/>
-  </outline>
-</glyph>

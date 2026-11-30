@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<glyph name="aring.cv02" format="2">
-  <advance width="600"/>
-  <outline>
-    <component base="ringcomb" xOffset="605"/>
-    <component base="a.cv02"/>
-  </outline>
-</glyph>

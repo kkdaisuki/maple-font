@@ -5,14 +5,6 @@ def cv37_subst():
     return ast.subst_map(
         [
             "y",
-            "yacute",
-            "ycircumflex",
-            "ydieresis",
-            "ydotbelow",
-            "ygrave",
-            "yhookabove",
-            "ymacron",
-            "ytilde",
             "u-cy",
             "ushort-cy",
             "umacron-cy",

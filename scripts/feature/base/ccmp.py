@@ -108,12 +108,10 @@ ccmp_latn = ast.Lookup(
         comb("circumflex", "tilde"),
     ],
 )
-start_other = ast.cls("i", "i-cy", "iogonek", "idotbelow", "j", "je-cy")
+start_other = ast.cls("i", "i-cy", "j", "je-cy")
 end_other = ast.cls(
     "idotless",
     "idotless",
-    "iogonekdotless",
-    "idotbelowdotless",
     "jdotless",
     "jdotless",
 )

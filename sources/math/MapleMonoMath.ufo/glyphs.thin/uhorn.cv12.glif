@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<glyph name="uhorn.cv12" format="2">
-  <advance width="600"/>
-  <outline>
-    <component base="u.cv12"/>
-    <component base="horncomb" xOffset="682" yOffset="10"/>
-  </outline>
-</glyph>

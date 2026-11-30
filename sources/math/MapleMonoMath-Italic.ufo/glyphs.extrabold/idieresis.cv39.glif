@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<glyph name="idieresis.cv39" format="2">
-  <advance width="600"/>
-  <outline>
-    <component base="dieresiscomb" xOffset="620"/>
-    <component base="idotless.cv39"/>
-  </outline>
-</glyph>

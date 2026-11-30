@@ -1,8 +1,0 @@
-<?xml version='1.0' encoding='UTF-8'?>
-<glyph name="gacute.cv05" format="2">
-  <advance width="600"/>
-  <outline>
-    <component base="g.cv05"/>
-    <component base="acutecomb" xOffset="617"/>
-  </outline>
-</glyph>

@@ -3,7 +3,7 @@
 @Digit = [@Zero @One two three four five six seven eight nine];
 @Comma = [comma comma.cv61];
 @Question = [question question.cv62];
-@Uppercase = [A Aacute Abreve Abreveacute Abrevedotbelow Abrevegrave Abrevehookabove Abrevetilde Acaron Acircumflex Acircumflexacute Acircumflexdotbelow Acircumflexgrave Acircumflexhookabove Acircumflextilde Adieresis Adotbelow Agrave Ahookabove Amacron Aogonek Aring Atilde AE AEacute B C Cacute Ccaron Ccedilla Ccircumflex Cdotaccent D Eth Dcaron Dcroat E Eacute Ebreve Ecaron Ecircumflex Ecircumflexacute Ecircumflexdotbelow Ecircumflexgrave Ecircumflexhookabove Ecircumflextilde Edieresis Edotaccent Edotbelow Egrave Ehookabove Emacron Eogonek Eopen Etilde Schwa F G Gacute Gbreve Gcaron Gcircumflex Gcommaaccent Gdotaccent H Hbar Hcircumflex I IJ IJ_acute Iacute Ibreve Icircumflex Idieresis Idotaccent Idotbelow Igrave Ihookabove Imacron Iogonek Itilde J Jcircumflex K Kcommaaccent L Lacute Lcaron Lcommaaccent Ldot Lslash M N Nacute Ncaron Ncommaaccent Ntilde Eng O Oacute Obreve Ocircumflex Ocircumflexacute Ocircumflexdotbelow Ocircumflexgrave Ocircumflexhookabove Ocircumflextilde Odieresis Odotbelow Ograve Ohookabove Ohorn Ohornacute Ohorndotbelow Ohorngrave Ohornhookabove Ohorntilde Ohungarumlaut Omacron Oogonek Oslash Oslashacute Otilde OE P Thorn Q R Racute Rcaron Rcommaaccent S Sacute Scaron Scedilla Scircumflex Scommaaccent Germandbls T Tbar Tcaron Tcedilla Tcommaaccent U Uacute Ubreve Ucircumflex Udieresis Udotbelow Ugrave Uhookabove Uhorn Uhornacute Uhorndotbelow Uhorngrave Uhornhookabove Uhorntilde Uhungarumlaut Umacron Uogonek Uring Utilde V W Wacute Wcircumflex Wdieresis Wgrave X Y Yacute Ycircumflex Ydieresis Ydotbelow Ygrave Yhookabove Ymacron Ytilde Z Zacute Zcaron Zdotaccent A-cy Be-cy Ve-cy Ge-cy Gje-cy Gheupturn-cy Ghestroke-cy De-cy Ie-cy Io-cy Zhe-cy Ze-cy Ii-cy Iishort-cy Ka-cy Kje-cy El-cy Em-cy En-cy O-cy Pe-cy Er-cy Es-cy Te-cy U-cy Ushort-cy Ef-cy Ha-cy Che-cy Tse-cy Sha-cy Shcha-cy Dzhe-cy Softsign-cy Yeru-cy Hardsign-cy Lje-cy Nje-cy Dze-cy E-cy Ereversed-cy I-cy Yi-cy Je-cy Tshe-cy Iu-cy Ia-cy Dje-cy Kadescender-cy Endescender-cy Ustraight-cy Ustraightstroke-cy Chedescender-cy Shha-cy Schwa-cy Zhedieresis-cy Zedieresis-cy Idieresis-cy Odieresis-cy Obarred-cy Chedieresis-cy Alpha Beta Gamma Delta Epsilon Zeta Eta Theta Iota Kappa Lambda Mu Nu Xi Omicron Pi Rho Sigma Tau Upsilon Phi Chi Psi Omega Alphatonos Epsilontonos Etatonos Iotatonos Omicrontonos Upsilontonos Omegatonos Iotadieresis Upsilondieresis KaiSymbol];
+@Uppercase = [A Abreve AE B C D Eth E Eopen Schwa F G H I IJ J K L Ldot M N Eng O OE P Thorn Q R S Germandbls T U V W X Y Z A-cy Be-cy Ve-cy Ge-cy Gje-cy Gheupturn-cy Ghestroke-cy De-cy Ie-cy Io-cy Zhe-cy Ze-cy Ii-cy Iishort-cy Ka-cy Kje-cy El-cy Em-cy En-cy O-cy Pe-cy Er-cy Es-cy Te-cy U-cy Ushort-cy Ef-cy Ha-cy Che-cy Tse-cy Sha-cy Shcha-cy Dzhe-cy Softsign-cy Yeru-cy Hardsign-cy Lje-cy Nje-cy Dze-cy E-cy Ereversed-cy I-cy Yi-cy Je-cy Tshe-cy Iu-cy Ia-cy Dje-cy Kadescender-cy Endescender-cy Ustraight-cy Ustraightstroke-cy Chedescender-cy Shha-cy Schwa-cy Zhedieresis-cy Zedieresis-cy Idieresis-cy Odieresis-cy Obarred-cy Chedieresis-cy Alpha Beta Gamma Delta Epsilon Zeta Eta Theta Iota Kappa Lambda Mu Nu Xi Omicron Pi Rho Sigma Tau Upsilon Phi Chi Psi Omega Alphatonos Epsilontonos Etatonos Iotatonos Omicrontonos Upsilontonos Omegatonos Iotadieresis Upsilondieresis KaiSymbol];
 @Space = [space nbspace];
 @A = [A a a.cv31];
 @B = [B b];
@@ -71,8 +71,8 @@ feature ccmp {
   @MarkscombCase = [dieresiscomb.case dotaccentcomb.case gravecomb.case acutecomb.case hungarumlautcomb.case circumflexcomb.case caroncomb.case brevecomb.case ringcomb.case tildecomb.case macroncomb.case hookabovecomb.case dblgravecomb.case commaturnedabovecomb.case horncomb.case dotbelowcomb.case commaaccentcomb.case cedillacomb.case ogonekcomb.case dieresis.case dotaccent.case acute.case hungarumlaut.case circumflex.case caron.case breve.case ring.case tilde.case macron.case tonos.case brevecomb_acutecomb.case brevecomb_gravecomb.case brevecomb_hookabovecomb.case brevecomb_tildecomb.case circumflexcomb_acutecomb.case circumflexcomb_gravecomb.case circumflexcomb_hookabovecomb.case circumflexcomb_tildecomb.case];
 
   lookup ccmp_other {
-    sub [i i-cy iogonek idotbelow j je-cy]' @CombiningTopAccents by [idotless idotless iogonekdotless idotbelowdotless jdotless jdotless];
-    sub [i i-cy iogonek idotbelow j je-cy]' @CombiningNonTopAccents @CombiningTopAccents by [idotless idotless iogonekdotless idotbelowdotless jdotless jdotless];
+    sub [i i-cy j je-cy]' @CombiningTopAccents by [idotless idotless jdotless jdotless];
+    sub [i i-cy j je-cy]' @CombiningNonTopAccents @CombiningTopAccents by [idotless idotless jdotless jdotless];
     sub @Markscomb @Markscomb' by @MarkscombCase;
     sub @Uppercase @Markscomb' by @MarkscombCase;
     sub @Markscomb' @MarkscombCase by @MarkscombCase;
@@ -142,19 +142,6 @@ feature locl {
     sub i by idotaccent;
   } locl_latn_0;
 
-  lookup locl_latn_1 {
-    script latn;
-    language ROM;
-    sub Scedilla by Scommaaccent;
-    sub scedilla by scommaaccent;
-    sub Tcedilla by Tcommaaccent;
-    sub tcedilla by tcommaaccent;
-    language MOL;
-    sub Scedilla by Scommaaccent;
-    sub scedilla by scommaaccent;
-    sub Tcedilla by Tcommaaccent;
-    sub tcedilla by tcommaaccent;
-  } locl_latn_1;
 
   lookup locl_latn_2 {
     script latn;
@@ -163,12 +150,6 @@ feature locl {
     sub L periodcentered' L by periodcentered.loclCAT.case;
   } locl_latn_2;
 
-  lookup locl_latn_3 {
-    script latn;
-    language NLD;
-    sub ij acutecomb by ij_acute;
-    sub IJ acutecomb by IJ_acute;
-  } locl_latn_3;
   script cyrl;
   language BGR;
   lookup CyrillicBGR;
@@ -2172,28 +2153,7 @@ feature cv31 {
   };
 
   sub a by a.cv31;
-  sub aacute by aacute.cv31;
   sub abreve by abreve.cv31;
-  sub abreveacute by abreveacute.cv31;
-  sub abrevedotbelow by abrevedotbelow.cv31;
-  sub abrevegrave by abrevegrave.cv31;
-  sub abrevehookabove by abrevehookabove.cv31;
-  sub abrevetilde by abrevetilde.cv31;
-  sub acaron by acaron.cv31;
-  sub acircumflex by acircumflex.cv31;
-  sub acircumflexacute by acircumflexacute.cv31;
-  sub acircumflexdotbelow by acircumflexdotbelow.cv31;
-  sub acircumflexgrave by acircumflexgrave.cv31;
-  sub acircumflexhookabove by acircumflexhookabove.cv31;
-  sub acircumflextilde by acircumflextilde.cv31;
-  sub adieresis by adieresis.cv31;
-  sub adotbelow by adotbelow.cv31;
-  sub agrave by agrave.cv31;
-  sub ahookabove by ahookabove.cv31;
-  sub amacron by amacron.cv31;
-  sub aogonek by aogonek.cv31;
-  sub aring by aring.cv31;
-  sub atilde by atilde.cv31;
   sub a-cy by a-cy.cv31;
   sub ordfeminine by ordfeminine.cv31;
   sub ainferior by ainferior.cv31;
@@ -2226,26 +2186,14 @@ feature cv33 {
   };
 
   sub i by i.cv33;
-  sub iacute by iacute.cv33;
-  sub ibreve by ibreve.cv33;
-  sub icaron by icaron.cv33;
-  sub icircumflex by icircumflex.cv33;
-  sub idieresis by idieresis.cv33;
   sub idotaccent by idotaccent.cv33;
-  sub idotbelow by idotbelow.cv33;
   sub idotless by idotless.cv33;
-  sub igrave by igrave.cv33;
-  sub ihookabove by ihookabove.cv33;
-  sub imacron by imacron.cv33;
-  sub iogonek by iogonek.cv33;
-  sub itilde by itilde.cv33;
   sub idotbelowdotless by idotbelowdotless.cv33;
   sub iogonekdotless by iogonekdotless.cv33;
   sub i-cy by i-cy.cv33;
   sub yi-cy by yi-cy.cv33;
   sub i.superior by i.superior.cv33;
   sub j by j.cv33;
-  sub jcircumflex by jcircumflex.cv33;
   sub jdotless by jdotless.cv33;
   sub je-cy by je-cy.cv33;
   sub i_l.liga by i_l.liga.cv33;
@@ -2264,7 +2212,6 @@ feature cv34 {
   };
 
   sub k by k.cv34;
-  sub kcommaaccent by kcommaaccent.cv34;
 
 } cv34;
 
@@ -2277,9 +2224,6 @@ feature cv35 {
   };
 
   sub l by l.cv35;
-  sub lacute by lacute.cv35;
-  sub lcaron by lcaron.cv35;
-  sub lcommaaccent by lcommaaccent.cv35;
   sub ldot by ldot.cv35;
   sub linferior by linferior.cv35;
   sub C_l.liga by C_l.liga.cv35;
@@ -2330,14 +2274,6 @@ feature cv37 {
   };
 
   sub y by y.cv37;
-  sub yacute by yacute.cv37;
-  sub ycircumflex by ycircumflex.cv37;
-  sub ydieresis by ydieresis.cv37;
-  sub ydotbelow by ydotbelow.cv37;
-  sub ygrave by ygrave.cv37;
-  sub yhookabove by yhookabove.cv37;
-  sub ymacron by ymacron.cv37;
-  sub ytilde by ytilde.cv37;
   sub u-cy by u-cy.cv37;
   sub ushort-cy by ushort-cy.cv37;
   sub umacron-cy by umacron-cy.cv37;
@@ -2355,12 +2291,6 @@ feature cv38 {
   };
 
   sub g by g.cv38;
-  sub gacute by gacute.cv38;
-  sub gbreve by gbreve.cv38;
-  sub gcaron by gcaron.cv38;
-  sub gcircumflex by gcircumflex.cv38;
-  sub gcommaaccent by gcommaaccent.cv38;
-  sub gdotaccent by gdotaccent.cv38;
 
 } cv38;
 
@@ -2373,38 +2303,16 @@ feature cv39 {
   };
 
   sub i by i.cv39;
-  sub iacute by iacute.cv39;
-  sub ibreve by ibreve.cv39;
-  sub icaron by icaron.cv39;
-  sub icircumflex by icircumflex.cv39;
-  sub idieresis by idieresis.cv39;
   sub idotaccent by idotaccent.cv39;
-  sub idotbelow by idotbelow.cv39;
   sub idotless by idotless.cv39;
-  sub igrave by igrave.cv39;
-  sub ihookabove by ihookabove.cv39;
-  sub imacron by imacron.cv39;
-  sub iogonek by iogonek.cv39;
-  sub itilde by itilde.cv39;
   sub idotbelowdotless by idotbelowdotless.cv39;
   sub iogonekdotless by iogonekdotless.cv39;
   sub i-cy by i-cy.cv39;
   sub yi-cy by yi-cy.cv39;
   sub i.superior by i.superior.cv39;
   sub i.cv33 by i.cv39;
-  sub iacute.cv33 by iacute.cv39;
-  sub ibreve.cv33 by ibreve.cv39;
-  sub icaron.cv33 by icaron.cv39;
-  sub icircumflex.cv33 by icircumflex.cv39;
-  sub idieresis.cv33 by idieresis.cv39;
   sub idotaccent.cv33 by idotaccent.cv39;
-  sub idotbelow.cv33 by idotbelow.cv39;
   sub idotless.cv33 by idotless.cv39;
-  sub igrave.cv33 by igrave.cv39;
-  sub ihookabove.cv33 by ihookabove.cv39;
-  sub imacron.cv33 by imacron.cv39;
-  sub iogonek.cv33 by iogonek.cv39;
-  sub itilde.cv33 by itilde.cv39;
   sub idotbelowdotless.cv33 by idotbelowdotless.cv39;
   sub iogonekdotless.cv33 by iogonekdotless.cv39;
   sub i-cy.cv33 by i-cy.cv39;
@@ -2432,7 +2340,6 @@ feature cv40 {
   };
 
   sub J by J.cv40;
-  sub Jcircumflex by Jcircumflex.cv40;
   sub Je-cy by Je-cy.cv40;
   sub J.bg by J.bg.cv40;
 
@@ -2447,9 +2354,6 @@ feature cv41 {
   };
 
   sub r by r.cv41;
-  sub racute by racute.cv41;
-  sub rcaron by rcaron.cv41;
-  sub rcommaaccent by rcommaaccent.cv41;
 
 } cv41;
 
@@ -2478,13 +2382,7 @@ feature cv43 {
   };
 
   sub Z by Z.cv43;
-  sub Zacute by Zacute.cv43;
-  sub Zcaron by Zcaron.cv43;
-  sub Zdotaccent by Zdotaccent.cv43;
   sub z by z.cv43;
-  sub zacute by zacute.cv43;
-  sub zcaron by zcaron.cv43;
-  sub zdotaccent by zdotaccent.cv43;
   sub Z.bg by Z.bg.cv43;
 
 } cv43;
@@ -2513,25 +2411,6 @@ feature cv45 {
   };
 
   sub u by u.cv45;
-  sub uacute by uacute.cv45;
-  sub ubreve by ubreve.cv45;
-  sub ucaron by ucaron.cv45;
-  sub ucircumflex by ucircumflex.cv45;
-  sub udieresis by udieresis.cv45;
-  sub udotbelow by udotbelow.cv45;
-  sub ugrave by ugrave.cv45;
-  sub uhookabove by uhookabove.cv45;
-  sub uhorn by uhorn.cv45;
-  sub uhornacute by uhornacute.cv45;
-  sub uhorndotbelow by uhorndotbelow.cv45;
-  sub uhorngrave by uhorngrave.cv45;
-  sub uhornhookabove by uhornhookabove.cv45;
-  sub uhorntilde by uhorntilde.cv45;
-  sub uhungarumlaut by uhungarumlaut.cv45;
-  sub umacron by umacron.cv45;
-  sub uogonek by uogonek.cv45;
-  sub uring by uring.cv45;
-  sub utilde by utilde.cv45;
   sub upsilontonos by upsilontonos.cv45;
   sub upsilondieresis by upsilondieresis.cv45;
   sub upsilondieresistonos by upsilondieresistonos.cv45;
@@ -2547,11 +2426,7 @@ feature cv46 {
   };
 
   sub l by l.cv46;
-  sub lacute by lacute.cv46;
-  sub lcaron by lcaron.cv46;
-  sub lcommaaccent by lcommaaccent.cv46;
   sub ldot by ldot.cv46;
-  sub lslash by lslash.cv46;
   sub linferior by linferior.cv46;
   sub one by one.cv46;
   sub one.dnom by one.dnom.cv46;
@@ -2572,9 +2447,6 @@ feature cv46 {
   sub i_l_l.liga by i_l_l.liga.cv46;
   sub u_l_l.liga by u_l_l.liga.cv46;
   sub l.cv35 by l.cv46;
-  sub lacute.cv35 by lacute.cv46;
-  sub lcaron.cv35 by lcaron.cv46;
-  sub lcommaaccent.cv35 by lcommaaccent.cv46;
   sub ldot.cv35 by ldot.cv46;
   sub linferior.cv35 by linferior.cv46;
   sub C_l.liga.cv35 by C_l.liga.cv46;
