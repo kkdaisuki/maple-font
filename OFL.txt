@@ -1,5 +1,18 @@
 Copyright 2022 The Maple Mono Project Authors (https://github.com/subframe7536/maple-font)
 
+Maple Mono Math additions copyright (c) 2026 kkdaisuki (https://github.com/kkdaisuki)
+Maple Mono Math builds on Maple Mono and incorporates material from Noto Sans Math
+and GFS Neohellenic Math.
+
+Noto Sans Math:
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/math)
+Copyright 2022 Google LLC. All Rights Reserved.
+
+GFS Neohellenic Math:
+Copyright (c) 2016 by George D. Matthiopoulos -GFS.
+Copyright (c) 2016 for the MATH Table&Spacing by Antonis Tsolomitis-University of the Aegean, Department of Mathematics.
+All rights reserved.
+
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
 https://openfontlicense.org

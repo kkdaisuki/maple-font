@@ -210,15 +210,10 @@ The WOFF2 used here has SHA-256
 uv run --script sources/math/import_strokes.py --operators /path/to/GFSNeohellenicMath.woff2
 ```
 
-GFS Neohellenic Math is copyright 2016 George D. Matthiopoulos - GFS.
-Its MATH table and spacing are copyright 2016 Antonis Tsolomitis,
-University of the Aegean, Department of Mathematics.
-The reference and derived operator drawings use the
-[SIL Open Font License 1.1](../../OFL.txt).
-
-Maple Mono is copyright 2022 The Maple Mono Project Authors. Noto Sans Math
-is copyright 2022 Google LLC. Both fonts and the derived drawings use the
-[SIL Open Font License 1.1](../../OFL.txt).
+Maple Mono Math was designed by kkdaisuki and builds on Maple Mono. It uses
+stroke drawings derived from Noto Sans Math and operator references from GFS
+Neohellenic Math. Include [OFL.txt](../../OFL.txt), which contains the copyright
+notices and the SIL Open Font License 1.1, when distributing either font.
 
 ## Checking radical alignment
 

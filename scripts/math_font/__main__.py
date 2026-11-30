@@ -19,6 +19,7 @@ from fontTools.varLib.builder import buildVarDevTable
 from fontTools.varLib.varStore import OnlineVarStoreBuilder
 
 from scripts.font_ops.fonttools import load_font
+from scripts.math_attribution import apply_math_attribution
 from scripts.math_font.apl import apl_drawings
 from scripts.math_font.arrows import (
     HORIZONTAL_ARROWS,
@@ -759,13 +760,7 @@ def build(output: Path, *, text_italic=False):
             rec.string = value.replace("Maple Mono", "Maple Mono Math").replace(
                 "MapleMono", "MapleMonoMath"
             )
-        elif rec.nameID == 0:
-            rec.string = (
-                value + "; Math stroke references copyright 2022 Google LLC. "
-                "GFS Neohellenic Math copyright 2016 George D. Matthiopoulos - GFS. "
-                "MATH table and spacing copyright 2016 Antonis Tsolomitis, "
-                "University of the Aegean, Department of Mathematics."
-            )
+    apply_math_attribution(font)
     font["OS/2"].recalcUnicodeRanges(font)
     output.parent.mkdir(parents=True, exist_ok=True)
     font.save(output)
