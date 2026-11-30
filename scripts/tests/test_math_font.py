@@ -19,7 +19,11 @@ from fontTools.unicodedata import block
 from scripts.font_ops.fonttools import load_font
 from scripts.math_font.__main__ import BASE, ITALIC_BASE, SOURCE, build
 from scripts.math_font.cursive import fit_letter_cell
-from scripts.math_font.italic import master_glyph
+from scripts.math_font.italic import (
+    UPRIGHT_BOOK_FEATURES,
+    freeze_book_forms,
+    master_glyph,
+)
 from scripts.math_font.layout import (
     ROOT_BAR,
     SQRT_BEARING,
@@ -90,6 +94,45 @@ class MathFontTest(unittest.TestCase):
             self.assertFalse(
                 any(block(chr(code)).startswith("Arabic") for code in added)
             )
+
+    def test_accented_text_retains_native_weight_masters(self):
+        for face, source, tags in (
+            (self.font, BASE, UPRIGHT_BOOK_FEATURES),
+            (self.italic, ITALIC_BASE, None),
+        ):
+            with load_font(source) as base:
+                if tags is None:
+                    freeze_book_forms(base)
+                else:
+                    freeze_book_forms(base, tags)
+                actual_cmap = face.getBestCmap() or {}
+                native_cmap = base.getBestCmap() or {}
+                for code in actual_cmap.keys() - native_cmap.keys():
+                    char = chr(code)
+                    if unicodedata.category(char).startswith("L"):
+                        self.assertFalse(
+                            any(
+                                unicodedata.category(part).startswith("M")
+                                for part in unicodedata.normalize("NFD", char)
+                            ),
+                            f"U+{code:04X}",
+                        )
+                self.assertNotIn(0x01B5, actual_cmap)
+                for weight in (100, 400, 625, 800):
+                    actual = face.getGlyphSet(location={"wght": weight})
+                    native = base.getGlyphSet(location={"wght": weight})
+                    for char in "ẲỈĉçňťĥ":
+                        with self.subTest(source=source.name, weight=weight, char=char):
+                            outlines = []
+                            for cmap, glyphs in (
+                                (actual_cmap, actual),
+                                (native_cmap, native),
+                            ):
+                                name = cmap[ord(char)]
+                                pen = DecomposingRecordingPen(glyphs)
+                                glyphs[name].draw(pen)
+                                outlines.append(pen.value)
+                            self.assertEqual(*outlines)
 
     def test_math_alphanumeric_coverage_and_advance(self):
         def varies(name):
@@ -242,9 +285,7 @@ class MathFontTest(unittest.TestCase):
         for face in (self.font, self.italic):
             cmap = face.getBestCmap() or {}
             glyf = face["glyf"]
-            self.assertEqual(cmap[0x210E], cmap[ord("\N{MATHEMATICAL SCRIPT SMALL H}")])
             for symbol, sources in (
-                ("Ƶ", ("Z", "\N{MINUS SIGN}")),
                 ("⁇", ("?", "?")),
                 ("ℏ", ("\N{MATHEMATICAL SCRIPT SMALL H}", "\N{MINUS SIGN}")),
                 ("⑴", ("(", "\N{MATHEMATICAL MONOSPACE DIGIT ONE}", ")")),
@@ -267,10 +308,9 @@ class MathFontTest(unittest.TestCase):
             glyphs = face.getGlyphSet()
             _, bar = glyf[cmap[ord("ℏ")]].components
             self.assertEqual(bar.getComponentInfo()[1][1], 0)
-            for symbol, crossing in (("Ƶ", (300, 365)), ("ℏ", (165, 582))):
-                pen = PointInsidePen(glyphs, crossing)
-                glyphs[cmap[ord(symbol)]].draw(pen)
-                self.assertTrue(pen.getResult())
+            pen = PointInsidePen(glyphs, (165, 582))
+            glyphs[cmap[ord("ℏ")]].draw(pen)
+            self.assertTrue(pen.getResult())
 
     def test_turned_characters_reference_their_variable_originals(self):
         for face in (self.font, self.italic):
@@ -1077,11 +1117,12 @@ class MathFontTest(unittest.TestCase):
                 math = face.getGlyphSet(location={"wght": weight})
                 for code, name in (face.getBestCmap() or {}).items():
                     char = chr(code)
-                    if not unicodedata.name(char, "").startswith(
-                        "MATHEMATICAL ITALIC "
-                    ):
+                    if code == 0x210E:
+                        base = ord("h")
+                    elif unicodedata.name(char, "").startswith("MATHEMATICAL ITALIC "):
+                        base = int(unicodedata.decomposition(char).split()[1], 16)
+                    else:
                         continue
-                    base = int(unicodedata.decomposition(char).split()[1], 16)
                     original = text[text_cmap[base]]
                     expected = DecomposingRecordingPen(text)
                     original.draw(expected)

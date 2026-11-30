@@ -41,9 +41,11 @@ from scripts.math_font.italic import (
     alphabet_masters,
     copy_text_glyphs,
     freeze_book_forms,
+    is_accented_letter,
     master_glyph,
     math_italic_bases,
     prepare_text_italic,
+    preserve_accented_letters,
     shape_book_letter,
 )
 from scripts.math_font.layout import (
@@ -188,6 +190,7 @@ def build(output: Path, *, text_italic=False):
         prepare_text_italic(font)
     else:
         freeze_book_forms(font, UPRIGHT_BOOK_FEATURES)
+    restore_accented_letters = preserve_accented_letters(font)
     font.flavor = None
     keep_features = tuple(
         r.FeatureTag
@@ -352,12 +355,14 @@ def build(output: Path, *, text_italic=False):
         drawings.setdefault(key, {})
     for key, entry in sorted(drawings.items()):
         code = int(key, 16)
+        char = chr(code)
         if (
             code in (0xFF5B, 0xFF5D)
             or code in COMPOSED_SYMBOLS
             or code in normal_bases
             or code in bold_bases
-            or chr(code) in TURNED_BASES
+            or char in TURNED_BASES
+            or is_accented_letter(char)
         ):
             continue
         if code in italic_bases:
@@ -367,7 +372,6 @@ def build(output: Path, *, text_italic=False):
                 if text_italic:
                     install(cmap[italic_bases[code]], thin, center, heavy, CELL)
             continue
-        char = chr(code)
         name = cmap.get(code, f"math{key}")
         if aliases[name] > 1 and (
             char in operators or key in symbols or key in arrow_keys
@@ -678,9 +682,6 @@ def build(output: Path, *, text_italic=False):
         if source in corrections:
             corrections[name] = max(26, glyph.xMax - CELL)
 
-    # Keep bold italic h in the text alphabet. The Planck symbol uses script h.
-    extra[0x210E] = extra[ord("\N{MATHEMATICAL SCRIPT SMALL H}")]
-
     for combining, spacing in (
         ("\u0302", "^\u02c6"),
         ("\u0303", "~\u02dc"),
@@ -710,6 +711,7 @@ def build(output: Path, *, text_italic=False):
                 unicodedata.category(chr(plain)) == "Sm" or code in (0xFF5B, 0xFF5D)
             ) and plain in cmap:
                 extra.setdefault(code, extra.get(plain, cmap[plain]))
+    restore_accented_letters(order)
     font.setGlyphOrder(order)
     for table in font["cmap"].tables:
         if table.isUnicode() and table.format in (4, 12):

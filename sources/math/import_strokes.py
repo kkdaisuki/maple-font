@@ -113,7 +113,7 @@ def refresh(reference):
         data = {}
         for code, glyph in sorted(noto.items()):
             char = chr(code)
-            if block(char).startswith("Arabic"):
+            if code == 0x01B5 or block(char).startswith("Arabic"):
                 continue
             name = unicodedata.name(char, "")
             if not name or unicodedata.category(char)[0] in "CZ":

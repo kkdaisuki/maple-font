@@ -8,7 +8,7 @@ from scripts.math_font.layout import AXIS, CELL
 APL_LETTERS = {0x2373: 0x03B9, 0x2374: 0x03C1, 0x2375: 0x03C9, 0x237A: 0x03B1}
 APL_UNDERBARS = {0x2376: 0x03B1, 0x2377: 0x03F5, 0x2378: 0x03B9, 0x2379: 0x03C9}
 COMPOSED_SYMBOLS = (
-    set(map(ord, "Ƶ⁇ℏ⑴⑵⨧⦞⧌⫡⩻⩼")) | APL_LETTERS.keys() | APL_UNDERBARS.keys()
+    set(map(ord, "⁇ℏ⑴⑵⨧⦞⧌⫡⩻⩼")) | APL_LETTERS.keys() | APL_UNDERBARS.keys()
 )
 
 
@@ -38,13 +38,6 @@ def add_composed_symbols(font, order, cmap, extra, upright, accents):
 
     identity = (1, 0, 0, 1, 0, 0)
     minus = extra.get(0x2212) or cmap[0x2212]
-    # Reflect crossing rules to match Maple's native contour winding.
-    # Opposite windings erase the ink where a rule intersects a letter.
-    compose(
-        "Ƶ",
-        centered(cmap[ord("Z")], CELL / 2, 365, 0.97, 1),
-        centered(minus, CELL / 2, 365, 0.78, -1),
-    )
     question = cmap[ord("?")]
     compose(
         "⁇",
@@ -65,6 +58,7 @@ def add_composed_symbols(font, order, cmap, extra, upright, accents):
             centered(source, sign_x, sign_y, size, size),
             centered(letter, text_x, text_y, text_size, text_size),
         )
+    # Reflect the rule to match the letter's contour winding at the crossing.
     compose(
         "ℏ",
         (extra[ord("\N{MATHEMATICAL SCRIPT SMALL H}")], identity),

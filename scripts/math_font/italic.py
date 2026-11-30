@@ -2,7 +2,9 @@
 
 import unicodedata
 from array import array
+from collections.abc import Callable
 from copy import deepcopy
+from functools import cache
 from math import cos, hypot, pi, sin
 from string import ascii_lowercase
 from typing import cast
@@ -93,6 +95,63 @@ def copy_text_glyphs(source, target, order, bases, prefix):
     return {
         code: copy_glyph(cmap[base]) for code, base in bases.items() if base in cmap
     }
+
+
+def is_accented_letter(char: str) -> bool:
+    return unicodedata.category(char).startswith("L") and any(
+        unicodedata.category(part).startswith("M")
+        for part in unicodedata.normalize("NFD", char)
+    )
+
+
+def preserve_accented_letters(font) -> Callable[[list[str]], None]:
+    glyf = font["glyf"]
+    variations = font["gvar"].variations
+    metrics = font["hmtx"].metrics
+    original_glyphs = glyf.glyphs.copy()
+    original_variations = variations.copy()
+    original_metrics = metrics.copy()
+    accented = {
+        name
+        for code, name in font.getBestCmap().items()
+        if is_accented_letter(chr(code))
+    }
+
+    def restore(order: list[str]) -> None:
+        @cache
+        def original_component(name):
+            glyph = original_outline(name)
+            if glyph is glyf[name]:
+                return name
+            alias = f"mathText.{name}"
+            install(alias, name, glyph)
+            order.append(alias)
+            return alias
+
+        def original_outline(name):
+            glyph = original_glyphs[name]
+            glyph.expand(glyf)
+            components = glyph.getComponentNames(glyf)
+            restored = [original_component(component) for component in components]
+            if components != restored:
+                glyph = deepcopy(glyph)
+                for component, alias in zip(glyph.components, restored, strict=True):
+                    component.glyphName = alias
+            return glyph
+
+        def install(destination, source, glyph):
+            glyf[destination] = glyph
+            variations[destination] = original_variations.get(source, [])
+            metrics[destination] = original_metrics[source]
+
+        # Keep the encoded glyph names for GSUB and GPOS. Only duplicate
+        # components whose outlines were replaced by the math generator.
+        outlines = {name: original_outline(name) for name in sorted(accented)}
+        for name, glyph in outlines.items():
+            if glyph is not glyf[name]:
+                install(name, name, glyph)
+
+    return restore
 
 
 def master_glyph(glyphs, name):
