@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Maple Mono Math · Type specimen</title>
+<style>
+@font-face{font-family:Maple;src:url("../fonts/Math/MapleMonoMath%5Bwght%5D.ttf") format("truetype");font-weight:100 800;font-display:block}
+@font-face{font-family:Maple;src:url("../fonts/Math/MapleMonoMath-Italic%5Bwght%5D.ttf") format("truetype");font-weight:100 800;font-style:italic}
+:root{--weight:400;--ink:#172d32;--rust:#ac452d;--line:#c9ccc1}
+*{box-sizing:border-box}body{margin:0;background:#f5f3eb;color:var(--ink);font:16px system-ui,sans-serif}main{max-width:1180px;margin:auto;padding:30px clamp(20px,5vw,70px) 60px}
+header,.controls{display:flex;align-items:center;justify-content:space-between;gap:16px}
+header{border-bottom:1px solid var(--ink);padding-bottom:13px;font:13px Maple,monospace}header a{color:inherit}
+h1{font:500 clamp(40px,6.6vw,87px)/1 Maple,monospace;letter-spacing:-.075em;margin:40px 0 20px}
+.controls{margin-bottom:20px;justify-content:flex-start;font:14px Maple,monospace}
+input{width:180px;accent-color:var(--rust)}output{color:var(--rust)}
+.hero{background:#173c3f;color:#f8f5e9;padding:28px 16px;border-radius:3px;display:grid;place-items:center;overflow-x:auto}
+math,.letters{font-family:Maple,math;font-weight:var(--weight);font-synthesis:none}.hero math{font-size:clamp(25px,4.7vw,60px)}
+mroot > :nth-child(2){font-size:.38em}
+section{margin-top:30px}h2{font:500 20px Maple,monospace;margin:0 0 12px}
+.row{display:grid;grid-template-columns:155px 1fr;align-items:center;gap:12px;border-top:1px solid var(--line);padding:12px 0}
+.label,figcaption{font:12px Maple,monospace;color:#526260}.letters{font-size:clamp(19px,3vw,38px);line-height:1.4;overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;border-block:1px solid var(--line)}figure{margin:0;padding:15px}.grid math{font-size:30px;margin:18px auto}figure+figure{border-left:1px solid var(--line)}
+details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font:14px Maple,monospace}details math{font-size:32px;margin:24px auto}
+@media(max-width:680px){.row{grid-template-columns:1fr;gap:3px}.grid{grid-template-columns:1fr}figure+figure{border-left:0;border-top:1px solid var(--line)}}
+
+.controls{flex-wrap:wrap}.controls input,.controls select{max-width:100%}
+select,input[type=search]{font:inherit;color:inherit;padding:.35em;background:#fff;border:1px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:18px 0}nav a,footer a{color:var(--ink);text-underline-offset:3px}
+section{scroll-margin-top:1rem}.label,figcaption{font-size:14px}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr))}figure,.scroll{overflow-x:auto}
+math,.letters{font-style:var(--face,normal)}
+#font-status{font-size:.875rem;color:#526260}
+.panel{border-top:1px solid var(--line);padding:16px 0}
+table{border-collapse:collapse;font-size:.95rem;width:100%}td,th{border-bottom:1px solid var(--line);padding:.45em .6em;text-align:left;overflow-wrap:anywhere}
+th{font-weight:550}
+#stretch-proof{min-height:5em;padding:16px;background:#fff;font-size:28px}
+#operator-proof{display:grid;grid-template-columns:repeat(auto-fit,minmax(100px,1fr));gap:16px 8px;padding:16px 0;font-size:26px}.operator-sample{display:grid;align-content:end;justify-items:center;gap:6px}.operator-sample small{font:12px monospace;color:#526260}
+#coverage{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(145px,100%),1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.glyph{background:#faf9f3;text-align:center;padding:7px 0}.glyph .letters{display:block;font-size:26px;min-height:1.4em}.glyph small{font:12px monospace}.character-name{display:block;margin:4px 8px;font:11px/1.4 system-ui,sans-serif;overflow-wrap:anywhere}
+footer{margin-top:3em;border-top:1px solid var(--line);padding:1em 0}
+@media(max-width:680px){.grid{grid-template-columns:1fr}header{flex-wrap:wrap}input[type=range]{width:125px}}
+[hidden],main:not(.ready) > :is(nav,.hero,section){display:none}
+</style>
+<main>
+<header><span>Type specimen</span><a href="../fonts/Math/MapleMonoMath%5Bwght%5D.ttf" download>Upright TTF ↓</a> <a href="../fonts/Math/MapleMonoMath-Italic%5Bwght%5D.ttf" download>Italic TTF ↓</a></header>
+<h1>Maple Mono Math</h1>
+<div class="controls"><label for="weight">Weight</label><input id="weight" type="range" min="100" max="800" value="400"><output id="weight-value" for="weight">400</output>
+<label for="face">Face</label><select id="face"><option value="upright">Upright</option><option value="italic">Italic</option></select></div>
+<p id="font-status" role="status">Loading Maple Mono Math…</p>
+<nav aria-label="Specimen sections"><a href="#layout">Layout</a><a href="#variants">Stretch variants</a><a href="#operators">Large operators</a><a href="#alphabets">Alphabets</a><a href="#tables">Font tables</a><a href="#unicode">Unicode coverage</a></nav>
+<div class="hero">
+<math display="block" aria-label="The quadratic formula"><mi>𝑥</mi><mo>=</mo><mfrac><mrow><mo>−</mo><mi>𝑏</mi><mo>±</mo><msqrt><msup><mi>𝑏</mi><mn>2</mn></msup><mo>−</mo><mn>4</mn><mi>𝑎</mi><mi>𝑐</mi></msqrt></mrow><mrow><mn>2</mn><mi>𝑎</mi></mrow></mfrac></math>
+</div>
+<section id="layout"><h2>Math layout</h2><div class="grid">
+<figure><figcaption>Fences &amp; fractions</figcaption><math display="block"><mo>{</mo><mfrac><mn>1</mn><msqrt><mfrac><mi>𝑎</mi><mi>𝑏</mi></mfrac></msqrt></mfrac><mo>}</mo></math></figure>
+<figure><figcaption>Wide accents</figcaption><math display="block"><mover accent="true"><mrow><mi>𝑥</mi><mi>𝑦</mi><mi>𝑧</mi></mrow><mo stretchy="true">&#x302;</mo></mover><mo>+</mo><mover accent="true"><mrow><mi>𝑢</mi><mi>𝑣</mi></mrow><mo stretchy="true">&#x02dc;</mo></mover></math></figure>
+<figure><figcaption>Display operators</figcaption><math display="block"><munderover><mo>∑</mo><mrow><mi>𝑛</mi><mo>=</mo><mn>1</mn></mrow><mi>∞</mi></munderover><mfrac><mn>1</mn><msup><mi>𝑛</mi><mn>2</mn></msup></mfrac><mo>=</mo><mfrac><msup><mi>𝜋</mi><mn>2</mn></msup><mn>6</mn></mfrac></math></figure>
+</div>
+<details><summary>Delimiter sizes and indexed roots</summary>
+<math display="block"><mo fence="true" stretchy="true">⟨</mo><mo>{</mo><mo>[</mo><mo>(</mo><mroot><mfrac><mi>𝑎</mi><msqrt><mi>𝑏</mi></msqrt></mfrac><mn>3</mn></mroot><mo>)</mo><mo>]</mo><mo>}</mo><mo fence="true" stretchy="true">⟩</mo></math>
+<math display="block"><mo>[</mo><mroot><mrow><mspace height="6em"/><mfrac><mi>𝑎</mi><mi>𝑏</mi></mfrac></mrow><mn>3</mn></mroot><mo>]</mo></math>
+</details>
+<div class="grid">
+  <figure><figcaption>Scripts and prescripts</figcaption>
+    <math display="block"><mmultiscripts><mi>𝑇</mi><mi>𝑖</mi><mi>𝑗</mi><mprescripts/><mi>𝑘</mi><mi>𝑙</mi></mmultiscripts><mo>+</mo><msup><mi>𝑥</mi><msup><mi>𝑦</mi><mi>𝑧</mi></msup></msup></math>
+    <math display="block" aria-label="Primes at three script levels"><mo>′</mo><mspace width="1em"></mspace><msup><mi>𝑓</mi><mo>′</mo></msup><mspace width="1em"></mspace><msup><mi>𝑥</mi><msup><mi>𝑓</mi><mo>′</mo></msup></msup></math>
+    <p id="ssty"></p>
+  </figure>
+  <figure><figcaption>Overbars and underbars</figcaption>
+    <math display="block"><mover accent="true"><mrow><mi>𝑎</mi><mo>+</mo><mi>𝑏</mi></mrow><mo stretchy="true">¯</mo></mover><mo>+</mo><munder accentunder="true"><mrow><mi>𝑥</mi><mi>𝑦</mi></mrow><mo stretchy="true">&#x332;</mo></munder></math>
+  </figure>
+  <figure><figcaption>Stacks and matrices</figcaption>
+    <math display="block"><mo>(</mo><mfrac linethickness="0"><mi>𝑛</mi><mi>𝑘</mi></mfrac><mo>)</mo><mo>[</mo><mtable><mtr><mtd><mi>𝑎</mi></mtd><mtd><mi>𝑏</mi></mtd></mtr><mtr><mtd><mi>𝑐</mi></mtd><mtd><mi>𝑑</mi></mtd></mtr></mtable><mo>]</mo></math>
+  </figure>
+</div>
+</section>
+<section id="variants"><h2>Stretch variants</h2>
+<p>The tinted bar marks the requested extent. Operators with fixed sizes use the next available size up to their largest variant. Large display operators draw at 80% of the selected variant’s nominal size.</p>
+<div class="controls panel">
+  <label for="direction">Direction</label><select id="direction"><option value="vertical">Vertical</option><option value="horizontal">Horizontal</option></select>
+  <label for="symbol">Symbol</label><select id="symbol"></select>
+  <label for="extent">Target size</label><input id="extent" type="range" min="0.5" max="12" step="0.25" value="3"><output id="extent-value" for="extent">3 em</output>
+</div>
+<div class="scroll" id="stretch-proof"><math display="block" aria-label="Selected stretch construction"></math></div>
+<p id="construction"></p></section>
+<section id="operators"><h2>Large operators</h2><p>Each pair shows the inline form followed by the display form.</p><div id="operator-proof"></div></section>
+<section id="alphabets"><h2>Mathematical alphabets</h2>
+<div class="row"><span class="label">Double-struck</span><span class="letters">ℂℍℕℙℚℝℤ ℾℿℽℼ⅀ 𝕒𝕓𝕔𝕩𝕪𝕫 𝟘𝟙𝟚𝟛</span></div>
+<div class="row"><span class="label">Script</span><span class="letters">𝒜ℬ𝒞𝒟 𝒫℘ 𝒻𝒾𝒿𝓀𝓁𝓍𝓎</span></div>
+<div class="row"><span class="label">Fraktur</span><span class="letters">𝔄𝔅ℭ𝔇𝔈𝔉𝔊 𝔞𝔟𝔠𝔡𝔢𝔣𝔤𝔥𝔦𝔧𝔨𝔩𝔪𝔫𝔬𝔭𝔮𝔯𝔰𝔱𝔲𝔳𝔴𝔵𝔶𝔷</span></div>
+<div class="row"><span class="label">Italic Greek</span><span class="letters">𝛼𝛽𝛾𝛿𝜀𝜁𝜂𝜃𝜄𝜅𝜆𝜇𝜈𝜉𝜊𝜋𝜌𝜍𝜎𝜏𝜐𝜑𝜒𝜓𝜔</span></div>
+<details open><summary>Compare the lowercase alphabets</summary>
+<div class="row"><span class="label">Text upright</span><span class="letters" style="font-style:normal">abcdefghijklmnopqrstuvwxyz</span></div>
+<div class="row"><span class="label">Text italic</span><span class="letters" style="font-style:italic">abcdefghijklmnopqrstuvwxyz</span></div>
+<div class="row"><span class="label">Math italic</span><span class="letters">𝑎𝑏𝑐𝑑𝑒𝑓𝑔ℎ𝑖𝑗𝑘𝑙𝑚𝑛𝑜𝑝𝑞𝑟𝑠𝑡𝑢𝑣𝑤𝑥𝑦𝑧</span></div>
+<div class="row"><span class="label">Math script</span><span class="letters">𝒶𝒷𝒸𝒹ℯ𝒻ℊ𝒽𝒾𝒿𝓀𝓁𝓂𝓃ℴ𝓅𝓆𝓇𝓈𝓉𝓊𝓋𝓌𝓍𝓎𝓏</span></div>
+<div class="row"><span class="label">Bold script</span><span class="letters">𝓪𝓫𝓬𝓭𝓮𝓯𝓰𝓱𝓲𝓳𝓴𝓵𝓶𝓷𝓸𝓹𝓺𝓻𝓼𝓽𝓾𝓿𝔀𝔁𝔂𝔃</span></div>
+</details>
+<details><summary>All encoded mathematical alphabets</summary><div id="alphabet-list"></div></details></section>
+<section id="tables"><h2>Font tables</h2>
+<details open><summary>Font information</summary><table aria-label="Font information"><tbody id="font-info"></tbody></table></details>
+<details><summary>MATH constants</summary>
+<p>Values are in font units unless marked %. Variable constants also show their values at the ends of the weight axis.</p>
+<table><thead><tr><th>Constant</th><th>Default</th><th>Minimum / maximum weight</th></tr></thead><tbody id="constants"></tbody></table></details></section>
+<section id="unicode"><h2>Unicode coverage</h2>
+<div class="controls panel"><label for="block">Unicode block</label><select id="block"></select>
+<label for="lookup">Find code point</label><input id="lookup" type="search" placeholder="U+221A" maxlength="8"></div>
+<p id="coverage-status" role="status"></p><div id="coverage"></div></section>
+<footer>Specimen reference · <a href="https://mathfonts.github.io/GFSNeoHellenic/">GFS Neohellenic Math</a></footer>
+</main>
+<script src="math-specimen.js"></script>
+</html>
